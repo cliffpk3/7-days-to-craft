@@ -35,5 +35,22 @@
   "sprintShare": 0.3,
   "sprintDay": 0.25,
   "sprintNight": 0.4,
-  "_doc_7dtc_sprint": "12/11/2026: sprintShare = parte dos zumbis que corre ao perseguir um jogador (sorteada uma vez por zumbi); sprintDay/sprintNight = bonus de velocidade (0.25 = +25%) enquanto persegue; some ao perder o alvo."
+  "_doc_7dtc_sprint": "12/11/2026: sprintShare = parte dos zumbis que corre ao perseguir um jogador (sorteada uma vez por zumbi); sprintDay/sprintNight = bonus de velocidade (0.25 = +25%) enquanto persegue; some ao perder o alvo.",
+  "_doc_gunNoise": "19/11/2026 (usuario): barulho do tiro por weaponType do Scorched Guns (a arma com os acessorios); gunshot vale para tipos desconhecidos e outros mods de arma. Silenciador/supressor multiplica por gunshotSuppressedFactor. Alcance de escuta = barulho x hearingBlocksPerNoise (100 -> 40 blocos).",
+  "gunNoise": {
+    "pistol": 75,
+    "smg": 80,
+    "rifle": 92,
+    "lmg": 95,
+    "shotgun": 100,
+    "magnum": 100,
+    "sniper": 100,
+    "heavy": 100,
+    "special": 70,
+    "flamethrower": 60,
+    "plasma": 65,
+    "laser": 55,
+    "shock": 55
+  },
+  "gunshotSuppressedFactor": 0.55
 }

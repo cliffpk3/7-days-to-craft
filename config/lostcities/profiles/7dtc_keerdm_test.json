@@ -3,7 +3,7 @@
     "__readonly__": "This profile is read only and cannot be modified! If you want to make a new profile based on this then you can make a copy to a new name",
     "cityLevel4Height": 107,
     "cityAvoidVoid": true,
-    "cityMaxRadius": 128,
+    "cityMaxRadius": 160,
     "cityMaxHeight": 150,
     "citySpawnDistance1": 0,
     "citySpawnDistance2": 0,
@@ -12,11 +12,11 @@
     "cityPerlinOffset": 0.1,
     "cityPerlinScale": 3.0,
     "cityLevel3Height": 99,
-    "cityMinRadius": 50,
+    "cityMinRadius": 72,
     "cityLevel1Height": 83,
     "cityStyleThreshold": -1.0,
     "cityLevel5Height": 115,
-    "cityChance": 0.00045,
+    "cityChance": 0.00025,
     "cityThreshold": 0.2,
     "cityStyleAlternative": "",
     "cityPerlinInnerScale": 0.1,
@@ -179,4 +179,3 @@
   },
   "public": true
 }
-

@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_horses_s4"
+	group: "7D7C000000000002"
+	icon: "minecraft:saddle"
+	id: "7D7C6C0000000040"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_horses.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_horses.0.description.1}"]
+			icon: "minecraft:hay_block"
+			id: "7D7C6C0000000041"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/horses_accepted_s4"
+				criterion: "completed"
+				id: "7D7C6D0000000041"
+				title: "{7dtc.quest.side_horses.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_horses.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C6C0000000041"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_horses.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_horses.1.description.1}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:lead"
+			id: "7D7C6C0000000042"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/horses_saved_s4"
+				criterion: "completed"
+				id: "7D7C6D0000000042"
+				title: "{7dtc.quest.side_horses.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_horses.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C6C0000000042"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_horses.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_horses.2.description.1}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:saddle"
+			id: "7D7C6C0000000043"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/horses_s4"
+				criterion: "completed"
+				id: "7D7C6D0000000043"
+				title: "{7dtc.quest.side_horses.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_horses.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_horses_s4}"
+}

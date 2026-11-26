@@ -14,6 +14,28 @@
               "tag": "{\"UnlockId\": \"item/scguns:stun_grenade\"}"
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"UnlockId\": \"item/sa_combat:pipe_bomb\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"UnlockId\": \"item/sa_combat:nail_bomb\"}"
+            }
+          ]
         }
       ]
     }

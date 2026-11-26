@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "abandoned_urban:gas_station",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 50,
+    "separation": 35,
+    "salt": 2049346621,
+    "frequency": 0.0
+  }
+}

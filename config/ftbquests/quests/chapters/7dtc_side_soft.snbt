@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_soft"
+	group: "7D7C000000000002"
+	icon: "sa_core:battery"
+	id: "7D7C7E0000000000"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_soft.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_soft.0.description.1}"]
+			icon: "sa_core:battery"
+			id: "7D7C7E0000000001"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/soft_accepted"
+				criterion: "completed"
+				id: "7D7C7F0000000001"
+				title: "{7dtc.quest.side_soft.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_soft.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C7E0000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_soft.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_soft.1.description.1}", "{7dtc:text key:7dtc.quest.side_soft.1.description.2}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "sa_core:battery"
+			id: "7D7C7E0000000002"
+			tasks: [{
+				advancement: "7dtc:side/soft_found"
+				criterion: "completed"
+				id: "7D7C7F0000000002"
+				title: "{7dtc.quest.side_soft.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_soft.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C7E0000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_soft.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_soft.2.description.1}", "{7dtc:text key:7dtc.economy.silencer_right}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "sa_core:battery"
+			id: "7D7C7E0000000003"
+			tasks: [{
+				advancement: "7dtc:side/soft"
+				criterion: "completed"
+				id: "7D7C7F0000000003"
+				title: "{7dtc.quest.side_soft.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_soft.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_soft}"
+}

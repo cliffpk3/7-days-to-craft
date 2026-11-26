@@ -43,7 +43,7 @@
       "id": "packed_food",
       "rolls": {
         "min": 1,
-        "max": 4
+        "max": 3
       },
       "allow_duplicates": true,
       "entries": [
@@ -152,7 +152,7 @@
             "minecraft:rotten_flesh"
           ],
           "weight": 4,
-          "chance": 0.26,
+          "chance": 0.156,
           "count": {
             "min": 1,
             "max": 2
@@ -187,7 +187,7 @@
             "sa_core:dirty_rags",
             "sa_core:cardboard",
             "sa_core:plastic",
-            "sa_combat:garbage_bag",
+            "survival_instinct:garbage_bag",
             "minecraft:paper",
             "minecraft:string",
             "minecraft:rotten_flesh",

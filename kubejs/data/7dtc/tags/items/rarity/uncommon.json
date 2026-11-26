@@ -326,11 +326,11 @@
       "required": false
     },
     {
-      "id": "iron_repair_kits:copper_repair_kit",
+      "id": "sa_combat:repair_kit_i",
       "required": false
     },
     {
-      "id": "iron_repair_kits:iron_repair_kit",
+      "id": "sa_combat:repair_kit_ii",
       "required": false
     },
     {

@@ -1,0 +1,3 @@
+#RoadWeaver diagnostic map layers enabled by the client.
+enabledLayers = ["7dtc_structures"]
+

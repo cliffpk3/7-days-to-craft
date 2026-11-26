@@ -48,7 +48,7 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "sa_combat:bandage",
+          "item": "survival_instinct:homemade_bandage",
           "weight": 10,
           "chance": 0.78,
           "count": {
@@ -57,7 +57,7 @@
           }
         },
         {
-          "item": "sa_combat:bandage_sterilized",
+          "item": "survival_instinct:bandage",
           "weight": 8,
           "chance": 0.6,
           "count": {
@@ -66,7 +66,7 @@
           }
         },
         {
-          "item": "sa_combat:alcohol_wipes",
+          "item": "survival_instinct:alcohol_wipes",
           "weight": 7,
           "chance": 0.54,
           "count": {
@@ -75,28 +75,12 @@
           }
         },
         {
-          "item": "sa_combat:painkiller_pills",
-          "weight": 6,
-          "chance": 0.36,
-          "count": {
-            "min": 1,
-            "max": 2
-          }
-        },
-        {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",
@@ -122,12 +106,9 @@
         {
           "matches": [
             "#sa_decor:advanced_medical_supplies",
-            "sa_combat:blood_bag",
-            "sa_combat:adrenaline",
-            "sa_combat:morphine",
-            "sa_combat:stim_shot",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray"
+            "survival_instinct:adrenaline_syringe",
+            "survival_instinct:morphine_syringe",
+            "survival_instinct:medkit_bag"
           ],
           "weight": 4,
           "chance": 0.18,
@@ -137,7 +118,7 @@
           }
         },
         {
-          "item": "sa_combat:first_aid_kit",
+          "item": "survival_instinct:medkit_bag",
           "weight": 3,
           "chance": 0.14,
           "count": {
@@ -146,29 +127,8 @@
           }
         },
         {
-          "item": "sa_combat:first_aid_spray",
-          "weight": 3,
-          "chance": 0.12,
-          "count": {
-            "min": 1,
-            "max": 1
-          }
-        },
-        {
           "matches": [
-            "#sa_decor:herbs",
-            "sa_combat:green_herb",
-            "sa_combat:red_herb",
-            "sa_combat:blue_herb",
-            "sa_combat:yellow_herb",
-            "sa_combat:crushed_green_herb",
-            "sa_combat:crushed_red_herb",
-            "sa_combat:crushed_blue_herb",
-            "sa_combat:crushed_yellow_herb",
-            "sa_combat:mixed_gg_herbs",
-            "sa_combat:mixed_gr_herbs",
-            "sa_combat:mixed_gb_herbs",
-            "sa_combat:mixed_gy_herbs"
+            "#sa_decor:herbs"
           ],
           "weight": 4,
           "chance": 0.24,
@@ -176,6 +136,16 @@
             "min": 1,
             "max": 2
           }
+        },
+        {
+          "item": "survival_instinct:antibiotics",
+          "weight": 5,
+          "chance": 0.5,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "_7dtc": "25/11/2026 (user): medical containers bring antibiotics a little more often."
         }
       ]
     }

@@ -1,0 +1,61 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_blueprints"
+	group: "7D7C000000000001"
+	icon: "seven_days_workbenches:blueprint"
+	id: "7D7CA30000000000"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CA21000000003"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_blueprints.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_blueprints.1.description.1}"]
+			icon: "minecraft:chest"
+			id: "7D7CA31000000001"
+			tasks: [
+				{
+					id: "7D7CA32000000001"
+					advancement: "seven_days_to_craft:onboarding/open_tier_1_cache"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_blueprints.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_blueprints.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA31000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_blueprints.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_blueprints.2.description.1}", "{7dtc:text key:7dtc.quest.main_blueprints.2.description.2}"]
+			icon: "seven_days_workbenches:blueprint"
+			id: "7D7CA31000000002"
+			rewards: [
+				{
+					count: 1
+					id: "7D7CA33000000020"
+					item: "seven_days_workbenches:basic_supply_bundle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CA32000000002"
+					advancement: "7dtc:main/blueprint_learned"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_blueprints.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_blueprints.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_blueprints}"
+}

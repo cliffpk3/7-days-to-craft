@@ -43,13 +43,13 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 12.0,
-                "min": 1.0
+                "min": 1,
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "scguns:sulfur_chunk",
+          "name": "seven_days_salvage:7dtc_chemical",
           "weight": 140
         },
         {
@@ -91,13 +91,13 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 21.0,
-                "min": 8.0
+                "min": 1,
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "scguns:gunpowder_dust",
+          "name": "seven_days_salvage:7dtc_chemical",
           "weight": 140
         },
         {
@@ -107,13 +107,13 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 8.0,
-                "min": 2.0
+                "min": 1,
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:coal",
+          "name": "sa_core:metal_scrap",
           "weight": 120
         },
         {
@@ -130,7 +130,7 @@
             }
           ],
           "name": "minecraft:rotten_flesh",
-          "weight": 100
+          "weight": 60
         },
         {
           "type": "minecraft:item",
@@ -170,14 +170,14 @@
             {
               "add": false,
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 2,
-                "type": "minecraft:uniform"
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gunpowder",
+          "name": "sa_core:screws",
           "weight": 30
         },
         {
@@ -209,7 +209,7 @@
               }
             }
           ],
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
           "weight": 44
         },
         {
@@ -292,12 +292,16 @@
           ],
           "name": "scguns:treated_brass_leggings",
           "weight": 40
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 40
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 10.0,
-        "min": 3.0
+        "max": 8,
+        "min": 3
       },
       "conditions": [
         {

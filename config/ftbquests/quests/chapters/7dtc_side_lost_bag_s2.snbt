@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_lost_bag_s2"
+	group: "7D7C000000000002"
+	icon: "seven_days_sidequests:7dtc_survivor_bag"
+	id: "7D7C620000000020"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_lost_bag.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_lost_bag.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_lost_bag.0.lore}"]
+			icon: "minecraft:bell"
+			id: "7D7C620000000021"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/lost_bag_accepted_s2"
+				criterion: "completed"
+				id: "7D7C630000000021"
+				title: "{7dtc.quest.side_lost_bag.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_lost_bag.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C620000000021"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_lost_bag.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_lost_bag.1.description.1}", "{7dtc:text key:7dtc.quest.side_lost_bag.1.description.2}"]
+			hide_until_deps_complete: true
+			icon: "seven_days_sidequests:7dtc_survivor_bag"
+			id: "7D7C620000000022"
+			disable_toast: true
+			tasks: [{
+				consume_items: false
+				id: "7D7C630000000022"
+				item: "seven_days_sidequests:7dtc_survivor_bag"
+				title: "{7dtc.quest.side_lost_bag.1.task_title.1}"
+				type: "item"
+			}]
+			title: "{7dtc.quest.side_lost_bag.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C620000000022"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_lost_bag.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_lost_bag.2.description.1}", "{7dtc:text key:7dtc.quest.side_lost_bag.2.description.2}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:player_head"
+			id: "7D7C620000000023"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/lost_bag_s2"
+				criterion: "completed"
+				id: "7D7C630000000023"
+				title: "{7dtc.quest.side_lost_bag.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_lost_bag.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_lost_bag_s2}"
+}

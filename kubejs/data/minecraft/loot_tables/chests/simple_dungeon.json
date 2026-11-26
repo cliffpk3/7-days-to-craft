@@ -12,12 +12,12 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_apple",
-          "weight": 15
+          "weight": 9
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -63,11 +63,15 @@
           ],
           "name": "minecraft:book",
           "weight": 10
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 7
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 3.0,
+        "max": 3,
         "min": 1.0
       }
     },
@@ -87,7 +91,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:iron_ingot",
+          "name": "minecraft:raw_iron",
           "weight": 10
         },
         {
@@ -103,13 +107,13 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gold_ingot",
+          "name": "minecraft:raw_gold",
           "weight": 5
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:bread",
-          "weight": 20
+          "weight": 12
         },
         {
           "type": "minecraft:item",
@@ -211,11 +215,15 @@
           ],
           "name": "minecraft:beetroot_seeds",
           "weight": 10
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 8
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 4.0,
+        "max": 3,
         "min": 1.0
       }
     },
@@ -268,7 +276,7 @@
             }
           ],
           "name": "minecraft:rotten_flesh",
-          "weight": 10
+          "weight": 6
         },
         {
           "type": "minecraft:item",
@@ -285,9 +293,13 @@
           ],
           "name": "minecraft:string",
           "weight": 10
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 4
         }
       ],
-      "rolls": 3.0
+      "rolls": 3
     },
     {
       "rolls": 1,
@@ -295,7 +307,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_ingot",
+          "name": "minecraft:raw_iron",
           "weight": 5,
           "functions": [
             {
@@ -325,7 +337,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:gold_ingot",
+          "name": "minecraft:raw_gold",
           "weight": 2,
           "functions": [
             {
@@ -374,7 +386,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:gold_ingot",
+          "name": "minecraft:raw_gold",
           "weight": 3,
           "functions": [
             {
@@ -389,7 +401,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "create:zinc_ingot",
+          "name": "create:raw_zinc",
           "weight": 3,
           "functions": [
             {
@@ -494,6 +506,102 @@
         {
           "type": "minecraft:empty",
           "weight": 190
+        }
+      ]
+    },
+    {
+      "name": "7dtc_mining_resources",
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:raw_iron",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:raw_copper",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:coal",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:sulfur_chunk",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gunpowder",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:raw_steellium",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     }

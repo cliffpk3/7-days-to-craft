@@ -18,12 +18,8 @@
           "count": 2
         },
         {
-          "item": "survival_instinct:cloth",
-          "count": 1
-        },
-        {
           "item": "sa_core:screws",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -43,7 +39,7 @@
           "count": 2
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -64,7 +60,7 @@
           "count": 1
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -85,7 +81,7 @@
           "count": 2
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -106,12 +102,8 @@
           "count": 2
         },
         {
-          "item": "survival_instinct:cloth",
-          "count": 1
-        },
-        {
           "item": "sa_core:screws",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -131,7 +123,7 @@
           "count": 1
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -152,7 +144,7 @@
           "count": 1
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -173,7 +165,7 @@
           "count": 3
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -194,12 +186,8 @@
           "count": 2
         },
         {
-          "item": "survival_instinct:cloth",
-          "count": 1
-        },
-        {
           "item": "sa_core:screws",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -215,7 +203,7 @@
           "tag": "minecraft:stone_crafting_materials"
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -236,7 +224,7 @@
           "count": 1
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -257,7 +245,7 @@
           "count": 2
         },
         {
-          "item": "survival_instinct:cloth",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -277,16 +265,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:fiber_fabric",
-          "count": 1
-        },
-        {
           "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
           "item": "scguns:treated_iron_ingot",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -305,12 +293,12 @@
           "count": 2
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -329,7 +317,7 @@
           "count": 1
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -349,12 +337,12 @@
           "count": 2
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -377,16 +365,16 @@
           "count": 1
         },
         {
-          "item": "sa_core:fiber_fabric",
-          "count": 1
-        },
-        {
           "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
           "item": "scguns:treated_iron_ingot",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -405,12 +393,12 @@
           "count": 1
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -429,12 +417,12 @@
           "count": 1
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -453,12 +441,12 @@
           "count": 3
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -477,16 +465,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:fiber_fabric",
-          "count": 1
-        },
-        {
           "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
           "item": "scguns:treated_iron_ingot",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -501,7 +489,7 @@
           "count": 4
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -521,7 +509,7 @@
           "count": 1
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -541,12 +529,12 @@
           "count": 2
         },
         {
-          "item": "sa_core:fiber_fabric",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -565,12 +553,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:diamond_steel_ingot",
           "count": 1
         },
         {
-          "item": "scguns:diamond_steel_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -589,12 +581,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:treated_iron_ingot",
           "count": 1
         },
         {
-          "item": "scguns:treated_iron_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -613,7 +609,7 @@
           "count": 1
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         }
       ]
@@ -633,12 +629,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:treated_iron_ingot",
           "count": 1
         },
         {
-          "item": "scguns:treated_iron_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -661,12 +661,16 @@
           "count": 1
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:diamond_steel_ingot",
           "count": 1
         },
         {
-          "item": "scguns:diamond_steel_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -685,12 +689,16 @@
           "count": 1
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:treated_iron_ingot",
           "count": 1
         },
         {
-          "item": "scguns:treated_iron_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -709,12 +717,16 @@
           "count": 1
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:treated_iron_ingot",
           "count": 1
         },
         {
-          "item": "scguns:treated_iron_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -733,12 +745,16 @@
           "count": 3
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:treated_iron_ingot",
           "count": 1
         },
         {
-          "item": "scguns:treated_iron_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -757,12 +773,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:diamond_steel_ingot",
           "count": 1
         },
         {
-          "item": "scguns:diamond_steel_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -777,7 +797,7 @@
           "count": 4
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         }
       ]
@@ -797,7 +817,7 @@
           "count": 1
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         }
       ]
@@ -817,12 +837,16 @@
           "count": 2
         },
         {
-          "item": "sa_core:kevlar",
+          "item": "scguns:treated_iron_ingot",
           "count": 1
         },
         {
-          "item": "scguns:treated_iron_ingot",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         }
       ]
     },
@@ -1120,8 +1144,12 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:gun_parts",
@@ -1144,8 +1172,12 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:firing_unit",
@@ -1168,8 +1200,12 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:firing_unit",
@@ -1196,7 +1232,11 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
           "count": 1
         },
         {
@@ -1364,7 +1404,15 @@
           "count": 2
         },
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
+          "count": 1
+        },
+        {
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -1392,7 +1440,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -1401,7 +1449,7 @@
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -1421,7 +1469,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -1430,7 +1478,7 @@
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -1450,7 +1498,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -1459,7 +1507,7 @@
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -1495,7 +1543,11 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
           "count": 1
         },
         {
@@ -1523,7 +1575,15 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
+          "count": 5
+        },
+        {
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -1533,10 +1593,6 @@
         {
           "item": "scguns:firing_unit",
           "count": 1
-        },
-        {
-          "item": "scguns:gun_parts",
-          "count": 4
         },
         {
           "item": "minecraft:leather",
@@ -1551,7 +1607,15 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
+          "count": 5
+        },
+        {
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -1561,10 +1625,6 @@
         {
           "item": "scguns:heavy_gun_barrel",
           "count": 1
-        },
-        {
-          "item": "scguns:gun_parts",
-          "count": 4
         },
         {
           "item": "minecraft:diamond",
@@ -1691,8 +1751,8 @@
       "count": 1,
       "materials": [
         {
-          "item": "minecraft:glass_pane",
-          "count": 2
+          "item": "minecraft:glass",
+          "count": 1
         },
         {
           "item": "minecraft:redstone",
@@ -1720,26 +1780,6 @@
         },
         {
           "item": "minecraft:iron_ingot",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "weapons",
-      "level": 2,
-      "output": "scguns:light_grip",
-      "count": 1,
-      "materials": [
-        {
-          "item": "minecraft:oak_planks",
-          "count": 1
-        },
-        {
-          "item": "minecraft:iron_nugget",
-          "count": 1
-        },
-        {
-          "item": "sa_core:copper_wire",
           "count": 1
         }
       ]
@@ -2523,7 +2563,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 1,
       "output": "scguns:stone_gun_barrel",
       "count": 1,
@@ -2535,7 +2575,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 1,
       "output": "scguns:gun_barrel",
       "count": 1,
@@ -2551,23 +2591,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
-      "level": 1,
-      "output": "scguns:copper_gun_frame",
-      "count": 1,
-      "materials": [
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 4
-        },
-        {
-          "item": "sa_core:screws",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 1,
       "output": "scguns:firing_unit",
       "count": 1,
@@ -2587,7 +2611,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 1,
       "output": "scguns:wooden_stock",
       "count": 1,
@@ -2605,23 +2629,7 @@
     {
       "bench": "utility_potion",
       "level": 1,
-      "output": "scguns:gun_grip",
-      "count": 1,
-      "materials": [
-        {
-          "item": "minecraft:oak_planks",
-          "count": 2
-        },
-        {
-          "item": "survival_instinct:cloth",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
-      "level": 1,
-      "output": "iron_repair_kits:copper_repair_kit",
+      "output": "sa_combat:repair_kit_i",
       "count": 1,
       "materials": [
         {
@@ -2645,7 +2653,7 @@
     {
       "bench": "utility_potion",
       "level": 2,
-      "output": "iron_repair_kits:iron_repair_kit",
+      "output": "sa_combat:repair_kit_ii",
       "count": 1,
       "materials": [
         {
@@ -2669,7 +2677,7 @@
     {
       "bench": "utility_potion",
       "level": 3,
-      "output": "iron_repair_kits:golden_repair_kit",
+      "output": "sa_combat:repair_kit_iii",
       "count": 1,
       "materials": [
         {
@@ -2708,46 +2716,27 @@
     },
     {
       "bench": "utility_potion",
-      "level": 1,
+      "level": 2,
       "output": "scguns:enchanted_bandage",
-      "count": 2,
+      "count": 1,
       "materials": [
         {
           "item": "survival_instinct:bandage",
           "count": 1
         },
         {
-          "item": "minecraft:honey_bottle",
+          "item": "survival_instinct:alcohol_wipes",
           "count": 1
         },
         {
-          "item": "minecraft:gold_nugget",
+          "item": "seven_days_medicine:7dtc_yarrow",
           "count": 1
         }
-      ]
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md."
     },
     {
-      "bench": "utility_potion",
-      "level": 2,
-      "output": "scguns:iron_gun_frame",
-      "count": 1,
-      "materials": [
-        {
-          "item": "minecraft:iron_ingot",
-          "count": 4
-        },
-        {
-          "item": "scguns:gun_parts",
-          "count": 1
-        },
-        {
-          "item": "sa_core:screws",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 2,
       "output": "scguns:gun_magazine",
       "count": 1,
@@ -2767,27 +2756,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
-      "level": 2,
-      "output": "scguns:armor_plate",
-      "count": 1,
-      "materials": [
-        {
-          "item": "scguns:treated_iron_ingot",
-          "count": 1
-        },
-        {
-          "item": "sa_core:fiber_fabric",
-          "count": 1
-        },
-        {
-          "item": "born_in_chaos_v1:monster_skin",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 2,
       "output": "scguns:rapid_firing_unit",
       "count": 1,
@@ -2807,7 +2776,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 2,
       "output": "scguns:heavy_gun_barrel",
       "count": 1,
@@ -2823,13 +2792,21 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 3,
       "output": "scguns:diamond_steel_gun_frame",
       "count": 1,
       "materials": [
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
+          "count": 1
+        },
+        {
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -2868,7 +2845,7 @@
     },
     {
       "bench": "utility_potion",
-      "level": 1,
+      "level": 2,
       "output": "survival_instinct:bandage",
       "count": 1,
       "materials": [
@@ -2880,7 +2857,8 @@
           "item": "survival_instinct:alcohol_wipes",
           "count": 1
         }
-      ]
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md."
     },
     {
       "bench": "utility_potion",
@@ -2893,19 +2871,20 @@
           "count": 1
         },
         {
-          "item": "minecraft:brown_mushroom",
-          "count": 1
+          "item": "born_in_chaos_v1:river_mint",
+          "count": 5
         },
         {
           "item": "seven_days_salvage:7dtc_chemical",
           "count": 1
         }
-      ]
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Rare: 5 River Mint."
     },
     {
       "bench": "utility_potion",
-      "level": 2,
-      "output": "survival_instinct:adrenaline_injector",
+      "level": 1,
+      "output": "survival_instinct:adrenaline_syringe",
       "count": 1,
       "materials": [
         {
@@ -2924,12 +2903,13 @@
           "item": "seven_days_salvage:7dtc_chemical",
           "count": 1
         }
-      ]
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. The injector's recipe; the injectors left."
     },
     {
       "bench": "utility_potion",
-      "level": 2,
-      "output": "survival_instinct:morphine_injector",
+      "level": 1,
+      "output": "survival_instinct:morphine_syringe",
       "count": 1,
       "materials": [
         {
@@ -2948,39 +2928,8 @@
           "item": "seven_days_salvage:7dtc_chemical",
           "count": 1
         }
-      ]
-    },
-    {
-      "bench": "utility_potion",
-      "level": 2,
-      "output": "survival_instinct:adrenaline_syringe",
-      "count": 1,
-      "materials": [
-        {
-          "item": "survival_instinct:adrenaline_injector",
-          "count": 1
-        },
-        {
-          "item": "minecraft:gold_nugget",
-          "count": 3
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
-      "level": 2,
-      "output": "survival_instinct:morphine_syringe",
-      "count": 1,
-      "materials": [
-        {
-          "item": "survival_instinct:morphine_injector",
-          "count": 1
-        },
-        {
-          "item": "minecraft:gold_nugget",
-          "count": 3
-        }
-      ]
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. The injector's recipe; the injectors left."
     },
     {
       "bench": "utility_potion",
@@ -3697,16 +3646,16 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
         },
         {
-          "item": "scguns:gun_grip",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 3
         }
       ]
     },
@@ -3725,7 +3674,11 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
@@ -3733,7 +3686,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -3765,7 +3718,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -3793,7 +3746,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -3817,12 +3770,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -3838,8 +3791,12 @@
           "count": 2
         },
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:gun_barrel",
@@ -3866,15 +3823,15 @@
           "count": 1
         },
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 3
         },
         {
           "item": "scguns:heavy_gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         }
       ]
@@ -3886,7 +3843,11 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 8
+        },
+        {
+          "item": "scguns:gun_parts",
           "count": 2
         },
         {
@@ -3931,12 +3892,12 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -3964,7 +3925,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -3992,12 +3953,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -4021,7 +3982,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4030,7 +3991,7 @@
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 2,
+          "count": 4,
           "tag": "minecraft:planks"
         }
       ]
@@ -4062,7 +4023,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4086,7 +4047,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4114,11 +4075,11 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
@@ -4143,19 +4104,19 @@
         },
         {
           "item": "scguns:gun_parts",
-          "count": 1
+          "count": 2
         },
         {
-          "item": "scguns:iron_gun_frame",
-          "count": 1
+          "item": "minecraft:iron_ingot",
+          "count": 4
         },
         {
-          "item": "scguns:gun_grip",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -4175,7 +4136,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4203,7 +4164,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
@@ -4211,7 +4172,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4239,12 +4200,12 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -4268,7 +4229,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4296,15 +4257,15 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
           "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         },
         {
@@ -4353,18 +4314,18 @@
       "materials": [
         {
           "item": "scguns:energy_core",
-          "count": 1
+          "count": 2
         },
         {
           "item": "scguns:heavy_gun_parts",
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
           "count": 1
         },
         {
@@ -4396,12 +4357,12 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1
+          "count": 3
         }
       ]
     },
@@ -4432,7 +4393,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4484,7 +4445,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4492,7 +4453,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4512,11 +4473,11 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
@@ -4544,7 +4505,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4552,7 +4513,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4572,7 +4533,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4580,7 +4541,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4600,7 +4561,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4608,7 +4569,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4636,7 +4597,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4660,7 +4621,7 @@
           "count": 2
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4668,7 +4629,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4692,11 +4653,15 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:heavy_gun_barrel",
+          "count": 1
+        },
+        {
+          "item": "fracturepoint:polymer_compound",
           "count": 1
         }
       ]
@@ -4716,7 +4681,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4724,7 +4689,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4744,7 +4709,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
@@ -4752,7 +4717,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4772,7 +4737,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4812,7 +4777,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4840,7 +4805,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4868,7 +4833,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -4888,15 +4853,19 @@
           "count": 1
         },
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         }
       ]
@@ -4916,11 +4885,11 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -4976,7 +4945,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5008,7 +4977,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5032,11 +5001,11 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5060,16 +5029,16 @@
           "count": 1
         },
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 3
         },
         {
           "item": "scguns:gun_barrel",
           "count": 2
-        },
-        {
-          "item": "scguns:gun_grip",
-          "count": 1
         }
       ]
     },
@@ -5096,7 +5065,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5116,15 +5085,15 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
           "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         },
         {
@@ -5148,11 +5117,11 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5184,7 +5153,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5205,18 +5174,18 @@
         },
         {
           "item": "scguns:gun_parts",
-          "count": 1
+          "count": 2
         },
         {
-          "item": "scguns:iron_gun_frame",
-          "count": 1
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         }
       ]
@@ -5233,18 +5202,18 @@
         },
         {
           "item": "scguns:gun_parts",
-          "count": 1
+          "count": 2
         },
         {
-          "item": "scguns:iron_gun_frame",
-          "count": 1
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:heavy_gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         }
       ]
@@ -5260,16 +5229,20 @@
           "count": 1
         },
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
+          "count": 5
+        },
+        {
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "scguns:gun_barrel",
           "count": 1
-        },
-        {
-          "item": "scguns:gun_parts",
-          "count": 4
         }
       ]
     },
@@ -5320,16 +5293,20 @@
           "count": 1
         },
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:gun_barrel",
           "count": 2
-        },
-        {
-          "item": "scguns:gun_grip",
-          "count": 1
         }
       ]
     },
@@ -5356,7 +5333,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5384,7 +5361,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5416,7 +5393,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5444,7 +5421,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5472,7 +5449,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5508,7 +5485,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5528,7 +5505,11 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
@@ -5536,7 +5517,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5556,7 +5537,11 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
@@ -5564,7 +5549,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5584,11 +5569,11 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5620,7 +5605,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5652,7 +5637,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5680,7 +5665,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -5736,12 +5721,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -5773,7 +5758,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5805,7 +5790,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -5825,15 +5810,15 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
           "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         },
         {
@@ -5861,12 +5846,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 2,
+          "count": 4,
           "tag": "minecraft:planks"
         }
       ]
@@ -5911,19 +5896,19 @@
         },
         {
           "item": "scguns:gun_parts",
-          "count": 1
+          "count": 2
         },
         {
-          "item": "scguns:iron_gun_frame",
-          "count": 1
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:heavy_gun_barrel",
           "count": 2
-        },
-        {
-          "item": "scguns:gun_grip",
-          "count": 1
         }
       ]
     },
@@ -5938,8 +5923,12 @@
           "count": 1
         },
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:gun_barrel",
@@ -5970,12 +5959,12 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 2,
+          "count": 4,
           "tag": "minecraft:planks"
         }
       ]
@@ -6007,7 +5996,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6027,7 +6016,7 @@
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
@@ -6035,7 +6024,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -6103,7 +6092,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6123,7 +6112,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -6163,7 +6152,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -6219,7 +6208,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -6243,11 +6232,11 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
@@ -6275,7 +6264,11 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
@@ -6311,7 +6304,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6339,7 +6332,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6359,16 +6352,16 @@
           "count": 1
         },
         {
-          "item": "scguns:scorched_gun_frame",
+          "item": "scguns:diamond_steel_gun_frame",
+          "count": 1
+        },
+        {
+          "item": "scguns:energy_core",
           "count": 1
         },
         {
           "item": "scguns:heavy_gun_barrel",
           "count": 4
-        },
-        {
-          "item": "scguns:gun_grip",
-          "count": 1
         },
         {
           "item": "scguns:diamond_steel_ingot",
@@ -6391,11 +6384,11 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
-          "item": "scguns:treated_brass_gun_frame",
+          "item": "scguns:treated_iron_gun_frame",
           "count": 2
         },
         {
@@ -6431,12 +6424,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 1,
+          "count": 3,
           "tag": "minecraft:planks"
         }
       ]
@@ -6468,7 +6461,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6484,16 +6477,20 @@
           "count": 1
         },
         {
-          "item": "scguns:iron_gun_frame",
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        },
+        {
+          "item": "scguns:gun_parts",
           "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "scguns:heavy_gun_barrel",
           "count": 2
-        },
-        {
-          "item": "scguns:gun_grip",
-          "count": 1
         },
         {
           "item": "scguns:heavy_gun_parts",
@@ -6584,7 +6581,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6616,7 +6613,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6644,7 +6641,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -6676,7 +6673,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6708,7 +6705,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6724,19 +6721,19 @@
           "count": 1
         },
         {
-          "item": "scguns:iron_gun_frame",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
-          "count": 1
+          "item": "minecraft:iron_ingot",
+          "count": 4
         },
         {
           "item": "scguns:gun_parts",
+          "count": 2
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
+        },
+        {
+          "item": "scguns:gun_barrel",
           "count": 1
         }
       ]
@@ -6800,7 +6797,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -6820,7 +6817,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
@@ -6884,15 +6881,15 @@
           "count": 1
         },
         {
-          "item": "scguns:copper_gun_frame",
-          "count": 1
+          "item": "minecraft:copper_ingot",
+          "count": 4
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 3
         },
         {
           "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:gun_grip",
           "count": 1
         }
       ]
@@ -6948,12 +6945,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 2,
+          "count": 4,
           "tag": "minecraft:planks"
         }
       ]
@@ -6981,12 +6978,12 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         },
         {
           "item": "minecraft:oak_planks",
-          "count": 2,
+          "count": 4,
           "tag": "minecraft:planks"
         }
       ]
@@ -7014,7 +7011,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_grip",
+          "item": "sa_core:screws",
           "count": 1
         }
       ]
@@ -7022,7 +7019,7 @@
     {
       "bench": "ordnance",
       "level": 1,
-      "output": "survival_instinct:nail",
+      "output": "sa_core:nails",
       "count": 6,
       "materials": [
         {
@@ -7038,7 +7035,7 @@
       "count": 8,
       "materials": [
         {
-          "item": "survival_instinct:nail",
+          "item": "sa_core:nails",
           "count": 4
         }
       ]
@@ -7131,9 +7128,10 @@
       "materials": [
         {
           "item": "survival_instinct:cloth",
-          "count": 2
+          "count": 4
         }
-      ]
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md."
     },
     {
       "bench": "utility_potion",
@@ -7166,7 +7164,7 @@
           "count": 1
         },
         {
-          "item": "survival_instinct:nail",
+          "item": "sa_core:nails",
           "count": 2
         }
       ]
@@ -7348,7 +7346,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 2,
       "output": "scguns:treated_iron_gun_frame",
       "count": 1,
@@ -7364,27 +7362,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
-      "level": 2,
-      "output": "scguns:treated_brass_gun_frame",
-      "count": 1,
-      "materials": [
-        {
-          "item": "scguns:treated_iron_ingot",
-          "count": 1
-        },
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 3
-        },
-        {
-          "item": "scguns:gun_parts",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 2,
       "output": "scguns:empty_tank",
       "count": 1,
@@ -7404,23 +7382,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
-      "level": 2,
-      "output": "scguns:vehement_coal",
-      "count": 1,
-      "materials": [
-        {
-          "item": "minecraft:coal",
-          "count": 2
-        },
-        {
-          "item": "seven_days_salvage:7dtc_volatile_compound",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "level": 2,
       "output": "scguns:large_iron_casing",
       "count": 2,
@@ -7436,73 +7398,17 @@
       ]
     },
     {
-      "bench": "utility_potion",
-      "level": 3,
-      "output": "scguns:scorched_gun_frame",
-      "count": 1,
-      "materials": [
-        {
-          "item": "scguns:diamond_steel_gun_frame",
-          "count": 1
-        },
-        {
-          "item": "scguns:energy_core",
-          "count": 1
-        },
-        {
-          "item": "minecraft:blaze_rod",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
-      "level": 3,
-      "output": "scguns:plasma_core",
-      "count": 1,
-      "materials": [
-        {
-          "item": "scguns:energy_core",
-          "count": 1
-        },
-        {
-          "item": "seven_days_salvage:7dtc_volatile_compound",
-          "count": 1
-        }
-      ]
-    },
-    {
       "bench": "weapons",
       "level": 2,
       "output": "scguns:vertical_grip",
       "count": 1,
       "materials": [
         {
-          "item": "scguns:gun_grip",
-          "count": 1
+          "item": "sa_core:screws",
+          "count": 2
         },
         {
           "item": "minecraft:iron_ingot",
-          "count": 1
-        },
-        {
-          "item": "sa_core:screws",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "weapons",
-      "level": 1,
-      "output": "scguns:light_stock",
-      "count": 1,
-      "materials": [
-        {
-          "item": "scguns:wooden_stock",
-          "count": 1
-        },
-        {
-          "item": "fracturepoint:polymer_compound",
           "count": 1
         }
       ]
@@ -7614,7 +7520,7 @@
           "count": 1
         },
         {
-          "item": "minecraft:glass_pane",
+          "item": "minecraft:glass",
           "count": 1
         },
         {
@@ -7691,6 +7597,280 @@
         },
         {
           "item": "minecraft:iron_ingot",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "utility_potion",
+      "level": 2,
+      "output": "survival_instinct:adrenaline_injector",
+      "count": 1,
+      "materials": [
+        {
+          "item": "scguns:needle",
+          "count": 1
+        },
+        {
+          "item": "sa_core:empty_glass_bottle",
+          "count": 1
+        },
+        {
+          "item": "seven_days_medicine:7dtc_goldenseal",
+          "count": 1
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "count": 1
+        }
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Trauma Injector: heals 6 hearts at once (seven_days_medicine traumaItems)."
+    },
+    {
+      "bench": "utility_potion",
+      "level": 1,
+      "output": "survival_instinct:alcohol_wipes",
+      "count": 2,
+      "materials": [
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "count": 1
+        },
+        {
+          "item": "survival_instinct:cloth",
+          "count": 1
+        }
+      ],
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Alcohol Wipes had no recipe."
+    },
+    {
+      "bench": "weapons",
+      "level": 1,
+      "output": "sa_combat:improvised_crossbow",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:stick",
+          "count": 3
+        },
+        {
+          "item": "minecraft:string",
+          "count": 3
+        },
+        {
+          "item": "sa_core:metal_scrap",
+          "count": 2
+        },
+        {
+          "item": "sa_core:duct_tape",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "weapons",
+      "level": 2,
+      "output": "sa_combat:compound_bow",
+      "count": 1,
+      "materials": [
+        {
+          "item": "scguns:treated_iron_ingot",
+          "count": 2
+        },
+        {
+          "item": "fracturepoint:polymer_compound",
+          "count": 2
+        },
+        {
+          "item": "minecraft:string",
+          "count": 4
+        },
+        {
+          "item": "seven_days_salvage:7dtc_mechanical_component",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 1,
+      "output": "sa_combat:improvised_bolt",
+      "count": 8,
+      "materials": [
+        {
+          "item": "minecraft:stick",
+          "count": 4
+        },
+        {
+          "item": "minecraft:flint",
+          "count": 2
+        },
+        {
+          "item": "minecraft:feather",
+          "count": 2
+        },
+        {
+          "item": "sa_core:nails",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 2,
+      "output": "sa_combat:tactical_bolt",
+      "count": 8,
+      "materials": [
+        {
+          "item": "minecraft:stick",
+          "count": 4
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1
+        },
+        {
+          "item": "minecraft:feather",
+          "count": 2
+        },
+        {
+          "item": "fracturepoint:polymer_compound",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 1,
+      "output": "sa_combat:molotov",
+      "count": 1,
+      "materials": [
+        {
+          "item": "sa_core:empty_glass_bottle",
+          "count": 1
+        },
+        {
+          "item": "survival_instinct:cloth",
+          "count": 1
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 1,
+      "output": "sa_combat:smoke_grenade",
+      "count": 1,
+      "materials": [
+        {
+          "item": "sa_core:metal_scrap",
+          "count": 2
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 2
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 2,
+      "output": "sa_combat:pipe_bomb",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "sa_core:duct_tape",
+          "count": 1
+        },
+        {
+          "item": "sa_core:copper_wire",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 2,
+      "output": "sa_combat:nail_bomb",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "sa_core:nails",
+          "count": 8
+        },
+        {
+          "item": "sa_core:duct_tape",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 3,
+      "output": "sa_combat:frag_grenade",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 4
+        },
+        {
+          "item": "seven_days_salvage:7dtc_volatile_compound",
+          "count": 1
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "bench": "ordnance",
+      "level": 3,
+      "output": "sa_combat:incendiary_grenade",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 2
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "count": 3
+        },
+        {
+          "item": "seven_days_salvage:7dtc_volatile_compound",
+          "count": 1
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
           "count": 1
         }
       ]

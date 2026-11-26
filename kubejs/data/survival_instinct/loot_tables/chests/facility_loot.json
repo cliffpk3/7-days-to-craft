@@ -115,12 +115,16 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 27,
           "functions": [
             {
               "function": "set_count",
-              "count": 1
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
             }
           ]
         },
@@ -165,28 +169,30 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:coal",
+          "name": "sa_core:metal_scrap",
           "weight": 20,
           "functions": [
             {
               "function": "set_count",
               "count": {
-                "min": 0,
-                "max": 5
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
               }
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:quartz",
+          "name": "seven_days_salvage:7dtc_chemical",
           "weight": 20,
           "functions": [
             {
               "function": "set_count",
               "count": {
-                "min": 0,
-                "max": 12
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
               }
             }
           ]
@@ -812,18 +818,23 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 240
+        },
+        {
+          "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
-          "weight": 60
+          "weight": 180
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:adrenaline_injector",
-          "weight": 40
+          "weight": 120
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:morphine_injector",
-          "weight": 40
+          "weight": 120
         }
       ],
       "name": "seven_days_medical_common"
@@ -1377,7 +1388,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:copper_repair_kit",
+          "name": "sa_combat:repair_kit_i",
           "weight": 3,
           "functions": [
             {
@@ -1563,7 +1574,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:iron_repair_kit",
+          "name": "sa_combat:repair_kit_ii",
           "weight": 3
         },
         {
@@ -1708,7 +1719,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:golden_repair_kit",
+          "name": "sa_combat:repair_kit_iii",
           "weight": 2
         },
         {

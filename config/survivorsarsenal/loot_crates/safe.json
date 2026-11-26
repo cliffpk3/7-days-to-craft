@@ -70,14 +70,11 @@
         },
         {
           "matches": [
-            "#sa_decor:valuables",
             "sa_core:money",
             "sa_core:money_bundle",
             "sa_core:cellphone",
             "sa_core:camera",
             "sa_core:classic_watch",
-            "sa_combat:currency_wallet",
-            "minecraft:emerald",
             "minecraft:gold_nugget"
           ],
           "weight": 8,
@@ -88,7 +85,7 @@
           }
         },
         {
-          "item": "minecraft:emerald",
+          "item": "sa_core:money",
           "weight": 3,
           "chance": 0.18,
           "count": {
@@ -127,7 +124,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -156,7 +153,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -176,7 +173,7 @@
         {
           "weight": 2,
           "chance": 0.16,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1

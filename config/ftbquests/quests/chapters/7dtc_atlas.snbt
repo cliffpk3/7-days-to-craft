@@ -1,0 +1,58 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_atlas"
+	group: "7D7C000000000001"
+	icon: "minecraft:filled_map"
+	id: "7D7CA90000000000"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.atlas.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.atlas.1.description.1}"]
+			icon: "minecraft:filled_map"
+			id: "7D7C110000000060"
+			invisible: true
+			tasks: [{
+				advancement: "seven_days_to_craft:atlas/found_local_map"
+				criterion: "completed"
+				id: "7D7C1B0000000060"
+				title: "{7dtc.quest.atlas.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.atlas.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7C110000000060"]
+			subtitle: "{7dtc:text key:7dtc.quest.atlas.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.atlas.2.description.1}", "{7dtc:text key:7dtc.quest.atlas.2.description.2}"]
+			icon: "map_atlases:atlas"
+			id: "7D7C110000000061"
+			tasks: [
+				{
+					icon: "map_atlases:atlas"
+					advancement: "seven_days_to_craft:atlas/craft_atlas"
+					criterion: "completed"
+					id: "7D7C1B0000000061"
+					title: "{7dtc.quest.atlas.2.task_title.1}"
+					type: "advancement"
+				}
+				{
+					advancement: "seven_days_to_craft:atlas/add_local_map"
+					criterion: "completed"
+					id: "7D7C1B0000000062"
+					title: "{7dtc.quest.atlas.2.task_title.2}"
+					type: "advancement"
+				}
+			]
+			title: "{7dtc.quest.atlas.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.atlas}"
+}

@@ -1,0 +1,1847 @@
+{
+	"sa_combat:donut": {
+		"n": 4,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:sardine_can": {
+		"n": 6,
+		"s": 0.75,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:tropical_fish": {
+		"n": 1,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:bandage": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:orange_juice": {
+		"n": 4,
+		"s": 1.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:porkchop": {
+		"n": 3,
+		"s": 0.3,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:chocolate_bar": {
+		"n": 2,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_pineapple_open": {
+		"n": 5,
+		"s": 0.55,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:syringe_drug": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:berry_juice_box": {
+		"n": 3,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:rotten_flesh": {
+		"n": 4,
+		"s": 0.1,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				600,
+				0,
+				0.8
+			]
+		]
+	},
+	"sa_combat:canned_chilli_open": {
+		"n": 7,
+		"s": 0.75,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:dried_kelp": {
+		"n": 1,
+		"s": 0.3,
+		"meat": false,
+		"fast": true,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:raw_cheese_pastel": {
+		"n": 1,
+		"s": 0.03,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				160,
+				0,
+				1.0
+			]
+		]
+	},
+	"minecraft:glow_berries": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:candys": {
+		"n": 2,
+		"s": 0.15,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:morphine_injector": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:taco_rotten": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"refurbished_furniture:cheese_sandwich": {
+		"n": 6,
+		"s": 0.5,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:spider_eye": {
+		"n": 2,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				100,
+				0,
+				1.0
+			]
+		]
+	},
+	"survival_instinct:blue_soda": {
+		"n": 1,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:wind_pastel": {
+		"n": 4,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:burrito": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:energy_bar": {
+		"n": 4,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"refurbished_furniture:sweet_berry_jam_toast": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:carrot": {
+		"n": 3,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:pufferfish": {
+		"n": 1,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				1200,
+				1,
+				1.0
+			],
+			[
+				"effect.minecraft.hunger",
+				300,
+				2,
+				1.0
+			],
+			[
+				"effect.minecraft.nausea",
+				300,
+				0,
+				1.0
+			]
+		]
+	},
+	"minecraft:cooked_rabbit": {
+		"n": 5,
+		"s": 0.6,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:guarana_soda": {
+		"n": 2,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:antibiotics": {
+		"n": 1,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:cheese_burger": {
+		"n": 8,
+		"s": 0.75,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:homemade_bandage": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"zombie_extreme:green_apple": {
+		"n": 4,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:toast": {
+		"n": 3,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_dog_food_open": {
+		"n": 3,
+		"s": 0.25,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_evaporated_milk_open": {
+		"n": 4,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"refurbished_furniture:meatlovers_pizza_slice": {
+		"n": 8,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.haste",
+				100,
+				0,
+				1.0
+			]
+		]
+	},
+	"sa_combat:canned_fruit_beverage_open": {
+		"n": 4,
+		"s": 0.5,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:big_burger": {
+		"n": 8,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"refurbished_furniture:cheese_toastie": {
+		"n": 6,
+		"s": 0.7,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:apple_juice": {
+		"n": 3,
+		"s": 1.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:tomato_soup": {
+		"n": 7,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:canned_soup": {
+		"n": 4,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:honey_bottle": {
+		"n": 6,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:military_can": {
+		"n": 6,
+		"s": 0.75,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:coxinha": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:golden_carrot": {
+		"n": 6,
+		"s": 1.2,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:analgesic": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:fanta_grape_soda": {
+		"n": 2,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:pastel_dough": {
+		"n": 1,
+		"s": 0.03,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				160,
+				0,
+				1.0
+			]
+		]
+	},
+	"survival_instinct:rice_cookie": {
+		"n": 3,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_corned_beef_open": {
+		"n": 8,
+		"s": 0.85,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:waffles": {
+		"n": 5,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:butter": {
+		"n": 1,
+		"s": 0.08,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:mushroom_stew": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:dog_food": {
+		"n": 5,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:chorus_fruit": {
+		"n": 4,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:beef": {
+		"n": 3,
+		"s": 0.3,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:gallon_of_water": {
+		"n": 2,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:cereal_kelloggys_flakes": {
+		"n": 1,
+		"s": 0.08,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:gasoline_can": {
+		"n": 12,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:canned_spaghetti_bolognese_open": {
+		"n": 8,
+		"s": 0.85,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:pacoquita": {
+		"n": 3,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:fruit_jam": {
+		"n": 3,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:pumpkin_pie": {
+		"n": 8,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_carrots_open": {
+		"n": 4,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"refurbished_furniture:cheese": {
+		"n": 2,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_beans_open": {
+		"n": 5,
+		"s": 0.55,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:chicken": {
+		"n": 2,
+		"s": 0.3,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				600,
+				0,
+				0.3
+			]
+		]
+	},
+	"refurbished_furniture:glow_berry_jam_toast": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:syringe_stimulator": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:poisonous_potato": {
+		"n": 2,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				100,
+				0,
+				0.6
+			]
+		]
+	},
+	"survival_instinct:medkit_bag": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:canned_potato_open": {
+		"n": 6,
+		"s": 0.65,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:monster_can": {
+		"n": 4,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"zombie_extreme:syringe_adrenaline": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:morphine_syringe": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:bread": {
+		"n": 5,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:melon_slice": {
+		"n": 2,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:cheese_bread": {
+		"n": 4,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:cooked_chicken": {
+		"n": 6,
+		"s": 0.6,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:cereal_fruit_loops_flakes": {
+		"n": 1,
+		"s": 0.08,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_peas_open": {
+		"n": 4,
+		"s": 0.5,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:peanut_butter": {
+		"n": 5,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:cooked_beef": {
+		"n": 8,
+		"s": 0.8,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:bottle_of_water": {
+		"n": 1,
+		"s": 0.2,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"zombie_extreme:whiskey": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:potato_chips": {
+		"n": 4,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:sniksnak_bar": {
+		"n": 4,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:peach_juice_bottle": {
+		"n": 4,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_mushroom_soup_open": {
+		"n": 6,
+		"s": 0.65,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:potato": {
+		"n": 1,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:red_soda": {
+		"n": 1,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"zombie_extreme:experimental_pill": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:beer": {
+		"n": 2,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:raw_coxinha": {
+		"n": 1,
+		"s": 0.03,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				160,
+				0,
+				1.0
+			]
+		]
+	},
+	"sa_combat:canned_corn_open": {
+		"n": 4,
+		"s": 0.5,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:dizziness_pill": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:tuna_can": {
+		"n": 5,
+		"s": 0.75,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:hot_dog_rotten": {
+		"n": 3,
+		"s": 0.15,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"survival_instinct:rotten_orange": {
+		"n": 2,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:toast_rotten": {
+		"n": 1,
+		"s": 0.05,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"survival_instinct:adrenaline_injector": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"refurbished_furniture:vegetable_pizza_slice": {
+		"n": 5,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:cola": {
+		"n": 2,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:meat_pastel": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:cheese_chips": {
+		"n": 4,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_fruit_cocktail_open": {
+		"n": 5,
+		"s": 0.55,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:blood_syringe": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:coxinha_dough": {
+		"n": 1,
+		"s": 0.03,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				160,
+				0,
+				1.0
+			]
+		]
+	},
+	"zombie_extreme:canned_beans": {
+		"n": 5,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:bean_can": {
+		"n": 7,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:smirkers_bar": {
+		"n": 4,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:lemon_soda": {
+		"n": 1,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:fanta_orange_soda": {
+		"n": 2,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:rabbit": {
+		"n": 3,
+		"s": 0.3,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:big_burger_rotten": {
+		"n": 4,
+		"s": 0.2,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"minecraft:golden_apple": {
+		"n": 4,
+		"s": 1.2,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": [
+			[
+				"effect.minecraft.regeneration",
+				100,
+				1,
+				1.0
+			],
+			[
+				"effect.minecraft.absorption",
+				2400,
+				0,
+				1.0
+			]
+		]
+	},
+	"minecraft:suspicious_stew": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:chips": {
+		"n": 2,
+		"s": 0.15,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:milk_box": {
+		"n": 3,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:taco": {
+		"n": 5,
+		"s": 0.5,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:burrito_rotten": {
+		"n": 3,
+		"s": 0.15,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"zombie_extreme:vodka": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:rotten_coxinha": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"sa_combat:biscuit": {
+		"n": 3,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:saltine_cracker": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:experimental_serum": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:waffles_rotten": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"survival_instinct:rotten_apple": {
+		"n": 2,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:soda": {
+		"n": 2,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:sweet_berries": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:syringe_night_vision": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:canned_tuna": {
+		"n": 7,
+		"s": 0.75,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:burger": {
+		"n": 7,
+		"s": 0.65,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:cheese_burger_rotten": {
+		"n": 3,
+		"s": 0.15,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"sa_combat:granola_bar": {
+		"n": 4,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:biscuit_rotten": {
+		"n": 1,
+		"s": 0.05,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"survival_instinct:tequila": {
+		"n": 2,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:brigadeiro": {
+		"n": 3,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:apple_juice_box": {
+		"n": 3,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:energy_can": {
+		"n": 4,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:whiskey": {
+		"n": 2,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:gallon_of_milk": {
+		"n": 5,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:grape_juice_box": {
+		"n": 3,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:hot_dog": {
+		"n": 6,
+		"s": 0.55,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:milk": {
+		"n": 3,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:beetroot": {
+		"n": 1,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:canned_food": {
+		"n": 8,
+		"s": 0.85,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:raw_wind_pastel": {
+		"n": 1,
+		"s": 0.03,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				160,
+				0,
+				1.0
+			]
+		]
+	},
+	"sa_combat:pineapple_juice_bottle": {
+		"n": 4,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:pill_against_radiation": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:cooked_cod": {
+		"n": 5,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:pill_anti_hunger": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:orange_juice_box": {
+		"n": 3,
+		"s": 0.45,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:mutton": {
+		"n": 2,
+		"s": 0.3,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:pizza": {
+		"n": 4,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"refurbished_furniture:toast": {
+		"n": 1,
+		"s": 0.3,
+		"meat": false,
+		"fast": true,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:cheese": {
+		"n": 3,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:pill_psycho": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:cookie": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:rabbit_stew": {
+		"n": 10,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:enchanted_golden_apple": {
+		"n": 4,
+		"s": 1.2,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": [
+			[
+				"effect.minecraft.regeneration",
+				400,
+				1,
+				1.0
+			],
+			[
+				"effect.minecraft.resistance",
+				6000,
+				0,
+				1.0
+			],
+			[
+				"effect.minecraft.fire_resistance",
+				6000,
+				0,
+				1.0
+			],
+			[
+				"effect.minecraft.absorption",
+				2400,
+				3,
+				1.0
+			]
+		]
+	},
+	"minecraft:apple": {
+		"n": 4,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:cooked_mutton": {
+		"n": 6,
+		"s": 0.8,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:meat_can": {
+		"n": 8,
+		"s": 0.85,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:canned_fruit": {
+		"n": 5,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_sardines": {
+		"n": 7,
+		"s": 0.75,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:orange": {
+		"n": 3,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:chips": {
+		"n": 1,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:survival_medkit": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:cooked_porkchop": {
+		"n": 8,
+		"s": 0.8,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:cod": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:cod_can": {
+		"n": 6,
+		"s": 0.75,
+		"meat": true,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:syringe_antidote": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"zombie_extreme:cat_food": {
+		"n": 5,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:burger_rotten": {
+		"n": 3,
+		"s": 0.15,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"sa_combat:canned_vegetable_soup_open": {
+		"n": 6,
+		"s": 0.65,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:donut_rotten": {
+		"n": 1,
+		"s": 0.05,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.hunger",
+				300,
+				0,
+				0.85
+			],
+			[
+				"effect.minecraft.nausea",
+				120,
+				0,
+				0.2
+			]
+		]
+	},
+	"zombie_extreme:canned_apples": {
+		"n": 6,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:fruit_can": {
+		"n": 6,
+		"s": 0.7,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:raw_meat_pastel": {
+		"n": 1,
+		"s": 0.03,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": [
+			[
+				"effect.minecraft.poison",
+				160,
+				0,
+				1.0
+			]
+		]
+	},
+	"zombie_extreme:rotten_apple": {
+		"n": 1,
+		"s": 0.3,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:bandage": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"survival_instinct:adrenaline_syringe": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"zombie_extreme:pill_night_vision": {
+		"n": 0,
+		"s": 0.0,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"minecraft:beetroot_soup": {
+		"n": 6,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:salmon": {
+		"n": 2,
+		"s": 0.1,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:baked_potato": {
+		"n": 5,
+		"s": 0.6,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"minecraft:cooked_salmon": {
+		"n": 6,
+		"s": 0.8,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"refurbished_furniture:bread_slice": {
+		"n": 1,
+		"s": 0.2,
+		"meat": false,
+		"fast": true,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:pepsi": {
+		"n": 2,
+		"s": 0.25,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"zombie_extreme:canned_stew": {
+		"n": 6,
+		"s": 0.75,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"survival_instinct:wine": {
+		"n": 2,
+		"s": 0.4,
+		"meat": false,
+		"fast": false,
+		"always": true,
+		"fx": []
+	},
+	"sa_combat:chocolate_bar": {
+		"n": 4,
+		"s": 0.35,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	},
+	"sa_combat:canned_peaches_open": {
+		"n": 5,
+		"s": 0.55,
+		"meat": false,
+		"fast": false,
+		"always": false,
+		"fx": []
+	}
+}

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "modstructureabandoned:military",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 35,
+    "separation": 34,
+    "salt": 1068470337,
+    "frequency": 0.0
+  }
+}

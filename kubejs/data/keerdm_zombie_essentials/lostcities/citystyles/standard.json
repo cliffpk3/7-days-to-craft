@@ -152,7 +152,7 @@
         "value": "lostcities:policestation"
       },
       {
-        "factor": 0.05,
+        "factor": 0.15,
         "value": "lostcities:tv_tower"
       },
       {

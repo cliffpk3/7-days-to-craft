@@ -63,8 +63,8 @@
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 8.0,
-        "min": 5.0
+        "max": 7,
+        "min": 4
       }
     },
     {
@@ -77,13 +77,13 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 8.0,
-                "min": 4.0
+                "min": 1,
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:emerald",
+          "name": "sa_core:money",
           "weight": 5
         },
         {
@@ -93,13 +93,13 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 2.0,
-                "min": 1.0
+                "min": 1,
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:diamond",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 5
         },
         {
@@ -121,7 +121,7 @@
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 3.0,
+        "max": 3,
         "min": 1.0
       }
     },
@@ -159,7 +159,8 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:cooked_cod"
+          "name": "minecraft:cooked_cod",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -174,10 +175,11 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:cooked_salmon"
+          "name": "minecraft:cooked_salmon",
+          "weight": 1
         }
       ],
-      "rolls": 2.0
+      "rolls": 2
     },
     {
       "bonus_rolls": 0.0,
@@ -195,7 +197,7 @@
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 2.0,
+        "max": 2,
         "min": 0.0
       }
     }

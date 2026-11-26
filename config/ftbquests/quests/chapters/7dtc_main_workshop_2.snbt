@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_workshop_2"
+	group: "7D7C000000000001"
+	icon: "seven_days_workbenches:elite_mechanism"
+	id: "7D7CA50000000000"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CA41000000003"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_2.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_2.1.description.1}"]
+			icon: "seven_days_workbenches:elite_mechanism"
+			id: "7D7CA51000000001"
+			tasks: [
+				{
+					id: "7D7CA52000000001"
+					item: "seven_days_workbenches:elite_mechanism"
+					type: "item"
+					consume_items: false
+					title: "{7dtc.quest.main_workshop_2.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_2.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA51000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_2.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_2.2.description.1}"]
+			icon: "survival_instinct:steellium"
+			id: "7D7CA51000000002"
+			tasks: [
+				{
+					id: "7D7CA52000000002"
+					item: "survival_instinct:steellium"
+					type: "item"
+					consume_items: false
+					title: "{7dtc.quest.main_workshop_2.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_2.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA51000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_2.3.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_2.3.description.1}", "{7dtc:text key:7dtc.quest.main_workshop_2.3.description.2}"]
+			icon: "seven_days_workbenches:7dtc_central_forge"
+			id: "7D7CA51000000003"
+			tasks: [
+				{
+					id: "7D7CA52000000003"
+					advancement: "seven_days_workbenches:workbenches/weapons_workbench_level_2"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_workshop_2.3.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_2.3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA51000000003"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_2.4.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_2.4.description.1}"]
+			icon: "seven_days_workbenches:weapons_workbench"
+			id: "7D7CA51000000004"
+			rewards: [
+				{
+					count: 1
+					id: "7D7CA53000000040"
+					item: "seven_days_workbenches:medium_supply_bundle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					icon: "seven_days_workbenches:weapons_workbench"
+					id: "7D7CA52000000004"
+					advancement: "7dtc:main/craft_level_2"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_workshop_2.4.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_2.4.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_workshop_2}"
+}

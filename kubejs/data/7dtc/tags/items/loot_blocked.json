@@ -1,0 +1,1065 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "iron_repair_kits:copper_repair_kit",
+      "required": false
+    },
+    {
+      "id": "iron_repair_kits:golden_repair_kit",
+      "required": false
+    },
+    {
+      "id": "iron_repair_kits:iron_repair_kit",
+      "required": false
+    },
+    {
+      "id": "sa_combat:acoustic_guitar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:adrenaline",
+      "required": false
+    },
+    {
+      "id": "sa_combat:alcohol_wipes",
+      "required": false
+    },
+    {
+      "id": "sa_combat:aluminum_baseball_bat",
+      "required": false
+    },
+    {
+      "id": "sa_combat:armor_plate_i",
+      "required": false
+    },
+    {
+      "id": "sa_combat:armor_plate_ii",
+      "required": false
+    },
+    {
+      "id": "sa_combat:armor_plate_iii",
+      "required": false
+    },
+    {
+      "id": "sa_combat:arsenal_table",
+      "required": false
+    },
+    {
+      "id": "sa_combat:ashen_machete",
+      "required": false
+    },
+    {
+      "id": "sa_combat:bandage",
+      "required": false
+    },
+    {
+      "id": "sa_combat:bandage_sterilized",
+      "required": false
+    },
+    {
+      "id": "sa_combat:barbed_baseball_bat",
+      "required": false
+    },
+    {
+      "id": "sa_combat:barbell",
+      "required": false
+    },
+    {
+      "id": "sa_combat:baseball_bat",
+      "required": false
+    },
+    {
+      "id": "sa_combat:baseball_bat1",
+      "required": false
+    },
+    {
+      "id": "sa_combat:baseball_bat_module",
+      "required": false
+    },
+    {
+      "id": "sa_combat:black_tactical_vest",
+      "required": false
+    },
+    {
+      "id": "sa_combat:blood_bag",
+      "required": false
+    },
+    {
+      "id": "sa_combat:blood_bag_empty",
+      "required": false
+    },
+    {
+      "id": "sa_combat:blue_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:blue_jeans",
+      "required": false
+    },
+    {
+      "id": "sa_combat:blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:boxing_gloves",
+      "required": false
+    },
+    {
+      "id": "sa_combat:boxing_gloves_with_knives",
+      "required": false
+    },
+    {
+      "id": "sa_combat:broken_glass_bottle",
+      "required": false
+    },
+    {
+      "id": "sa_combat:broken_glass_spear",
+      "required": false
+    },
+    {
+      "id": "sa_combat:broom",
+      "required": false
+    },
+    {
+      "id": "sa_combat:brutalizer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:brutalizer_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:c4",
+      "required": false
+    },
+    {
+      "id": "sa_combat:c4_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:chainsaw",
+      "required": false
+    },
+    {
+      "id": "sa_combat:chainsaw_sword",
+      "required": false
+    },
+    {
+      "id": "sa_combat:chainsaw_sword_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:cleaver",
+      "required": false
+    },
+    {
+      "id": "sa_combat:combat_knife",
+      "required": false
+    },
+    {
+      "id": "sa_combat:compound_bow_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:crushed_blue_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:crushed_green_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:crushed_red_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:crushed_yellow_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:currency_wallet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:double_fire_axe_hammer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:double_fire_axe_hammer_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:duffel_bag_black",
+      "required": false
+    },
+    {
+      "id": "sa_combat:duffel_bag_blue",
+      "required": false
+    },
+    {
+      "id": "sa_combat:duffel_bag_red",
+      "required": false
+    },
+    {
+      "id": "sa_combat:duffel_bag_yellow",
+      "required": false
+    },
+    {
+      "id": "sa_combat:electric_baseball_bat",
+      "required": false
+    },
+    {
+      "id": "sa_combat:electric_guitar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:fire_axe",
+      "required": false
+    },
+    {
+      "id": "sa_combat:firefighter_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:firefighter_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:firefighter_jacket",
+      "required": false
+    },
+    {
+      "id": "sa_combat:firefighter_pants",
+      "required": false
+    },
+    {
+      "id": "sa_combat:first_aid_kit",
+      "required": false
+    },
+    {
+      "id": "sa_combat:first_aid_spray",
+      "required": false
+    },
+    {
+      "id": "sa_combat:flashlight",
+      "required": false
+    },
+    {
+      "id": "sa_combat:garbage_bag",
+      "required": false
+    },
+    {
+      "id": "sa_combat:gauntlet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:gauntlet_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:golf_stick",
+      "required": false
+    },
+    {
+      "id": "sa_combat:green_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:green_t_shirt",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hammer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hazmat_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hazmat_chestplate",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hazmat_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hazmat_leggings",
+      "required": false
+    },
+    {
+      "id": "sa_combat:heavy_hammer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hiking_backpack_black",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hiking_backpack_blue",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hiking_backpack_green",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hiking_backpack_red",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hunting_knife",
+      "required": false
+    },
+    {
+      "id": "sa_combat:hunting_knife_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:ice_axe",
+      "required": false
+    },
+    {
+      "id": "sa_combat:improvised_great_axe",
+      "required": false
+    },
+    {
+      "id": "sa_combat:improvised_great_axe_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:improvised_hazmat_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:improvised_hazmat_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:improvised_hazmat_pants",
+      "required": false
+    },
+    {
+      "id": "sa_combat:improvised_hazmat_suit",
+      "required": false
+    },
+    {
+      "id": "sa_combat:iron_machete",
+      "required": false
+    },
+    {
+      "id": "sa_combat:katana",
+      "required": false
+    },
+    {
+      "id": "sa_combat:katana_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:keytar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:kitchen_knife",
+      "required": false
+    },
+    {
+      "id": "sa_combat:kitchen_knife_spear",
+      "required": false
+    },
+    {
+      "id": "sa_combat:knuckle_punch",
+      "required": false
+    },
+    {
+      "id": "sa_combat:land_mine_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:leather_backpack",
+      "required": false
+    },
+    {
+      "id": "sa_combat:leon_s_kennedy_jacket",
+      "required": false
+    },
+    {
+      "id": "sa_combat:lucille",
+      "required": false
+    },
+    {
+      "id": "sa_combat:lucille_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:manhole_shield",
+      "required": false
+    },
+    {
+      "id": "sa_combat:military_backpack_blue",
+      "required": false
+    },
+    {
+      "id": "sa_combat:military_backpack_camo",
+      "required": false
+    },
+    {
+      "id": "sa_combat:military_backpack_desert",
+      "required": false
+    },
+    {
+      "id": "sa_combat:military_backpack_green",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_gb_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_gg_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_ggb_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_ggg_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_ggr_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_ggy_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_gr_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_grb_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_gry_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_gy_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_gyb_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:mixed_rb_herbs",
+      "required": false
+    },
+    {
+      "id": "sa_combat:morphine",
+      "required": false
+    },
+    {
+      "id": "sa_combat:nail_gun",
+      "required": false
+    },
+    {
+      "id": "sa_combat:nailed_plank",
+      "required": false
+    },
+    {
+      "id": "sa_combat:painkiller",
+      "required": false
+    },
+    {
+      "id": "sa_combat:painkiller_pills",
+      "required": false
+    },
+    {
+      "id": "sa_combat:pipe",
+      "required": false
+    },
+    {
+      "id": "sa_combat:pipe_wrench",
+      "required": false
+    },
+    {
+      "id": "sa_combat:plank",
+      "required": false
+    },
+    {
+      "id": "sa_combat:plaster",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_baton",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_chestplate",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_leggings",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_shield",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_shield_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:police_vest",
+      "required": false
+    },
+    {
+      "id": "sa_combat:rake",
+      "required": false
+    },
+    {
+      "id": "sa_combat:red_herb",
+      "required": false
+    },
+    {
+      "id": "sa_combat:remote_detonator",
+      "required": false
+    },
+    {
+      "id": "sa_combat:rolling_pin",
+      "required": false
+    },
+    {
+      "id": "sa_combat:rpd_police_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:rpd_police_hat",
+      "required": false
+    },
+    {
+      "id": "sa_combat:rpd_police_pants",
+      "required": false
+    },
+    {
+      "id": "sa_combat:rpd_police_uniform",
+      "required": false
+    },
+    {
+      "id": "sa_combat:satchel_black",
+      "required": false
+    },
+    {
+      "id": "sa_combat:satchel_brown",
+      "required": false
+    },
+    {
+      "id": "sa_combat:satchel_green",
+      "required": false
+    },
+    {
+      "id": "sa_combat:satchel_white",
+      "required": false
+    },
+    {
+      "id": "sa_combat:saw_baseball_bat",
+      "required": false
+    },
+    {
+      "id": "sa_combat:sawblade_axe",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_chestplate",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_hammer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_knife",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_knife_spear",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_leggings",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_nail_punch",
+      "required": false
+    },
+    {
+      "id": "sa_combat:scrap_shield",
+      "required": false
+    },
+    {
+      "id": "sa_combat:screwdrive",
+      "required": false
+    },
+    {
+      "id": "sa_combat:sledgehammer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:small_backpack_black",
+      "required": false
+    },
+    {
+      "id": "sa_combat:small_backpack_blue",
+      "required": false
+    },
+    {
+      "id": "sa_combat:small_backpack_green",
+      "required": false
+    },
+    {
+      "id": "sa_combat:small_backpack_pink",
+      "required": false
+    },
+    {
+      "id": "sa_combat:splint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:stamina_boost",
+      "required": false
+    },
+    {
+      "id": "sa_combat:stamina_boost_pills",
+      "required": false
+    },
+    {
+      "id": "sa_combat:stim_shot",
+      "required": false
+    },
+    {
+      "id": "sa_combat:stop_sign",
+      "required": false
+    },
+    {
+      "id": "sa_combat:stop_sign_shield",
+      "required": false
+    },
+    {
+      "id": "sa_combat:stun_baton",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tactical_crossbow",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tactical_crossbow_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tactical_tomahawk",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tetanus_king",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tetanus_king_blueprint",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tire_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tire_chestplate",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tire_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tire_leggings",
+      "required": false
+    },
+    {
+      "id": "sa_combat:trash_lid_shield",
+      "required": false
+    },
+    {
+      "id": "sa_combat:tube",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_chestplate",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_corp_boots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_corp_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_corp_pants",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_corp_uniform",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_helmet",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_leggings",
+      "required": false
+    },
+    {
+      "id": "sa_combat:umbrella_vest",
+      "required": false
+    },
+    {
+      "id": "sa_combat:weapon_parts",
+      "required": false
+    },
+    {
+      "id": "sa_combat:wooden_spear",
+      "required": false
+    },
+    {
+      "id": "sa_combat:yellow_herb",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bandage",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:birdsnest",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:black_ops_cargo",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:black_ops_magnetic_card",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:burning_land_oil_shale",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:camera",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:cash_register",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:cloth_bandage",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:computer_monitor",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:concrete_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:cupboard",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:dead_body",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:decomposing_backpack",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:deepslate_aluminum",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:deepslate_lead",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:deepslate_steel",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:deepslate_thorium",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:deepslate_tin",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:drinks_vending_machine",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:empty_cans",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:experimental_serum",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:fittings",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:fridge",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:fulguria_fuel_rod",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignot_infected_steel",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignot_infected_titan",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignot_thorium",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:infected_flesh",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:iron_table",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:kitchen_stove",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:lamp",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:magnetic_card",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:medicine_box",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:metal_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:microwave",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:military_cargo",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:night_stand",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:oil_shale",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:oil_shale_sand",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ore_aluminum",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ore_lead",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ore_steel",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ore_tin",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ore_titan",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:pipe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:plastic_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:radiation_block",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:radio_installation",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:raw_plastic",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:raw_thorium",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:raw_tin",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:rubber",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:sand_bag",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:saw_blade",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:shelf",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:spit_inflated",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:spotlight",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_blade",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:syringe_adrenaline",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:syringe_antidote",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:syringe_drug",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:syringe_night_vision",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:syringe_stimulator",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:thorium_ore",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:thorium_rod",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:tool_box",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:trader_table",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:trash_bucket",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:tube_tv",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:vending_machine",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:washing_machine",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:wire",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:wooden_barricades",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:wooden_chair",
+      "required": false
+    }
+  ]
+}

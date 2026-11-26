@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "abandoned_mcp:mcp",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "berezka_api:berezkas_structure_placement",
+    "spacing": 40,
+    "separation": 30,
+    "salt": 25042649
+  }
+}

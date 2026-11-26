@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:nail",
+          "name": "sa_core:nails",
           "weight": 2,
           "functions": [
             {
@@ -53,29 +53,30 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:lapis_lazuli",
+          "name": "survival_instinct:electronic_scrap",
           "weight": 1,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 6
+                "max": 3
               }
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:gunpowder",
+          "name": "sa_core:screws",
           "weight": 1,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 2,
-                "type": "minecraft:uniform"
+                "max": 3
               }
             }
           ]
@@ -96,14 +97,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:coal",
+          "name": "sa_core:metal_scrap",
           "weight": 1,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 6
+                "max": 3
               }
             }
           ]
@@ -1415,7 +1417,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 1,
           "functions": [
             {

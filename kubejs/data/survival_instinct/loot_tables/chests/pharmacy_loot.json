@@ -96,6 +96,20 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bandage",
+          "weight": 160,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
           "weight": 80,
           "functions": [
             {
@@ -110,7 +124,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:cloth",
-          "weight": 120,
+          "weight": 360,
           "functions": [
             {
               "function": "set_count",
@@ -124,7 +138,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:medkit_bag",
-          "weight": 20,
+          "weight": 60,
           "functions": [
             {
               "function": "set_count",
@@ -285,15 +299,7 @@
           "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
           "weight": 20,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          "functions": []
         },
         {
           "type": "minecraft:item",
@@ -323,22 +329,27 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bandage",
+          "weight": 240
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
           "weight": 120
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
-          "weight": 60
+          "weight": 180
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:adrenaline_injector",
-          "weight": 40
+          "weight": 120
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:morphine_injector",
-          "weight": 40
+          "weight": 120
         }
       ],
       "name": "seven_days_medical_common"
@@ -418,7 +429,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
           "weight": 1
         }
       ]
@@ -480,6 +491,21 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bandage",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
           "weight": 4,
           "functions": [
             {
@@ -495,7 +521,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:alcohol_wipes",
-          "weight": 3,
+          "weight": 9,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -510,7 +536,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:cloth",
-          "weight": 3,
+          "weight": 9,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -525,16 +551,38 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:analgesic",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
-          "weight": 1
+          "weight": 9
         }
       ],
       "functions": [],
       "name": "7dtc_signature"
+    },
+    {
+      "name": "7dtc_lore_clinic_1",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.07
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Do Not Close the Ward\",author:\"Night Shift\",generation:2,pages:['{\"translate\": \"7dtc.doc.clinic_1.1\"}'],7dtc_doc:\"clinic_1\"}"
+            }
+          ]
+        }
+      ]
     }
   ],
   "random_sequence": "survival_instinct:chests/pharmacy_loot"

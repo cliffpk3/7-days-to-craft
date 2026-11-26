@@ -1,7 +1,7 @@
 #Range: 1 ~ 10000
-capacity = 32
+capacity = 3
 #Range: 1 ~ 10000
-repairUses = 12
+repairUses = 3
 #Range: 1 ~ 1200
 cooldownTicksPerTarget = 20
 #Range: 0.1 ~ 100.0
@@ -10,9 +10,9 @@ repairItem = "sa_core:copper_wire"
 
 [barbed_wire]
 	#Range: 1 ~ 10000
-	capacity = 48
+	capacity = 3
 	#Range: 1 ~ 10000
-	repairUses = 16
+	repairUses = 3
 	#Range: 1 ~ 1200
 	cooldownTicksPerTarget = 20
 	#Range: 0.1 ~ 100.0
@@ -21,9 +21,9 @@ repairItem = "sa_core:copper_wire"
 
 [bear_trap]
 	#Range: 1 ~ 10000
-	capacity = 12
+	capacity = 3
 	#Range: 1 ~ 10000
-	repairUses = 4
+	repairUses = 3
 	#Range: 1 ~ 1200
 	cooldownTicksPerTarget = 100
 	#Range: 0.1 ~ 100.0

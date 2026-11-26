@@ -12,67 +12,67 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bean_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tuna_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:sardine_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:fruit_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tomato_soup",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:potato_chips",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:cheese_chips",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:chocolate_bar",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:rice_cookie",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bottle_of_water",
-          "weight": 4
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:red_soda",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:blue_soda",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:lemon_soda",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -88,6 +88,10 @@
           "type": "minecraft:item",
           "name": "survival_instinct:beer",
           "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 14
         }
       ]
     },
@@ -102,7 +106,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:cloth",
-          "weight": 4,
+          "weight": 12,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -117,7 +121,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:thread",
-          "weight": 3,
+          "weight": 9,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -132,32 +136,32 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:string",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:empty_bag",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:garbage_bag",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:polyethylene_sheet",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:nails_box",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "sa_core:battery",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
@@ -177,7 +181,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:homemade_bandage",
-          "weight": 3,
+          "weight": 15,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -192,17 +196,17 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:alcohol_wipes",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:gasoline_can",
-          "weight": 1
+          "weight": 3
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:analgesic",
-          "weight": 1
+          "weight": 3
         }
       ]
     },
@@ -318,7 +322,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "sa_core:gunpowder_bottle",
+          "name": "seven_days_salvage:7dtc_chemical",
           "weight": 5
         },
         {
@@ -349,7 +353,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 1,
           "conditions": [
             {

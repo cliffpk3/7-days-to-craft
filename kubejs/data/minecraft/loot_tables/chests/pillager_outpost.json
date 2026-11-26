@@ -48,7 +48,7 @@
             }
           ],
           "name": "minecraft:potato",
-          "weight": 5
+          "weight": 3
         },
         {
           "type": "minecraft:item",
@@ -64,13 +64,17 @@
             }
           ],
           "name": "minecraft:carrot",
-          "weight": 5
+          "weight": 3
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 4
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 3.0,
-        "min": 2.0
+        "max": 3,
+        "min": 2
       }
     },
     {
@@ -94,7 +98,7 @@
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 3.0,
+        "max": 3,
         "min": 1.0
       }
     },
@@ -181,8 +185,8 @@
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 3.0,
-        "min": 2.0
+        "max": 3,
+        "min": 2
       }
     },
     {

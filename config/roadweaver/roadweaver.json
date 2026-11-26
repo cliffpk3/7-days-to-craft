@@ -21,5 +21,8 @@
     ],
     "enabled": true,
     "structureAvoidanceEnabled": true
+  },
+  "planning": {
+    "initialPlanRadiusChunks": 64
   }
 }

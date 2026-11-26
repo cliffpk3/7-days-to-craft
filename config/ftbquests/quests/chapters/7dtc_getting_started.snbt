@@ -10,42 +10,17 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Welcome to 7 Days to Craft. Craft or use a Crafting Table to establish your first workspace."
-				""
-				"This first step provides light for your first shelter. Craft your personal Core next; the world becomes more dangerous as the fourth day approaches."
-			]
+			subtitle: "{7dtc:text key:7dtc.quest.getting_started.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.getting_started.1.description.1}"]
 			icon: "minecraft:compass"
 			id: "7D7C110000000001"
-			rewards: [{
-				count: 16
-				id: "7D7C1A0000000001"
-				item: "minecraft:torch"
-				type: "item"
-			}]
-			tasks: [{
-				advancement: "seven_days_to_craft:onboarding/crafting_table"
-				criterion: "completed"
-				id: "7D7C1B0000000001"
-				title: "Craft or use a Crafting Table"
-				type: "advancement"
-			}]
-			title: "Welcome, Survivor"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7D7C110000000001"]
-			description: [
-				"Craft the TaCZ Stone Statue yourself, then place your personal Core in the world. Click the single item task to open its recipe."
-				""
-				"Core survival rules begin when you complete this task by placing your statue. After that, a placed Core lets you respawn in Survival. Monsters and other players can damage it. If you move or lose it, your health slowly drains; carrying it drains more slowly. If you die without an active Core, you become a stationary spectator until another survivor restores it."
-				""
-				"Place your own Core to activate its survival rules. Claim the 3 wool for your bed from this quest's reward icon. Each player still needs to craft their own Core."
-			]
-			icon: "tacz:statue"
-			id: "7D7C110000000009"
 			rewards: [
+				{
+					count: 16
+					id: "7D7C1A0000000001"
+					item: "minecraft:torch"
+					type: "item"
+				}
 				{
 					count: 3
 					id: "7D7C1A0000000006"
@@ -53,33 +28,22 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					id: "7D7C1B0000000014"
-					item: {
-						Count: 1b
-						id: "tacz:statue"
-						tag: {
-							7dtcCoreEstablished: 1b
-							display: {Name: '{"text":"Craft and Plant your Core"}'}
-						}
-					}
-					match_nbt: true
-					title: "Craft and Plant your Core"
-					type: "item"
-				}
-			]
-			title: "Establish Your Core"
-			x: 2.0d
+			tasks: [{
+				icon: "minecraft:crafting_table"
+				advancement: "seven_days_to_craft:onboarding/crafting_table"
+				criterion: "completed"
+				id: "7D7C1B0000000001"
+				title: "{7dtc.quest.getting_started.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.getting_started.1.title}"
+			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["7D7C110000000009"]
-			description: [
-				"Use the wool from your Core and gather wooden planks to make a bed, or interact with an existing bed."
-				""
-				"A shared base may already have one. Using it also completes this step and establishes the same progression."
-			]
+			dependencies: ["7D7C110000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.getting_started.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.getting_started.2.description.1}"]
 			icon: "minecraft:red_bed"
 			id: "7D7C110000000008"
 			rewards: [
@@ -91,23 +55,21 @@
 				}
 			]
 			tasks: [{
+				icon: "minecraft:red_bed"
 				advancement: "seven_days_to_craft:onboarding/any_bed"
 				criterion: "completed"
 				id: "7D7C1B0000000009"
-				title: "Craft or interact with any Bed"
+				title: "{7dtc.quest.getting_started.2.task_title.1}"
 				type: "advancement"
 			}]
-			title: "A Place to Sleep"
-			x: 4.0d
+			title: "{7dtc.quest.getting_started.2.title}"
+			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["7D7C110000000008"]
-			description: [
-				"The Central Forge is the main catalog for weapons, equipment, utilities and progression items."
-				""
-				"Craft or interact with the Central Forge and inspect its categories before continuing. It builds the four 7DTC workbenches."
-			]
+			subtitle: "{7dtc:text key:7dtc.quest.getting_started.3.summary}"
+			description: ["{7dtc:text key:7dtc.quest.getting_started.3.description.1}"]
 			icon: "seven_days_workbenches:7dtc_central_forge"
 			id: "7D7C110000000003"
 			rewards: [{
@@ -116,25 +78,21 @@
 				type: "item"
 			}]
 			tasks: [{
+				icon: "seven_days_workbenches:7dtc_central_forge"
 				advancement: "seven_days_to_craft:onboarding/workbench"
 				criterion: "completed"
 				id: "7D7C1B0000000003"
-				title: "Craft or interact with the Central Forge"
+				title: "{7dtc.quest.getting_started.3.task_title.1}"
 				type: "advancement"
 			}]
-			title: "The Workbench"
-			x: 6.0d
+			title: "{7dtc.quest.getting_started.3.title}"
+			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["7D7C110000000003"]
-			description: [
-				"Build the four 7DTC workbenches at the Central Forge (4 logs + 3 copper ingots each) and place all four near your Core. In a team, using a workbench someone else placed also counts."
-				""
-				"Weapons: melee, firearms and attachments. Armor: armor sets. Ordnance: ammo, explosives and turrets. Utility: components, tools and medicine."
-				""
-				"Each workbench upgrades twice. Level 2 needs Elite Mechanisms (dropped by elite zombies); level 3 needs a Boss Core (dropped by bosses). Hover any material to see where to find it."
-			]
+			subtitle: "{7dtc:text key:7dtc.quest.getting_started.4.summary}"
+			description: ["{7dtc:text key:7dtc.quest.getting_started.4.description.1}", "{7dtc:text key:7dtc.quest.getting_started.4.description.2}", "{7dtc:text key:7dtc.quest.getting_started.4.description.3}"]
 			icon: "seven_days_workbenches:weapons_workbench"
 			id: "7D7C110000000030"
 			rewards: [
@@ -156,145 +114,38 @@
 					advancement: "7dtc:onboarding/place_weapons"
 					criterion: "completed"
 					id: "7D7C1B0000000030"
-					title: "Place or use the Weapons Workbench"
+					title: "{7dtc.quest.getting_started.4.task_title.1}"
 					type: "advancement"
 				},
 				{
 					advancement: "7dtc:onboarding/place_armor"
 					criterion: "completed"
 					id: "7D7C1B0000000031"
-					title: "Place or use the Armor Workbench"
+					title: "{7dtc.quest.getting_started.4.task_title.2}"
 					type: "advancement"
 				},
 				{
 					advancement: "7dtc:onboarding/place_ordnance"
 					criterion: "completed"
 					id: "7D7C1B0000000032"
-					title: "Place or use the Ordnance Workbench"
+					title: "{7dtc.quest.getting_started.4.task_title.3}"
 					type: "advancement"
 				},
 				{
 					advancement: "7dtc:onboarding/place_utility_potion"
 					criterion: "completed"
 					id: "7D7C1B0000000033"
-					title: "Place or use the Utility Workbench"
+					title: "{7dtc.quest.getting_started.4.task_title.4}"
 					type: "advancement"
 				}
 			]
-			title: "Set Up Your Workbenches"
-			x: 8.0d
+			title: "{7dtc.quest.getting_started.4.title}"
+			x: 6.0d
 			y: 0.0d
 		}
 	
-		{
-			description: [
-				"Death leaves a lasting injury: you lose 1 maximum heart per death, up to a total of 3 hearts."
-				""
-				"Your Gravestone preserves your inventory. The compass creates a death marker to guide you back. After respawning, you receive 20 seconds of strong damage resistance, 10 seconds of regeneration and 30 seconds of infection immunity."
-			]
-			icon: "minecraft:skeleton_skull"
-			id: "7D7C210000000001"
-			invisible: true
-			rewards: [{
-				id: "7D7C2A0000000001"
-				item: "survival_instinct:blood_syringe"
-				type: "item"
-			}]
-			tasks: [{
-				advancement: "seven_days_to_craft:medical/first_death"
-				criterion: "completed"
-				id: "7D7C2B0000000001"
-				title: "Die once and come back"
-				type: "advancement"
-			}]
-			title: "Death and Recovery"
-			x: 0.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7D7C210000000001"]
-			description: [
-				"Use an Adrenaline Syringe (recovers 1 lost heart) or a Blood Syringe (recovers all of them) while maximum health is reduced. Both are made at the Utility workbench."
-				""
-				"The death penalty can never remove more than 3 hearts. The syringes keep their normal medical effects. Your first death grants one Blood Syringe."
-			]
-			icon: "survival_instinct:adrenaline_syringe"
-			id: "7D7C210000000002"
-			rewards: [{
-					count: 1
-					id: "7D7C2A0000000002"
-					item: {
-						Count: 1b
-						id: "seven_days_workbenches:basic_supply_bundle"
-						tag: {
-							BundleName: "Medical Supply Bundle"
-							BundleTable: "seven_days_workbenches:bundles/medical"
-						}
-					}
-					type: "item"
-				}]
-			tasks: [{
-				advancement: "seven_days_to_craft:medical/recover_heart"
-				criterion: "completed"
-				id: "7D7C2B0000000002"
-				title: "Use a recovery syringe"
-				type: "advancement"
-			}]
-			title: "Treat the Injury"
-			x: 2.0d
-			y: 2.0d
-		}
 	
-		{
-			description: [
-				"A rare local map fell from a common infected. Hold it to inspect its 128-block region."
-				""
-				"Craft an Atlas to preserve this discovery and combine it with maps found elsewhere."
-			]
-			icon: "minecraft:filled_map"
-			id: "7D7C110000000060"
-			invisible: true
-			tasks: [{
-				advancement: "seven_days_to_craft:atlas/found_local_map"
-				criterion: "completed"
-				id: "7D7C1B0000000060"
-				title: "Find a Local Map"
-				type: "advancement"
-			}]
-			title: "A Map From the Dead"
-			x: 0.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["7D7C110000000060"]
-			description: [
-				"Craft a blank Atlas from a book, slimeball and four sheets of paper."
-				""
-				"Combine the Atlas with your Local Map in the 2x2 inventory grid. The map item is consumed, but its region remains in your Atlas. Further regions require more filled maps from infected drops or quests. Walking alone does not reveal new Atlas tiles."
-			]
-			icon: "map_atlases:atlas"
-			id: "7D7C110000000061"
-			tasks: [
-				{
-					advancement: "seven_days_to_craft:atlas/craft_atlas"
-					criterion: "completed"
-					id: "7D7C1B0000000061"
-					title: "Craft a Blank Atlas"
-					type: "advancement"
-				}
-				{
-					advancement: "seven_days_to_craft:atlas/add_local_map"
-					criterion: "completed"
-					id: "7D7C1B0000000062"
-					title: "Add the Local Map to your Atlas"
-					type: "advancement"
-				}
-			]
-			title: "Build Your Atlas"
-			x: 2.0d
-			y: 4.0d
-		}
 	
 	]
-	title: "Getting Started"
+	title: "{7dtc.quest.getting_started.chapter.title}"
 }

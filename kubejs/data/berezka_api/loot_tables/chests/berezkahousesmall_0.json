@@ -4,7 +4,7 @@
     {
       "rolls": {
         "min": 1,
-        "max": 4
+        "max": 3
       },
       "entries": [
         {
@@ -51,14 +51,15 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:coal",
+          "name": "sa_core:metal_scrap",
           "weight": 40,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 5
+                "max": 3
               }
             }
           ]
@@ -74,7 +75,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:baked_potato",
-          "weight": 20,
+          "weight": 9,
           "functions": [
             {
               "function": "set_count",
@@ -84,6 +85,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 11
         }
       ]
     },
@@ -93,7 +98,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:potato",
-          "weight": 40,
+          "weight": 18,
           "functions": [
             {
               "function": "set_count",
@@ -103,6 +108,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 22
         }
       ]
     },
@@ -112,7 +121,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bread",
-          "weight": 50,
+          "weight": 22,
           "functions": [
             {
               "function": "set_count",
@@ -122,6 +131,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 28
         }
       ]
     }

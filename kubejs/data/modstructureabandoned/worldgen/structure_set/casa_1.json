@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "modstructureabandoned:casa_1",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 23,
+    "separation": 15,
+    "salt": 1695208431,
+    "frequency": 0.0
+  }
+}

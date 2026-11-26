@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "7dtc:block/river_mint_flowers",
+    "particle": "born_in_chaos_v1:block/rivermint"
+  },
+  "render_type": "cutout"
+}

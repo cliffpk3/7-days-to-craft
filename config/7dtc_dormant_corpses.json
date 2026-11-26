@@ -1,5 +1,5 @@
 {
-  "_doc": "Cadaveres dormentes (10/11/2026). Na geracao do chunk, cada cadaver listado em 'corpses' tem 'chance' de virar um zumbi parado na mesma pose; ele acorda quando um jogador chega a 'wakeRadius' blocos ou quando leva dano. pose: sitting (sentado num assento invisivel) ou lying (deitado). yawOffset gira o zumbi em graus; yOffset ajusta a altura (sitting: negativo afunda o quadril). Zumbis: so minecraft:zombie (os do Zombie Extreme nao respeitam o modo dormente, 10/11). Relido ao mudar o arquivo. Teste: /7dtc corpses converte todos num raio de 16 blocos, sem sorteio. Remains do Doomsday (10/11): os baixos deitam, os medios sentam; 6, 7, 10 e 1010 (em pe/pendurados) ficam como decoracao.",
+  "_doc": "Cadaveres dormentes (10/11/2026). Na geracao do chunk, cada cadaver listado em 'corpses' tem 'chance' de virar um zumbi parado na mesma pose; ele acorda quando um jogador chega a 'wakeRadius' blocos ou quando leva dano. pose: sitting (sentado num assento invisivel) ou lying (deitado). yawOffset gira o zumbi em graus; yOffset ajusta a altura (sitting: negativo afunda o quadril). Zumbis: so minecraft:zombie (os do Zombie Extreme nao respeitam o modo dormente, 10/11). Relido ao mudar o arquivo. Teste: /7dtc corpses converte todos num raio de 16 blocos, sem sorteio. Remains do Doomsday (10/11): os baixos deitam, os medios sentam; 6, 7, 10 e 1010 (em pe/pendurados) ficam como decoracao. 18/11: os corpos 7DTC (seven_days_corpses) entram na lista, porque as estruturas agora trocam dead_body, lying_corpse e remains por eles (config/7dtc_structure_swaps.json).",
   "chance": 0.4,
   "wakeRadius": 6,
   "corpses": {
@@ -122,6 +122,16 @@
       "pose": "sitting",
       "yawOffset": 0,
       "yOffset": -0.55
+    },
+    "seven_days_corpses:7dtc_corpse_sitting": {
+      "pose": "sitting",
+      "yawOffset": 0,
+      "yOffset": -0.55
+    },
+    "seven_days_corpses:7dtc_corpse_back": {
+      "pose": "lying",
+      "yawOffset": 0,
+      "yOffset": 0
     }
   },
   "zombies": [

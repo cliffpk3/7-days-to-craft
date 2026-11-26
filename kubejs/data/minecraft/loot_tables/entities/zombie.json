@@ -80,34 +80,6 @@
         }
       ],
       "rolls": 1.0
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "grapplemod:grapplinghook"
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "equipment": {
-              "offhand": {
-                "items": [
-                  "minecraft:fishing_rod"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.01
-        }
-      ]
     }
   ],
   "random_sequence": "minecraft:entities/zombie"

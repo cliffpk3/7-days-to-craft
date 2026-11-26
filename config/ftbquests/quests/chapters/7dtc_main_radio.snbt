@@ -1,0 +1,73 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_radio"
+	group: "7D7C000000000001"
+	icon: "seven_days_radio:7dtc_field_radio"
+	id: "7D7C900000000000"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7D7C110000000030"]
+			description: [
+				"{7dtc:text key:7dtc.quest.main_radio.1.desc}"
+				""
+				"{7dtc:text key:7dtc.quest.main_radio.1.lore}"
+			]
+			icon: "seven_days_radio:7dtc_field_radio"
+			id: "7D7C900000000001"
+			tasks: [
+				{
+					advancement: "seven_days_radio:field_radio"
+					criterion: ""
+					icon: "seven_days_radio:7dtc_field_radio"
+					id: "7D7C910000000001"
+					title: "{7dtc.quest.main_radio.1.task_build}"
+					type: "advancement"
+				}
+				{
+					id: "7D7C910000000002"
+					item: {
+						Count: 1b
+						id: "seven_days_radio:7dtc_field_radio"
+						tag: {
+							7dtcCoreEstablished: 1b
+						}
+					}
+					match_nbt: true
+					title: "{7dtc.quest.main_radio.1.task_place}"
+					type: "item"
+				}
+			]
+			subtitle: "{7dtc:text key:7dtc.quest.main_radio.1.summary}"
+			title: "{7dtc.quest.main_radio.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C900000000001"]
+			description: [
+				"{7dtc:text key:7dtc.quest.main_radio.2.desc}"
+				"{7dtc:antenna}"
+				""
+				"{7dtc:text key:7dtc.quest.main_radio.2.lore}"
+			]
+			icon: "minecraft:lightning_rod"
+			id: "7D7C900000000002"
+			subtitle: "{7dtc:text key:7dtc.quest.main_radio.2.summary}"
+			tasks: [{
+				advancement: "seven_days_radio:first_antenna"
+				criterion: ""
+				icon: "minecraft:lightning_rod"
+				id: "7D7C910000000003"
+				title: "{7dtc.quest.main_radio.2.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.main_radio.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_radio}"
+}

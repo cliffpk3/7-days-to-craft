@@ -1,8 +1,8 @@
 {
-  "notes": "Blueprint roulette (7/11/2026). Per eligible death: chance by threat tier (kubejs/config/7dtc_mob_registry.json; horde boss = 4, Infernal >= 3, unclassified hostile = 1), then one group by weight x theme multiplier (multiplier key matches part of the group name), then one blueprint from that group loot table. Horde-summoned mobs are excluded.",
+  "notes": "Blueprint roulette (7/11/2026). Per eligible death: chance by threat tier (kubejs/config/7dtc_mob_registry.json; horde boss = 4, Infernal >= 3, unclassified hostile = 1), then one group by weight x theme multiplier (multiplier key matches part of the group name), then one blueprint from that group loot table. Horde-summoned mobs are excluded. 24/11/2026 (user): blueprints come from quests, exploration, chests and strong/Infernal monsters; common monsters (tier 1) 0.1%, their stronger variants (tier 2) 1%, both only level-2 (lowest) blueprint groups; elite/Infernal 5% and bosses 20% unchanged.",
   "tiers": {
     "1": {
-      "chance": 0.02,
+      "chance": 0.001,
       "groups": {
         "seven_days_workbenches:blueprint_groups/melee_l2": 35.0,
         "seven_days_workbenches:blueprint_groups/firearms_l2": 15.0,
@@ -13,7 +13,7 @@
       }
     },
     "2": {
-      "chance": 0.035,
+      "chance": 0.01,
       "groups": {
         "seven_days_workbenches:blueprint_groups/melee_l2": 35.0,
         "seven_days_workbenches:blueprint_groups/firearms_l2": 15.0,

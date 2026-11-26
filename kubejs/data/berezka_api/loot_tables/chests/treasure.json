@@ -30,7 +30,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 1
         },
         {

@@ -50,7 +50,7 @@
         {
           "weight": 5,
           "chance": 0.82,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -70,7 +70,7 @@
         {
           "weight": 4,
           "chance": 0.66,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -90,14 +90,14 @@
         {
           "weight": 4,
           "chance": 0.64,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -110,14 +110,14 @@
         {
           "weight": 4,
           "chance": 0.56,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -130,7 +130,7 @@
         {
           "weight": 2,
           "chance": 0.38,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
@@ -149,11 +149,10 @@
         },
         {
           "matches": [
-            "#sa_decor:ammo",
             "sa_combat:tactical_bolt",
             "sa_combat:improvised_bolt",
             "minecraft:arrow",
-            "minecraft:gunpowder"
+            "sa_core:screws"
           ],
           "weight": 4,
           "chance": 0.32,
@@ -175,14 +174,14 @@
         {
           "weight": 2,
           "chance": 0.28,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -195,7 +194,7 @@
         {
           "weight": 2,
           "chance": 0.22,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -215,7 +214,7 @@
         {
           "weight": 1,
           "chance": 0.12,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -235,14 +234,14 @@
         {
           "weight": 1,
           "chance": 0.08,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {

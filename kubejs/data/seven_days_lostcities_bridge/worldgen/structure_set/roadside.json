@@ -71,13 +71,45 @@
     {
       "structure": "zombie_extreme:modern_house_1",
       "weight": 3
+    },
+    {
+      "structure": "modstructureabandoned:casa_1",
+      "weight": 3
+    },
+    {
+      "structure": "modstructureabandoned:casa_2",
+      "weight": 3
+    },
+    {
+      "structure": "modstructureabandoned:casadesierto",
+      "weight": 3
+    },
+    {
+      "structure": "modstructureabandoned:gasolinera",
+      "weight": 3
+    },
+    {
+      "structure": "abandoned_urban:observatory",
+      "weight": 3
+    },
+    {
+      "structure": "abandoned_urban:gas_station",
+      "weight": 3
+    },
+    {
+      "structure": "abandoned_urban:fire_tower",
+      "weight": 3
+    },
+    {
+      "structure": "abandoned_urban:motel",
+      "weight": 3
     }
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 2,
-    "separation": 1,
-    "frequency": 0.8,
+    "spacing": 1,
+    "separation": 0,
+    "frequency": 1.0,
     "salt": 7411026
   }
 }

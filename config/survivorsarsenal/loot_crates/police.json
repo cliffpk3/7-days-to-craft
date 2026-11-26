@@ -48,49 +48,12 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "sa_combat:police_baton",
-          "weight": 7,
-          "chance": 0.34,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:police_vest",
-          "weight": 4,
-          "chance": 0.18,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:rpd_police_hat",
-          "weight": 3,
-          "chance": 0.14,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",
@@ -102,16 +65,6 @@
             "min": 1,
             "max": 1
           }
-        },
-        {
-          "item": "sa_combat:flashlight",
-          "weight": 2,
-          "chance": 0.1,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
         }
       ]
     },
@@ -135,7 +88,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -183,7 +136,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -231,7 +184,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 2
@@ -251,7 +204,7 @@
         {
           "weight": 2,
           "chance": 0.28,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -271,7 +224,7 @@
         {
           "weight": 2,
           "chance": 0.18,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -309,14 +262,11 @@
         },
         {
           "matches": [
-            "#sa_decor:valuables",
             "sa_core:money",
             "sa_core:money_bundle",
             "sa_core:cellphone",
             "sa_core:camera",
             "sa_core:classic_watch",
-            "sa_combat:currency_wallet",
-            "minecraft:emerald",
             "minecraft:gold_nugget"
           ],
           "weight": 4,

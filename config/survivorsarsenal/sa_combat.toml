@@ -1,0 +1,116 @@
+
+[merchant_sounds]
+	#Merchant sounds: custom or vanilla.
+	soundProfile = "custom"
+
+[wandering_merchant]
+	#Enable automatic wandering merchant visits.
+	enabled = true
+	#Days before the first visit.
+	#Range: 0.0 ~ 365.0
+	firstVisitDelayDays = 0.5
+	#Minimum days between visits.
+	#Range: 0.05 ~ 365.0
+	minReturnDays = 1.0
+	#Maximum days between visits.
+	#Range: 0.05 ~ 365.0
+	maxReturnDays = 2.0
+	#How long the merchant stays, in real minutes.
+	#Range: 1 ~ 240
+	stayMinutes = 20
+	#Minimum spawn distance from the player.
+	#Range: 8 ~ 256
+	minSpawnDistance = 24
+	#Maximum spawn distance from the player.
+	#Range: 8 ~ 512
+	maxSpawnDistance = 48
+	#How many spawn positions are tested.
+	#Range: 1 ~ 128
+	spawnAttempts = 24
+	#Retry delay after a failed spawn, in real minutes.
+	#Range: 1 ~ 120
+	failedSpawnRetryMinutes = 2
+	#Only allow automatic visits during daytime.
+	onlySpawnDuringDay = true
+	#Announce automatic visits in chat.
+	announceArrival = true
+	#Allowed dimensions. Empty list = any dimension.
+	spawnDimensions = ["minecraft:overworld"]
+
+[combat_hud]
+	#Enable projectile hitmarkers.
+	enableProjectileHitmarkers = false
+
+[loot]
+	#Allow hostile mobs killed by players to drop herbs.
+	enableHostileHerbDrops = false
+	#Herb drop chance. 0.035 = 3.5%.
+	#Range: 0.0 ~ 1.0
+	hostileHerbDropChance = 0.035
+
+[backpack_weapon_display]
+	#Show configured hotbar weapons on supported backpacks.
+	enableBackpackWeaponDisplay = false
+	#Backpacks allowed to show weapons.
+	allowedBackpacks = ["sa_combat:small_backpack_black", "sa_combat:small_backpack_blue", "sa_combat:small_backpack_green", "sa_combat:small_backpack_pink", "sa_combat:military_backpack_desert", "sa_combat:military_backpack_blue", "sa_combat:military_backpack_camo", "sa_combat:military_backpack_green"]
+	#Weapons that can appear on the backpack.
+	visibleWeapons = ["sa_combat:baseball_bat", "sa_combat:aluminum_baseball_bat", "sa_combat:lucille", "sa_combat:pipe_wrench", "sa_combat:pipe", "sa_core:crowbar", "sa_combat:sledgehammer", "sa_combat:fire_axe", "sa_combat:sawblade_axe", "sa_combat:iron_machete", "sa_combat:ashen_machete", "sa_combat:tactical_tomahawk", "sa_combat:katana", "sa_combat:police_baton"]
+	#Transform format: item_id|x,y,z|rotX,rotY,rotZ|scale
+	weaponTransforms = ["sa_combat:sledgehammer|0.25,0.70,0.33|0,180,180|1.10", "sa_combat:katana|0.25,0.10,0.36|0,180,0|1.0"]
+
+[external_equipment_storage]
+	#Allow configured equipment to add extra storage slots.
+	enableExternalEquipmentStorage = false
+	#Format: item_id|area|slots|tint
+	items = ["sa_combat:black_tactical_vest|chest|3|0xFF3E3E3E", "sa_combat:firefighter_jacket|chest|3|0xFFBDAA62", "sa_combat:firefighter_pants|pants|2|0xFFBDAA62"]
+
+[repair_kits]
+	#Enable Repair Kits.
+	enableInventoryRepair = true
+	#If true, Repair Kits work on normal armor, tools and weapons.
+	useDefaultRepairables = true
+	#If false, any Repair Kit can repair allowed items, regardless of tier.
+	enableTierRequirements = false
+	#Repair amount for Kit I. 0.20 = 20%.
+	#Range: 0.01 ~ 1.0
+	tier1RepairPercent = 0.2
+	#Repair amount for Kit II. 0.35 = 35%.
+	#Range: 0.01 ~ 1.0
+	tier2RepairPercent = 0.35
+	#Repair amount for Kit III. 0.50 = 50%.
+	#Range: 0.01 ~ 1.0
+	tier3RepairPercent = 0.5
+	#Maximum uses for Kit I.
+	#Range: 1 ~ 128
+	tier1MaxUses = 3
+	#Maximum uses for Kit II.
+	#Range: 1 ~ 128
+	tier2MaxUses = 4
+	#Maximum uses for Kit III.
+	#Range: 1 ~ 128
+	tier3MaxUses = 5
+	#Items that can never be repaired.
+	blockedRepairItems = ["sa_combat:energy_drink", "sa_combat:duff_beer"]
+	#Tags that can never be repaired.
+	blockedRepairTags = []
+	#Extra allowed items.
+	additionalRepairableItems = []
+	#Extra allowed tags.
+	additionalRepairableTags = []
+	#Items that require at least Repair Kit I.
+	tier1RepairableItems = []
+	#Tags that require at least Repair Kit I.
+	tier1RepairableTags = []
+	#Items that require at least Repair Kit II.
+	tier2RepairableItems = []
+	#Tags that require at least Repair Kit II.
+	tier2RepairableTags = []
+	#Items that require Repair Kit III.
+	tier3RepairableItems = []
+	#Tags that require Repair Kit III.
+	tier3RepairableTags = []
+	#Override required tier per item. Format: item=tier
+	repairTierOverrides = ["sa_combat:black_tactical_vest=2", "sa_combat:police_vest=2", "sa_combat:umbrella_vest=3", "sa_combat:umbrella_corp_helmet=3", "sa_combat:umbrella_corp_uniform=3", "sa_combat:umbrella_corp_pants=3", "sa_combat:umbrella_corp_boots=3", "sa_combat:firefighter_helmet=3", "sa_combat:firefighter_jacket=3", "sa_combat:firefighter_pants=3", "sa_combat:firefighter_boots=3", "sa_combat:lucille=3", "sa_combat:chainsaw=3", "sa_combat:chainsaw_sword=3", "sa_combat:gauntlet=3"]
+	#Override required tier per tag. Format: tag=tier
+	repairTierTagOverrides = ["sa_combat:repair_kits/tier_1=1", "sa_combat:repair_kits/tier_2=2", "sa_combat:repair_kits/tier_3=3"]
+

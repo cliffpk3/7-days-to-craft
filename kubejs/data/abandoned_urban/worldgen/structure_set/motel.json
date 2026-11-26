@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "abandoned_urban:motel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 100,
+    "separation": 70,
+    "salt": 598604009,
+    "frequency": 0.0
+  }
+}

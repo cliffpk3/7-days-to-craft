@@ -1,0 +1,750 @@
+{
+  "id": "7dtc_luck_hardware",
+  "display_name": "Lucky Find",
+  "description": "7DTC (24/11/2026): the one lucky find of a structure.",
+  "rolls": {
+    "min": 0,
+    "max": 0
+  },
+  "search": {
+    "enabled": true
+  },
+  "lock": {
+    "enabled": false,
+    "spawn_chance": 0.72,
+    "lockpick": true,
+    "consume_lockpick_on_fail": false,
+    "damage_lockpick_on_success": 1,
+    "damage_lockpick_on_fail": 8
+  },
+  "empty": {
+    "enabled": false,
+    "spawn_chance": 0.0
+  },
+  "open_pass": {
+    "enabled": false,
+    "amount": 1,
+    "consume": true,
+    "bypass_lock": true,
+    "bypass_search": true,
+    "items": [],
+    "tags": []
+  },
+  "respawn": {
+    "enabled": false,
+    "time_ticks": 24000,
+    "only_if_empty": true,
+    "clear_before_respawn": true
+  },
+  "per_player": true,
+  "allow_duplicates": false,
+  "clear_before_generate": false,
+  "loot_tables": [],
+  "entries": [],
+  "pools": [
+    {
+      "id": "7dtc_luck",
+      "rolls": {
+        "min": 1,
+        "max": 1
+      },
+      "allow_duplicates": false,
+      "entries": [
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"gun_greaser_smg\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:auvtomag\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:basker\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:big_bore\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:birdfeeder\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:blooper\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:boomstick\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:brawler\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:bruiser\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:callwell_conversion\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:callwell_terminal\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:crusader\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:dozier_rl\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:floundergat\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:gale\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:gattaler\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:grandle\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:grandle_og\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:gyrojet_pistol\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:hammer_gl\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:homemaker\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:howler\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:howler_conversion\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:hullbreaker\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:hyperbaria\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:iron_spear\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:jr_wristbreaker\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:kalaskah\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:killer_23\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:llr_director\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:m22_waltz\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:m3_carabine\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:m3_marksman\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:mak_mkii\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:mokova\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:niami\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:osgood_50\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:pulsar\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:railworker\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:red_raydar\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:rocket_rifle\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:rusty_gnat\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:saketini\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:saketini_ironport\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:scratches\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:sequoia\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:spitfire\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:stigg\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:stiletto\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:thunderhead\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:trenchur\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:triquetra\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:turnpike\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:ultra_knight_hawk\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:umax_pistol\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:venturi\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:whistler\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:winnie\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/scguns:winnie_millend\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 7,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"attachment_medium_scope\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 7,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"attachment_extended_barrel\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 7,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"attachment_light_grip\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 7,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"attachment_silencer\"}"
+        },
+        {
+          "item": "scguns:firing_unit",
+          "weight": 37,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "scguns:gun_parts",
+          "weight": 22,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "7dtc_components",
+      "rolls": {
+        "min": 0,
+        "max": 1
+      },
+      "allow_duplicates": true,
+      "entries": [
+        {
+          "item": "survival_instinct:electronic_scrap",
+          "weight": 4,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "sa_core:screws",
+          "weight": 4,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_mechanical_component",
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      ]
+    }
+  ]
+}

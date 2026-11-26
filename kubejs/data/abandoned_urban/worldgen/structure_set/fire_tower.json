@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "abandoned_urban:fire_tower",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 150,
+    "separation": 115,
+    "salt": 1293668934,
+    "frequency": 0.0
+  }
+}

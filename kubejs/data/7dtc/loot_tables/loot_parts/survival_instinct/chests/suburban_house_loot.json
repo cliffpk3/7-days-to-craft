@@ -179,13 +179,14 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "sa_core:money",
           "weight": 20,
           "functions": [
             {
               "function": "set_count",
               "count": {
-                "min": 0,
+                "type": "minecraft:uniform",
+                "min": 1,
                 "max": 3
               }
             }
@@ -402,8 +403,22 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 40,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 0,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
           "name": "survival_instinct:medkit_bag",
-          "weight": 20,
+          "weight": 60,
           "functions": [
             {
               "function": "set_count",
@@ -417,7 +432,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:alcohol_wipes",
-          "weight": 20,
+          "weight": 60,
           "functions": [
             {
               "function": "set_count",
@@ -431,7 +446,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:air",
-          "weight": 40,
+          "weight": 120,
           "functions": [
             {
               "function": "set_count",
@@ -505,18 +520,23 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 240
+        },
+        {
+          "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
-          "weight": 60
+          "weight": 180
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:adrenaline_injector",
-          "weight": 40
+          "name": "survival_instinct:adrenaline_syringe",
+          "weight": 120
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:morphine_injector",
-          "weight": 40
+          "name": "survival_instinct:morphine_syringe",
+          "weight": 120
         }
       ],
       "name": "seven_days_medical_common"
@@ -596,7 +616,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
           "weight": 1
         }
       ]

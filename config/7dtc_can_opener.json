@@ -1,0 +1,22 @@
+{
+  "_doc": "24/11/2026: canned food eaten straight from the can needs sa_core:can_opener in the other hand (1 durability per can). Survivor\u0027s Arsenal sealed cans keep their own opening.",
+  "cans": [
+    "survival_instinct:bean_can",
+    "survival_instinct:cod_can",
+    "survival_instinct:fruit_can",
+    "survival_instinct:meat_can",
+    "survival_instinct:military_can",
+    "survival_instinct:sardine_can",
+    "survival_instinct:tuna_can",
+    "zombie_extreme:canned_beans",
+    "zombie_extreme:canned_food",
+    "zombie_extreme:canned_fruit",
+    "zombie_extreme:canned_soup",
+    "zombie_extreme:canned_stew",
+    "zombie_extreme:canned_apples",
+    "zombie_extreme:cat_food",
+    "zombie_extreme:dog_food",
+    "sa_combat:canned_sardines",
+    "sa_combat:canned_tuna"
+  ]
+}

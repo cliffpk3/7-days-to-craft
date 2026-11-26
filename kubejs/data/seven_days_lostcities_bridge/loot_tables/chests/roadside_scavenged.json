@@ -11,57 +11,57 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:rotten_flesh",
-          "weight": 240
+          "weight": 432
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:string",
-          "weight": 180
+          "weight": 540
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:flint",
-          "weight": 160
+          "weight": 480
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:bread",
-          "weight": 160
+          "weight": 288
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:apple",
-          "weight": 100
+          "weight": 180
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:carrot",
-          "weight": 100
+          "weight": 180
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:baked_potato",
-          "weight": 80
+          "weight": 144
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:cooked_beef",
-          "weight": 40
+          "weight": 72
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:cooked_porkchop",
-          "weight": 40
+          "weight": 72
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:cookie",
-          "weight": 60
+          "weight": 108
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_nugget",
-          "weight": 140,
+          "weight": 420,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -76,22 +76,22 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:paper",
-          "weight": 140
+          "weight": 420
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:cobweb",
-          "weight": 100
+          "weight": 300
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_nugget",
-          "weight": 40
+          "weight": 120
         },
         {
           "type": "minecraft:item",
           "name": "create:copper_nugget",
-          "weight": 60
+          "weight": 180
         },
         {
           "type": "minecraft:item",
@@ -100,8 +100,22 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 200
+        },
+        {
+          "type": "minecraft:item",
           "name": "survival_instinct:bandage",
           "weight": 40
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 80
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 984
         }
       ]
     },
@@ -121,7 +135,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:adrenaline_injector",
+          "name": "survival_instinct:adrenaline_syringe",
           "weight": 40
         },
         {
@@ -136,7 +150,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:morphine_injector",
+          "name": "survival_instinct:morphine_syringe",
           "weight": 60
         }
       ]
@@ -283,7 +297,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
           "weight": 1
         },
         {

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "modstructureabandoned:calle_1",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 47,
+    "separation": 46,
+    "salt": 903283704,
+    "frequency": 0.0
+  }
+}

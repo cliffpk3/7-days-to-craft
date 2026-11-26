@@ -147,17 +147,10 @@
         {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",
@@ -185,7 +178,7 @@
             "#sa_decor:crafting_materials",
             "sa_core:metal_scrap",
             "sa_core:scrap_nugget",
-            "sa_core:electric_scrap",
+            "survival_instinct:electronic_scrap",
             "sa_core:nails",
             "sa_core:wire",
             "sa_core:copper_wire",
@@ -221,7 +214,6 @@
             "sa_core:scissor",
             "sa_core:saw",
             "sa_core:mortar_and_pestle",
-            "sa_combat:flashlight",
             "sa_combat:repair_kit_i",
             "minecraft:flint_and_steel",
             "minecraft:shears"
@@ -265,7 +257,7 @@
         {
           "weight": 4,
           "chance": 0.66,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 1
@@ -285,14 +277,14 @@
         {
           "weight": 3,
           "chance": 0.48,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -305,14 +297,14 @@
         {
           "weight": 2,
           "chance": 0.42,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -325,7 +317,7 @@
         {
           "weight": 2,
           "chance": 0.34,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
@@ -344,11 +336,10 @@
         },
         {
           "matches": [
-            "#sa_decor:ammo",
             "sa_combat:tactical_bolt",
             "sa_combat:improvised_bolt",
             "minecraft:arrow",
-            "minecraft:gunpowder"
+            "sa_core:screws"
           ],
           "weight": 5,
           "chance": 0.44,
@@ -370,13 +361,6 @@
         {
           "matches": [
             "#sa_decor:military_gear",
-            "sa_combat:black_tactical_vest",
-            "sa_combat:police_vest",
-            "sa_combat:umbrella_vest",
-            "sa_combat:armor_plate_i",
-            "sa_combat:armor_plate_ii",
-            "sa_combat:armor_plate_iii",
-            "sa_combat:tactical_crossbow",
             "sa_combat:improvised_crossbow",
             "sa_combat:frag_grenade",
             "sa_combat:incendiary_grenade",
@@ -396,28 +380,7 @@
         },
         {
           "matches": [
-            "#sa_decor:bags",
-            "sa_combat:leather_backpack",
-            "sa_combat:satchel_black",
-            "sa_combat:satchel_brown",
-            "sa_combat:satchel_green",
-            "sa_combat:satchel_white",
-            "sa_combat:small_backpack_black",
-            "sa_combat:small_backpack_blue",
-            "sa_combat:small_backpack_green",
-            "sa_combat:small_backpack_pink",
-            "sa_combat:duffel_bag_black",
-            "sa_combat:duffel_bag_blue",
-            "sa_combat:duffel_bag_red",
-            "sa_combat:duffel_bag_yellow",
-            "sa_combat:hiking_backpack_black",
-            "sa_combat:hiking_backpack_blue",
-            "sa_combat:hiking_backpack_green",
-            "sa_combat:hiking_backpack_red",
-            "sa_combat:military_backpack_desert",
-            "sa_combat:military_backpack_blue",
-            "sa_combat:military_backpack_camo",
-            "sa_combat:military_backpack_green"
+            "#sa_decor:bags"
           ],
           "weight": 3,
           "chance": 0.12,
@@ -429,12 +392,9 @@
         {
           "matches": [
             "#sa_decor:advanced_medical_supplies",
-            "sa_combat:blood_bag",
-            "sa_combat:adrenaline",
-            "sa_combat:morphine",
-            "sa_combat:stim_shot",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray"
+            "survival_instinct:adrenaline_syringe",
+            "survival_instinct:morphine_syringe",
+            "survival_instinct:medkit_bag"
           ],
           "weight": 4,
           "chance": 0.18,
@@ -475,7 +435,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -504,7 +464,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -533,7 +493,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 2
@@ -542,7 +502,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "count": {
                 "min": 1,
                 "max": 3
@@ -553,29 +513,17 @@
         {
           "matches": [
             "#sa_decor:melee_weapons",
-            "sa_combat:baseball_bat",
-            "sa_combat:aluminum_baseball_bat",
-            "sa_combat:pipe_wrench",
-            "sa_combat:pipe",
+            "zombie_extreme:baseball_bat",
             "sa_core:crowbar",
-            "sa_combat:kitchen_knife",
-            "sa_combat:combat_knife",
-            "sa_combat:cleaver",
-            "sa_combat:iron_machete",
-            "sa_combat:scrap_knife",
+            "survival_instinct:kitchen_knife",
+            "survival_instinct:tactical_knife",
+            "zombie_extreme:cleaver",
             "sa_core:screwdrive",
             "sa_core:claw_hammer",
             "sa_core:wrench",
             "sa_core:saw",
             "sa_core:metal_saw",
             "sa_core:bolt_cutter",
-            "sa_combat:golf_stick",
-            "sa_combat:police_baton",
-            "sa_combat:rake",
-            "sa_combat:rolling_pin",
-            "sa_combat:plank",
-            "sa_combat:nailed_plank",
-            "sa_combat:wooden_spear",
             "minecraft:iron_axe",
             "minecraft:iron_sword"
           ],

@@ -1,0 +1,56 @@
+        {
+             "items": [
+               {
+                 "type": "tag",
+                 "id": "minecraft:pickaxes",
+                 "target_progress": 780,
+                 "progress_per_press": 3,
+                 "decay_per_tick": 78,
+                 "durability_damage_per_press": 4,
+                 "durability_damage_on_success": 54,
+                 "break_chance": 0.3,
+                 "success_chance": 0.75,
+                 "consume_on_success": false,
+                 "consume_on_fail": false
+               },
+               {
+                 "type": "tag",
+                 "id": "sa_core:tools/crowbars",
+                 "target_progress": 330,
+                 "progress_per_press": 5,
+                 "decay_per_tick": 60,
+                 "durability_damage_per_press": 2,
+                 "durability_damage_on_success": 34,
+                 "break_chance": 0.03,
+                 "success_chance": 0.86,
+                 "consume_on_success": false,
+                 "consume_on_fail": false
+               },
+               {
+                 "type": "item",
+                 "id": "sa_combat:sledgehammer",
+                 "target_progress": 300,
+                 "progress_per_press": 5,
+                 "decay_per_tick": 60,
+                 "durability_damage_per_press": 2,
+                 "durability_damage_on_success": 34,
+                 "break_chance": 0.03,
+                 "success_chance": 0.86,
+                 "consume_on_success": false,
+                 "consume_on_fail": false
+               },
+               {
+                 "type": "item",
+                 "id": "sa_combat:heavy_hammer",
+                 "target_progress": 300,
+                 "progress_per_press": 5,
+                 "decay_per_tick": 60,
+                 "durability_damage_per_press": 2,
+                 "durability_damage_on_success": 34,
+                 "break_chance": 0.03,
+                 "success_chance": 0.86,
+                 "consume_on_success": false,
+                 "consume_on_fail": false
+               }
+               ]
+           }

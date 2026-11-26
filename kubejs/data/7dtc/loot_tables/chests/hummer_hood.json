@@ -1,0 +1,96 @@
+{
+  "_comment": "22/11/2026 (user): Humvee hood = the parts every car hood has + sometimes a Scorched Guns ammo box + some ammo. HummerLoot (lostcities-bridge). 22/11/2026 (user): ammunition doubled.",
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/car_hood_parts"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:pistol_ammo_box",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:rifle_ammo_box",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:shotgun_ammo_box",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:magnum_ammo_box",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:compact_copper_round",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 16,
+                "max": 32
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:standard_copper_round",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 16,
+                "max": 32
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:ramrod_round",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 8,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

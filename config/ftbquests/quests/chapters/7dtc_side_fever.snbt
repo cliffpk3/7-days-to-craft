@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_fever"
+	group: "7D7C000000000002"
+	icon: "survival_instinct:antibiotics"
+	id: "7D7C740000000000"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_fever.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_fever.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_fever.0.lore}"]
+			icon: "minecraft:red_bed"
+			id: "7D7C740000000001"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/fever_accepted"
+				criterion: "completed"
+				id: "7D7C750000000001"
+				title: "{7dtc.quest.side_fever.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_fever.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C740000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_fever.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_fever.1.description.1}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "born_in_chaos_v1:river_mint"
+			id: "7D7C740000000002"
+			tasks: [{
+				advancement: "7dtc:side/fever_made"
+				criterion: "completed"
+				id: "7D7C750000000002"
+				title: "{7dtc.quest.side_fever.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_fever.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C740000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_fever.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_fever.2.description.1}", "{7dtc:text key:7dtc.quest.side_fever.2.description.2}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "survival_instinct:antibiotics"
+			id: "7D7C740000000003"
+			tasks: [{
+				advancement: "7dtc:side/fever"
+				criterion: "completed"
+				id: "7D7C750000000003"
+				title: "{7dtc.quest.side_fever.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_fever.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_fever}"
+}

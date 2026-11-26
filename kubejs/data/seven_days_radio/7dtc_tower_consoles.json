@@ -1,0 +1,218 @@
+{
+  "radio_tower1": {
+    "on": true,
+    "ground_fallback": false,
+    "webs": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ]
+    ],
+    "candidates": [
+      {
+        "offset": [
+          2,
+          32,
+          2
+        ],
+        "facing": "north"
+      },
+      {
+        "offset": [
+          3,
+          34,
+          5
+        ],
+        "facing": "west"
+      },
+      {
+        "offset": [
+          4,
+          40,
+          7
+        ],
+        "facing": "south"
+      },
+      {
+        "offset": [
+          5,
+          46,
+          4
+        ],
+        "facing": "north"
+      },
+      {
+        "offset": [
+          6,
+          57,
+          5
+        ],
+        "facing": "north"
+      }
+    ]
+  },
+  "radio_tower2": {
+    "on": true,
+    "ground_fallback": false,
+    "webs": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ]
+    ],
+    "access": {
+      "support_from": [
+        2,
+        1,
+        8
+      ],
+      "support_to": [
+        2,
+        58,
+        8
+      ],
+      "ladder_from": [
+        1,
+        1,
+        8
+      ],
+      "ladder_to": [
+        1,
+        58,
+        8
+      ],
+      "facing": "west",
+      "landing": [
+        [
+          1,
+          57,
+          7
+        ],
+        [
+          2,
+          57,
+          7
+        ],
+        [
+          3,
+          57,
+          7
+        ],
+        [
+          4,
+          57,
+          7
+        ],
+        [
+          5,
+          57,
+          7
+        ]
+      ]
+    },
+    "candidates": [
+      {
+        "offset": [
+          4,
+          19,
+          12
+        ],
+        "facing": "south"
+      },
+      {
+        "offset": [
+          4,
+          42,
+          8
+        ],
+        "facing": "west"
+      },
+      {
+        "offset": [
+          6,
+          54,
+          10
+        ],
+        "facing": "south"
+      },
+      {
+        "offset": [
+          7,
+          59,
+          9
+        ],
+        "facing": "east"
+      },
+      {
+        "offset": [
+          9,
+          34,
+          6
+        ],
+        "facing": "east"
+      }
+    ]
+  }
+}

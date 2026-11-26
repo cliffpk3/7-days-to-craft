@@ -57,7 +57,7 @@
           }
         },
         {
-          "item": "sa_combat:kitchen_knife",
+          "item": "survival_instinct:kitchen_knife",
           "weight": 5,
           "chance": 0.24,
           "count": {
@@ -67,7 +67,7 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "sa_combat:cleaver",
+          "item": "zombie_extreme:cleaver",
           "weight": 2,
           "chance": 0.08,
           "count": {
@@ -180,17 +180,10 @@
         {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",

@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_upstairs"
+	group: "7D7C000000000002"
+	icon: "minecraft:glass_pane"
+	id: "7D7C680000000000"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_upstairs.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_upstairs.0.description.1}"]
+			icon: "minecraft:bell"
+			id: "7D7C680000000001"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/upstairs_accepted"
+				criterion: "completed"
+				id: "7D7C690000000001"
+				title: "{7dtc.quest.side_upstairs.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_upstairs.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C680000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_upstairs.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_upstairs.1.description.1}", "{7dtc:text key:7dtc.quest.side_upstairs.1.description.2}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:iron_sword"
+			id: "7D7C680000000002"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/upstairs_cleared"
+				criterion: "completed"
+				id: "7D7C690000000002"
+				title: "{7dtc.quest.side_upstairs.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_upstairs.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C680000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_upstairs.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_upstairs.2.description.1}", "{7dtc:text key:7dtc.quest.side_upstairs.2.description.2}", "{7dtc:text key:7dtc.economy.hook_right}"]
+			hide_until_deps_complete: true
+			icon: "grapplemod:grapplinghook"
+			id: "7D7C680000000003"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/upstairs"
+				criterion: "completed"
+				id: "7D7C690000000003"
+				title: "{7dtc.quest.side_upstairs.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_upstairs.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_upstairs}"
+}

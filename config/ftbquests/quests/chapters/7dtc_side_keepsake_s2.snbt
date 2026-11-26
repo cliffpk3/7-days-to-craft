@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_keepsake_s2"
+	group: "7D7C000000000002"
+	icon: "quark:backpack"
+	id: "7D7C760000000020"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_keepsake.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_keepsake.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_keepsake.0.lore}"]
+			icon: "minecraft:paper"
+			id: "7D7C760000000021"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/keepsake_accepted_s2"
+				criterion: "completed"
+				id: "7D7C770000000021"
+				title: "{7dtc.quest.side_keepsake.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_keepsake.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C760000000021"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_keepsake.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_keepsake.1.description.1}", "{7dtc:text key:7dtc.quest.side_keepsake.1.description.2}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "minecraft:bone"
+			id: "7D7C760000000022"
+			tasks: [{
+				advancement: "7dtc:side/keepsake_found_s2"
+				criterion: "completed"
+				id: "7D7C770000000022"
+				title: "{7dtc.quest.side_keepsake.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_keepsake.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C760000000022"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_keepsake.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_keepsake.2.description.1}", "{7dtc:text key:7dtc.quest.side_keepsake.2.description.2}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "quark:backpack"
+			id: "7D7C760000000023"
+			tasks: [{
+				advancement: "7dtc:side/keepsake_s2"
+				criterion: "completed"
+				id: "7D7C770000000023"
+				title: "{7dtc.quest.side_keepsake.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_keepsake.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_keepsake_s2}"
+}

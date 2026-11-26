@@ -58,7 +58,6 @@
             "sa_core:scissor",
             "sa_core:saw",
             "sa_core:mortar_and_pestle",
-            "sa_combat:flashlight",
             "sa_combat:repair_kit_i",
             "minecraft:flint_and_steel",
             "minecraft:shears"
@@ -92,16 +91,6 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "sa_combat:pipe_wrench",
-          "weight": 5,
-          "chance": 0.28,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
           "item": "sa_core:crowbar",
           "weight": 4,
           "chance": 0.22,
@@ -126,7 +115,7 @@
             "#sa_decor:crafting_materials",
             "sa_core:metal_scrap",
             "sa_core:scrap_nugget",
-            "sa_core:electric_scrap",
+            "survival_instinct:electronic_scrap",
             "sa_core:nails",
             "sa_core:wire",
             "sa_core:copper_wire",
@@ -179,6 +168,52 @@
             "max": 1
           },
           "nbt": "{Damage:0}"
+        }
+      ]
+    },
+    {
+      "id": "7dtc_components",
+      "rolls": {
+        "min": 0,
+        "max": 1
+      },
+      "allow_duplicates": true,
+      "entries": [
+        {
+          "item": "survival_instinct:electronic_scrap",
+          "weight": 4,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "sa_core:screws",
+          "weight": 4,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_mechanical_component",
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
         }
       ]
     }

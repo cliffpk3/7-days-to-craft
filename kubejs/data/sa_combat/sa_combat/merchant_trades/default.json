@@ -1,0 +1,381 @@
+{
+  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged.",
+  "buy": [
+    {
+      "display_name": "Repair Kit I",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 4
+      },
+      "result": {
+        "item": "sa_combat:repair_kit_i",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Repair Kit II (Central N2)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 10
+      },
+      "result": {
+        "item": "sa_combat:repair_kit_ii",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Repair Kit III (Central N3)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 20
+      },
+      "result": {
+        "item": "sa_combat:repair_kit_iii",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Disinfected Bandages",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      },
+      "result": {
+        "item": "survival_instinct:bandage",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Painkiller",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 4
+      },
+      "result": {
+        "item": "survival_instinct:analgesic",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Antibiotics",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 8
+      },
+      "result": {
+        "item": "survival_instinct:antibiotics",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Morphine Syringe (Central N2)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 16
+      },
+      "result": {
+        "item": "survival_instinct:morphine_syringe",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Water Bottle",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      },
+      "result": {
+        "item": "sa_core:water_bottle",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Canned Beans",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      },
+      "result": {
+        "item": "sa_combat:canned_beans",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Can Opener",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 4
+      },
+      "result": {
+        "item": "sa_core:can_opener",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Improvised Bolt",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 3
+      },
+      "result": {
+        "item": "sa_combat:improvised_bolt",
+        "count": 8
+      }
+    },
+    {
+      "display_name": "Tactical Bolt (Central N2)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 6
+      },
+      "result": {
+        "item": "sa_combat:tactical_bolt",
+        "count": 8
+      }
+    },
+    {
+      "display_name": "Duct Tape",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 3
+      },
+      "result": {
+        "item": "sa_core:duct_tape",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Glue",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 3
+      },
+      "result": {
+        "item": "sa_core:glue",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Battery",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 4
+      },
+      "result": {
+        "item": "sa_core:battery",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Phosphor Flare (Central N2)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 4
+      },
+      "result": {
+        "item": "seven_days_darkzone:7dtc_phosphor_flare",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Uncommon Blueprint Scrap",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 12
+      },
+      "result": {
+        "item": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Light Stock",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 6
+      },
+      "result": {
+        "item": "scguns:light_stock",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Light Grip (Central N2)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 12
+      },
+      "result": {
+        "item": "scguns:light_grip",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Plasma Core (Central N3)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 24
+      },
+      "result": {
+        "item": "scguns:plasma_core",
+        "count": 1
+      }
+    }
+  ],
+  "sell": [
+    {
+      "display_name": "Metal Scrap",
+      "cost": {
+        "item": "sa_core:metal_scrap",
+        "count": 16
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Electric Scrap",
+      "cost": {
+        "item": "survival_instinct:electronic_scrap",
+        "count": 8
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Copper Wire",
+      "cost": {
+        "item": "sa_core:copper_wire",
+        "count": 8
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Plastic",
+      "cost": {
+        "item": "sa_core:plastic",
+        "count": 16
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Nails",
+      "cost": {
+        "item": "sa_core:nails",
+        "count": 32
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Rags",
+      "cost": {
+        "item": "sa_core:rags",
+        "count": 16
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Battery",
+      "cost": {
+        "item": "sa_core:battery",
+        "count": 2
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Cellphone",
+      "cost": {
+        "item": "sa_core:cellphone",
+        "count": 1
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Money",
+      "cost": {
+        "item": "sa_core:money",
+        "count": 16
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Rotten Flesh",
+      "cost": {
+        "item": "minecraft:rotten_flesh",
+        "count": 32
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Bone",
+      "cost": {
+        "item": "minecraft:bone",
+        "count": 16
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Gold Nugget",
+      "cost": {
+        "item": "minecraft:gold_nugget",
+        "count": 9
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Emerald",
+      "cost": {
+        "item": "minecraft:emerald",
+        "count": 1
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Diamond",
+      "cost": {
+        "item": "minecraft:diamond",
+        "count": 1
+      },
+      "result": {
+        "item": "minecraft:gunpowder",
+        "count": 4
+      }
+    }
+  ]
+}

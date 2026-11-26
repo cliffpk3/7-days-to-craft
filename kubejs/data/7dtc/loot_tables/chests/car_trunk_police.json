@@ -26,13 +26,28 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
           "name": "survival_instinct:alcohol_wipes",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:cloth",
-          "weight": 3,
+          "weight": 9,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -47,22 +62,22 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:string",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "sa_core:battery",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:analgesic",
-          "weight": 1
+          "weight": 3
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:police_baton_mace",
-          "weight": 1
+          "weight": 3
         }
       ]
     },
@@ -133,16 +148,20 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:energy_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:chocolate_bar",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bottle_of_water",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:empty",
           "weight": 3
         }
       ],
@@ -165,7 +184,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 1,
           "conditions": [
             {

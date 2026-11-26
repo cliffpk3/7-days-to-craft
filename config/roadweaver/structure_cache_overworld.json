@@ -141,6 +141,46 @@
       "isVanilla": true
     },
     {
+      "id": "abandoned_mcp:mcp",
+      "displayName": "Mcp",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:city",
+      "displayName": "City",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:fire_tower",
+      "displayName": "Fire Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:gas_station",
+      "displayName": "Gas Station",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:motel",
+      "displayName": "Motel",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:observatory",
+      "displayName": "Observatory",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:plane_crash",
+      "displayName": "Plane Crash",
+      "isVanilla": false
+    },
+    {
+      "id": "abandoned_urban:train",
+      "displayName": "Train",
+      "isVanilla": false
+    },
+    {
       "id": "alexscaves:abyssal_ruins",
       "displayName": "Abyssal Ruins",
       "isVanilla": false
@@ -278,6 +318,56 @@
     {
       "id": "doomsday_structures:shops",
       "displayName": "Shops",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:bunker",
+      "displayName": "Bunker",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:calle_1",
+      "displayName": "Calle 1",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:calledecsierto",
+      "displayName": "Calledecsierto",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:casa_1",
+      "displayName": "Casa 1",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:casa_2",
+      "displayName": "Casa 2",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:casadesierto",
+      "displayName": "Casadesierto",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:container",
+      "displayName": "Container",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:gasolinera",
+      "displayName": "Gasolinera",
+      "isVanilla": false
+    },
+    {
+      "id": "modstructureabandoned:military",
+      "displayName": "Military",
+      "isVanilla": false
+    },
+    {
+      "id": "pmc_structures:camp",
+      "displayName": "Camp",
       "isVanilla": false
     },
     {
@@ -710,9 +800,11 @@
       "tagId": "seven_days_lostcities_bridge:roadside_structures",
       "displayName": "#Roadside Structures",
       "structureIds": [
+        "abandoned_mcp:mcp",
         "doomsday_structures:fire_station",
         "doomsday_structures:gas_station",
         "doomsday_structures:shops",
+        "pmc_structures:camp",
         "survival_instinct:facility",
         "survival_instinct:fire_staton",
         "survival_instinct:gas_station",

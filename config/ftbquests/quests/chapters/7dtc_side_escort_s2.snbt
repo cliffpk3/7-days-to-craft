@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_escort_s2"
+	group: "7D7C000000000002"
+	icon: "minecraft:leather_boots"
+	id: "7D7C6A0000000020"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_escort.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_escort.0.description.1}"]
+			icon: "minecraft:bell"
+			id: "7D7C6A0000000021"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/escort_accepted_s2"
+				criterion: "completed"
+				id: "7D7C6B0000000021"
+				title: "{7dtc.quest.side_escort.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_escort.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C6A0000000021"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_escort.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_escort.1.description.1}", "{7dtc:text key:7dtc.quest.side_escort.1.description.2}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:oak_door"
+			id: "7D7C6A0000000022"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/escort_arrived_s2"
+				criterion: "completed"
+				id: "7D7C6B0000000022"
+				title: "{7dtc.quest.side_escort.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_escort.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C6A0000000022"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_escort.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_escort.2.description.1}", "{7dtc:text key:7dtc.quest.side_escort.2.description.2}"]
+			hide_until_deps_complete: true
+			icon: "survival_instinct:bandage"
+			id: "7D7C6A0000000023"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/escort_s2"
+				criterion: "completed"
+				id: "7D7C6B0000000023"
+				title: "{7dtc.quest.side_escort.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_escort.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_escort_s2}"
+}

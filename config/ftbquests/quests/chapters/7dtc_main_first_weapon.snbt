@@ -1,0 +1,83 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_first_weapon"
+	group: "7D7C000000000001"
+	icon: "minecraft:iron_sword"
+	id: "7D7CA10000000000"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7C900000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_first_weapon.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_first_weapon.1.description.1}"]
+			icon: "seven_days_workbenches:weapons_workbench"
+			id: "7D7CA11000000001"
+			tasks: [
+				{
+					icon: "seven_days_workbenches:weapons_workbench"
+					id: "7D7CA12000000001"
+					advancement: "7dtc:main/craft_weapons"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_first_weapon.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_first_weapon.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA11000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_first_weapon.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_first_weapon.2.description.1}"]
+			icon: "seven_days_workbenches:ordnance_workbench"
+			id: "7D7CA11000000002"
+			tasks: [
+				{
+					icon: "seven_days_workbenches:ordnance_workbench"
+					id: "7D7CA12000000002"
+					advancement: "7dtc:main/craft_ordnance"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_first_weapon.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_first_weapon.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA11000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_first_weapon.3.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_first_weapon.3.description.1}"]
+			icon: "minecraft:zombie_head"
+			id: "7D7CA11000000003"
+			rewards: [
+				{
+					count: 1
+					id: "7D7CA13000000030"
+					item: "seven_days_workbenches:basic_supply_bundle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CA12000000003"
+					advancement: "7dtc:main/first_kill"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_first_weapon.3.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_first_weapon.3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_first_weapon}"
+}

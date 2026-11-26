@@ -86,7 +86,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bread",
-          "weight": 60,
+          "weight": 36,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -97,6 +97,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 24
         }
       ]
     },
@@ -110,12 +114,16 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_apple",
-          "weight": 40
+          "weight": 24
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 7
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 16
         }
       ]
     },
@@ -210,7 +218,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
           "weight": 1
         },
         {

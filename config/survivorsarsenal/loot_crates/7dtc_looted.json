@@ -1,0 +1,98 @@
+{
+  "id": "7dtc_looted",
+  "display_name": "Looted",
+  "description": "26/11/2026 (user): container over the structure budget - already looted, at most one piece of junk.",
+  "rolls": {
+    "min": 0,
+    "max": 0
+  },
+  "search": {
+    "enabled": true
+  },
+  "lock": {
+    "enabled": false,
+    "spawn_chance": 0,
+    "lockpick": true
+  },
+  "empty": {
+    "enabled": true,
+    "spawn_chance": 0.75
+  },
+  "open_pass": {
+    "enabled": false,
+    "amount": 1,
+    "consume": true,
+    "bypass_lock": true,
+    "bypass_search": true,
+    "items": [],
+    "tags": []
+  },
+  "respawn": {
+    "enabled": false,
+    "time_ticks": 24000,
+    "only_if_empty": true,
+    "clear_before_respawn": true
+  },
+  "per_player": true,
+  "allow_duplicates": true,
+  "clear_before_generate": false,
+  "loot_tables": [],
+  "entries": [],
+  "pools": [
+    {
+      "id": "junk",
+      "rolls": {
+        "min": 1,
+        "max": 1
+      },
+      "allow_duplicates": false,
+      "entries": [
+        {
+          "item": "minecraft:paper",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "sa_core:empty_can",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "sa_core:dirty_rags",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "sa_core:cardboard",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "minecraft:string",
+          "weight": 1,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      ]
+    }
+  ]
+}

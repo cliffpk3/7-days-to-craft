@@ -1,0 +1,31 @@
+{
+  "_comment": "Blocks swapped when a chunk loads (structures of other mods). Key: block placed by the structure. Value: 7DTC block, with optional [properties]; facing and other shared properties not given here are carried over.",
+  "swaps": {
+    "zombie_extreme:dead_body": "seven_days_corpses:7dtc_corpse_sitting",
+    "sa_decor:lying_corpse": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_1": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_11": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_111": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_4": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_44": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_444": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_8": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_88": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_888": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_101010": "seven_days_corpses:7dtc_corpse_sitting",
+    "doomsday_decoration:remains_2": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_22": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_222": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_3": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_33": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_333": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_5": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_55": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_555": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_9": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_99": "seven_days_corpses:7dtc_corpse_back",
+    "doomsday_decoration:remains_999": "seven_days_corpses:7dtc_corpse_back",
+    "survival_instinct:barricade": "sa_decor:barricade[stage=4]"
+  },
+  "corpseLootTable": "7dtc:chests/corpse"
+}

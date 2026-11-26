@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "abandoned_urban:train",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 75,
+    "separation": 50,
+    "salt": 2064486891,
+    "frequency": 0.0
+  }
+}

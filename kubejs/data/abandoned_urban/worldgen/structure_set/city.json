@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "abandoned_urban:city",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 120,
+    "separation": 100,
+    "salt": 1687843387,
+    "frequency": 0.0
+  }
+}

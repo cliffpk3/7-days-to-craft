@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": {
+      "item": "seven_days_workbenches:ordnance_workbench"
+    },
+    "title": "craft_ordnance",
+    "description": "7DTC Main Quests step",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

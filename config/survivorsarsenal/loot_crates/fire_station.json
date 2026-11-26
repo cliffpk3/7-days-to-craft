@@ -48,7 +48,7 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "sa_combat:fire_axe",
+          "item": "survival_instinct:fire_axe",
           "weight": 6,
           "chance": 0.32,
           "count": {
@@ -70,16 +70,6 @@
           "item": "sa_core:duct_tape",
           "weight": 4,
           "chance": 0.28,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:flashlight",
-          "weight": 4,
-          "chance": 0.24,
           "count": {
             "min": 1,
             "max": 1
@@ -119,17 +109,10 @@
         {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",
@@ -147,7 +130,7 @@
             "#sa_decor:crafting_materials",
             "sa_core:metal_scrap",
             "sa_core:scrap_nugget",
-            "sa_core:electric_scrap",
+            "survival_instinct:electronic_scrap",
             "sa_core:nails",
             "sa_core:wire",
             "sa_core:copper_wire",
@@ -189,56 +172,6 @@
             "min": 1,
             "max": 2
           }
-        }
-      ]
-    },
-    {
-      "id": "uniforms",
-      "rolls": {
-        "min": 0,
-        "max": 1
-      },
-      "allow_duplicates": false,
-      "entries": [
-        {
-          "item": "sa_combat:firefighter_helmet",
-          "weight": 4,
-          "chance": 0.18,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:firefighter_jacket",
-          "weight": 4,
-          "chance": 0.18,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:firefighter_pants",
-          "weight": 3,
-          "chance": 0.14,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:firefighter_boots",
-          "weight": 3,
-          "chance": 0.14,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
         }
       ]
     }

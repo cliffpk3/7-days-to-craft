@@ -13,6 +13,21 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bandage",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
           "weight": 6,
           "functions": [
             {
@@ -28,7 +43,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:alcohol_wipes",
-          "weight": 4,
+          "weight": 12,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -43,27 +58,27 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:analgesic",
-          "weight": 4
+          "weight": 12
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:morphine_syringe",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:adrenaline_syringe",
-          "weight": 1
+          "weight": 3
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:medkit_bag",
-          "weight": 1
+          "weight": 3
         }
       ]
     }

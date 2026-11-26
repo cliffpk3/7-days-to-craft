@@ -39,7 +39,7 @@
             }
           ],
           "name": "minecraft:potato",
-          "weight": 10
+          "weight": 4
         },
         {
           "type": "minecraft:item",
@@ -55,7 +55,7 @@
             }
           ],
           "name": "minecraft:sweet_berries",
-          "weight": 5
+          "weight": 2
         },
         {
           "type": "minecraft:item",
@@ -71,7 +71,7 @@
             }
           ],
           "name": "minecraft:bread",
-          "weight": 10
+          "weight": 4
         },
         {
           "type": "minecraft:item",
@@ -91,7 +91,8 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:pumpkin_pie"
+          "name": "minecraft:pumpkin_pie",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -100,13 +101,13 @@
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 4.0,
-                "min": 1.0
+                "min": 1,
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:emerald",
+          "name": "sa_core:money",
           "weight": 2
         },
         {
@@ -144,12 +145,16 @@
           ],
           "name": "minecraft:spruce_log",
           "weight": 10
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 15
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "max": 8.0,
-        "min": 3.0
+        "max": 7,
+        "min": 3
       }
     }
   ],

@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "modstructureabandoned:calledecsierto",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 20,
+    "separation": 19,
+    "salt": 417543146,
+    "frequency": 0.0
+  }
+}

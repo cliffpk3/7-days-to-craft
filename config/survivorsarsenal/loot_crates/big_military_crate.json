@@ -59,7 +59,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 2
@@ -68,7 +68,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "count": {
                 "min": 2,
                 "max": 5
@@ -88,7 +88,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 2
@@ -97,7 +97,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "count": {
                 "min": 2,
                 "max": 4
@@ -117,7 +117,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 2
@@ -126,7 +126,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "count": {
                 "min": 2,
                 "max": 4
@@ -146,7 +146,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1
@@ -155,7 +155,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "count": {
                 "min": 1,
                 "max": 3
@@ -175,7 +175,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 2
@@ -205,14 +205,14 @@
         {
           "weight": 4,
           "chance": 0.78,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -225,14 +225,14 @@
         {
           "weight": 4,
           "chance": 0.68,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -245,14 +245,14 @@
         {
           "weight": 4,
           "chance": 0.54,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -265,14 +265,14 @@
         {
           "weight": 2,
           "chance": 0.36,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
           },
           "with": [
             {
-              "item": "zombie_extreme:raw_steel",
+              "item": "scguns:gun_parts",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -285,7 +285,7 @@
         {
           "weight": 2,
           "chance": 0.34,
-          "item": "minecraft:gunpowder",
+          "item": "sa_core:screws",
           "count": {
             "min": 1,
             "max": 2
@@ -315,13 +315,6 @@
         {
           "matches": [
             "#sa_decor:military_gear",
-            "sa_combat:black_tactical_vest",
-            "sa_combat:police_vest",
-            "sa_combat:umbrella_vest",
-            "sa_combat:armor_plate_i",
-            "sa_combat:armor_plate_ii",
-            "sa_combat:armor_plate_iii",
-            "sa_combat:tactical_crossbow",
             "sa_combat:improvised_crossbow",
             "sa_combat:frag_grenade",
             "sa_combat:incendiary_grenade",
@@ -350,28 +343,12 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "sa_combat:gauntlet_blueprint",
-          "weight": 1,
-          "chance": 0.012,
-          "count": {
-            "min": 1,
-            "max": 1
-          }
-        },
-        {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",
@@ -386,28 +363,7 @@
         },
         {
           "matches": [
-            "#sa_decor:bags",
-            "sa_combat:leather_backpack",
-            "sa_combat:satchel_black",
-            "sa_combat:satchel_brown",
-            "sa_combat:satchel_green",
-            "sa_combat:satchel_white",
-            "sa_combat:small_backpack_black",
-            "sa_combat:small_backpack_blue",
-            "sa_combat:small_backpack_green",
-            "sa_combat:small_backpack_pink",
-            "sa_combat:duffel_bag_black",
-            "sa_combat:duffel_bag_blue",
-            "sa_combat:duffel_bag_red",
-            "sa_combat:duffel_bag_yellow",
-            "sa_combat:hiking_backpack_black",
-            "sa_combat:hiking_backpack_blue",
-            "sa_combat:hiking_backpack_green",
-            "sa_combat:hiking_backpack_red",
-            "sa_combat:military_backpack_desert",
-            "sa_combat:military_backpack_blue",
-            "sa_combat:military_backpack_camo",
-            "sa_combat:military_backpack_green"
+            "#sa_decor:bags"
           ],
           "weight": 3,
           "chance": 0.12,

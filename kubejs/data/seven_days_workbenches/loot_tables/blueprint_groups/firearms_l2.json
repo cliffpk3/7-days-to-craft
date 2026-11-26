@@ -652,6 +652,28 @@
               "tag": "{\"UnlockId\": \"item/scguns:winnie_millend\"}"
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"UnlockId\": \"item/sa_combat:improvised_crossbow\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"UnlockId\": \"item/sa_combat:compound_bow\"}"
+            }
+          ]
         }
       ]
     }

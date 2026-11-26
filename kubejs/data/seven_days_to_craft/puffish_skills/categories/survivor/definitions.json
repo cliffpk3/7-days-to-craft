@@ -1,572 +1,7 @@
 {
-  "survivor_root": {
-    "title": "Survivor",
-    "description": "Starting point of the skill tree. Unlock this node first, then choose among Mobility, Exploration & Scavenging, Combat and Engineering.",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:book"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 0
-  },
-  "mobility_root": {
-    "title": "Mobility",
-    "description": [
-      {
-        "text": "Maximum available in this skill tree:",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Strong Legs: ",
-        "color": "gold"
-      },
-      {
-        "text": "+40% jump strength",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Soft Landing: ",
-        "color": "gold"
-      },
-      {
-        "text": "30% chance to negate fall damage",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Urban Runner: ",
-        "color": "gold"
-      },
-      {
-        "text": "+45% sprint speed",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Efficient Metabolism: ",
-        "color": "gold"
-      },
-      {
-        "text": "-35% exhaustion",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Silent Step: ",
-        "color": "gold"
-      },
-      {
-        "text": "+40% crouched movement",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Mobility Milestones: ",
-        "color": "gold"
-      },
-      {
-        "text": "parkour and traversal unlocks",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:diamond_boots"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 0
-  },
-  "combat_root": {
-    "title": "Combat",
-    "description": [
-      {
-        "text": "Maximum available in this skill tree:",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Melee Training: ",
-        "color": "gold"
-      },
-      {
-        "text": "+15% melee damage",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Marksman: ",
-        "color": "gold"
-      },
-      {
-        "text": "+10% projectile damage",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Toughness: ",
-        "color": "gold"
-      },
-      {
-        "text": "+4 maximum health",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Fast Hands: ",
-        "color": "gold"
-      },
-      {
-        "text": "+4% attack speed",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Armor Training: ",
-        "color": "gold"
-      },
-      {
-        "text": "+1 armor",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Defensive Stance: ",
-        "color": "gold"
-      },
-      {
-        "text": "+0.6 armor toughness",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Heavy Blows: ",
-        "color": "gold"
-      },
-      {
-        "text": "+0.5 attack knockback",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Grave Runner: ",
-        "color": "gold"
-      },
-      {
-        "text": "+60s post-death buffs",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Arrow Retrieval: ",
-        "color": "gold"
-      },
-      {
-        "text": "Up to 28% arrow or CGM ammo recovery on creature hits",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Combat Milestones: ",
-        "color": "gold"
-      },
-      {
-        "text": "ranged, melee and defense unlocks",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:diamond_sword"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 0
-  },
-  "engineering_root": {
-    "title": "Engineering",
-    "description": [
-      {
-        "text": "Maximum available in this skill tree:",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Tool Proficiency: ",
-        "color": "gold"
-      },
-      {
-        "text": "60% tool speed",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Workshop Efficiency: ",
-        "color": "gold"
-      },
-      {
-        "text": "24% component preservation",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Repair Efficiency: ",
-        "color": "gold"
-      },
-      {
-        "text": "30% repair power",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Maintenance: ",
-        "color": "gold"
-      },
-      {
-        "text": "40% durability preservation",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Builder's Reach: ",
-        "color": "gold"
-      },
-      {
-        "text": "+1.5 block reach",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Engineering Milestones: ",
-        "color": "gold"
-      },
-      {
-        "text": "Create, turret and fortress unlocks",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "create:brass_hand"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 0
-  },
-  "scavenging_root": {
-    "title": "Exploration & Scavenging",
-    "description": [
-      {
-        "text": "Maximum available in this skill tree:",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Animal Sense: ",
-        "color": "gold"
-      },
-      {
-        "text": "passive food animals at 9/18/27/33 blocks",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Prospector: ",
-        "color": "gold"
-      },
-      {
-        "text": "10% extra ore chance",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Forager: ",
-        "color": "gold"
-      },
-      {
-        "text": "22.5% extra wild berry chance",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Scavenger: ",
-        "color": "gold"
-      },
-      {
-        "text": "15% container bonus (+2.5 Luck)",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Haggler: ",
-        "color": "gold"
-      },
-      {
-        "text": "16% merchant discount",
-        "color": "gray"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "",
-        "font": "seven_days_to_craft:skill_icons",
-        "color": "white"
-      },
-      {
-        "text": " Exploration Milestones: ",
-        "color": "gold"
-      },
-      {
-        "text": "loot, maps and field utility unlocks",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:compass"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 0
-  },
-  "mobility_1_stronglegs": {
-    "title": "Strong Legs",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +10% jump strength.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_mobility_1_stronglegs": {
+    "title": "Mobilidade · Pernas fortes",
+    "description": "+10% de força de salto.\nFunciona nos saltos normais do personagem.\nCusto: 1 ponto. Nenhum pré-requisito.\nBônus permanente enquanto aprendido; não concede salto duplo.",
     "icon": {
       "type": "item",
       "data": {
@@ -574,12 +9,17 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
     "cost": 1,
+    "required_skills": 0,
     "rewards": [
       {
         "type": "puffish_skills:attribute",
@@ -591,140 +31,32 @@
       }
     ]
   },
-  "mobility_1_softlanding": {
-    "title": "Soft Landing",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds +6% chance to completely negate fall damage (up to 30%).",
-        "color": "gray"
-      }
-    ],
+  "7dtc_mobility_1_silentstep": {
+    "title": "Passo ágil",
+    "description": "+20% de velocidade ao se mover agachado.\nFunciona enquanto você está agachado.\nCusto: 2 pontos. Requer Pernas fortes.\nContinua mais lento que caminhar normalmente; não reduz o ruído por si só.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:feather"
+        "item": "minecraft:leather_boots"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_soft_landing"
-        }
-      }
-    ]
-  },
-  "mobility_1_urbanrunner": {
-    "title": "Urban Runner",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +5% sprint speed (up to 45%).",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:rabbit_hide"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
     "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:sprinting_speed",
-          "value": 0.05,
-          "operation": "multiply_total"
-        }
-      },
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_urban_runner"
-        }
-      }
-    ]
+    "required_skills": 1,
+    "rewards": []
   },
-  "mobility_1_silentstep": {
-    "title": "Silent Step",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node increases movement speed while crouching by 10% (up to 40%). Crouching remains slower than normal walking.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:leather_leggings"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_silent_step"
-        }
-      }
-    ]
-  },
-  "mobility_1_efficientmetabolism": {
-    "title": "Efficient Metabolism",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node reduces exhaustion generated by all activities by 7% (up to 35%).",
-        "color": "gray"
-      }
-    ],
+  "7dtc_mobility_1_efficientmetabolism": {
+    "title": "Metabolismo eficiente",
+    "description": "Reduz em 21% os aumentos de exaustão reconhecidos pelo sistema.\nFunciona durante as atividades do personagem, pelo acompanhamento periódico da exaustão.\nCusto: 2 pontos. Requer Passo ágil.\nNão fornece comida nem impede diretamente a perda de fome.",
     "icon": {
       "type": "item",
       "data": {
@@ -732,74 +64,22 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_efficient_metabolism"
-        }
-      }
-    ]
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": []
   },
-  "mobility_2_grapplerlicense": {
-    "title": "Grappler License",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Allows use of standard and motorized Grappling Hooks. Ender equipment requires the Ender Traversal specialization.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:fishing_rod"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 3,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_grappler"
-        }
-      }
-    ],
-    "required_spent_points": 1
-  },
-  "mobility_2_advancedparkour": {
-    "title": "Advanced Parkour",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks sprinting, vaulting, sliding, crawling, diving, fast swimming, safe landing, pole climbing, wall slide, wall jump and wall running in ParCool.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_mobility_2_advancedparkour": {
+    "title": "Parkour · Estilo",
+    "description": "Libera o conjunto de ações ParCool permitido pelo 7DTC: escalada, corrida avançada, transposição, rastejo, deslize, mergulho e movimentos de parede.\nFunciona pelas teclas e condições de cada ação do ParCool.\nCusto: 3 pontos. Requer Metabolismo eficiente; a sequência anterior custa 5 pontos.\nOcupa uma das duas escolhas de estilo. As regras de stamina do ParCool continuam valendo.",
     "icon": {
       "type": "item",
       "data": {
@@ -807,12 +87,19 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
+    "size": 1.25,
     "cost": 3,
+    "required_skills": 1,
+    "required_exclusions": 2,
     "rewards": [
       {
         "type": "puffish_skills:tag",
@@ -822,71 +109,27 @@
       }
     ]
   },
-  "mobility_2_lowprofile": {
-    "title": "Low Profile",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Hostile mobs acquire you at 65% of their normal follow range. Noise and scent can still draw zombies nearby, and attacks provoke retaliation.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "texture",
-      "data": {
-        "texture": "seven_days_to_craft:textures/gui/skill/low_profile_invisibility.png"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 3,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_low_profile"
-        }
-      }
-    ]
-  },
-  "mobility_2_reservejump": {
-    "title": "Reserve Jump",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Press Jump again while airborne to perform a second jump. The ability has a 30-second cooldown.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_mobility_2_reservejump": {
+    "title": "Salto reserva",
+    "description": "Permite um segundo salto no ar.\nPressione Jump novamente durante a queda ou o salto.\nCusto: 3 pontos. Requer Pernas fortes.\nRecarga: 30 segundos. Não concede as outras ações do ParCool.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "alexsmobs:roadrunner_boots"
+        "item": "minecraft:slime_ball"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
     "cost": 3,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
@@ -896,852 +139,39 @@
       }
     ]
   },
-  "mobility_2_beastrider": {
-    "title": "Beast Rider",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Allows riding Alex's Mobs mounts after their normal taming or equipment requirements are met.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_mobility_3_breakfallreflex": {
+    "title": "Reflexo de queda",
+    "description": "Anula uma ocorrência de dano de queda.\nAtiva automaticamente quando uma queda causaria dano e a habilidade está pronta.\nCusto: 3 pontos. Requer Metabolismo eficiente.\nRecarga: 30 segundos. Outras fontes de dano continuam perigosas.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:saddle"
+        "item": "minecraft:hay_block"
       }
     },
     "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 3,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_beast_rider"
-        }
-      }
-    ]
-  },
-  "mobility_2_evasiverush": {
-    "title": "Evasive Rush",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "After taking damage, gain +25% movement speed for 5 seconds. 30-second cooldown. Shared intermediate Mobility milestone.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:golden_boots"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 3,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_evasive_rush"
-        }
-      }
-    ],
-    "required_spent_points": 3
-  },
-  "engineering_1_workshopefficiency": {
-    "title": "Workshop Efficiency",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Adds a 3% chance per node to preserve one common component used in the Central Forge; maximum 24%.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "seven_days_workbenches:7dtc_central_forge"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_workshop_efficiency"
-        }
-      }
-    ]
-  },
-  "engineering_1_toolproficiency": {
-    "title": "Tool Proficiency",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Increases block breaking speed with the correct tool by 10% per node; maximum 60%.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:iron_pickaxe"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_tool_proficiency"
-        }
-      }
-    ]
-  },
-  "engineering_1_buildersreach": {
-    "title": "Builder's Reach",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds 0.3 blocks of interaction reach; maximum +1.5 blocks.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:scaffolding"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "forge:block_reach",
-          "value": 0.3,
-          "operation": "addition"
-        }
-      }
-    ]
-  },
-  "engineering_1_maintenance": {
-    "title": "Maintenance",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds 10% chance for tools, weapons and armor to avoid durability loss.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:anvil"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_maintenance"
-        }
-      }
-    ]
-  },
-  "engineering_1_repairefficiency": {
-    "title": "Repair Efficiency",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Increases durability restored by repair kits by 7.5% per node; maximum 30%.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:iron_ingot"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_repair_efficiency"
-        }
-      }
-    ]
-  },
-  "engineering_2_mechanicalfoundations": {
-    "title": "Mechanical Foundations",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks Create kinetic sources, shafts, cogs, belts and basic transmission components.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "create:cogwheel"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_mechanics_1"
-        }
-      }
-    ]
-  },
-  "engineering_2_sentryengineering": {
-    "title": "Sentry Engineering",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks the Basic Turret and raises your global turret capacity to 1.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:dispenser"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_sentry_engineering"
-        }
-      }
-    ],
-    "required_spent_points": 2
-  },
-  "engineering_2_structuralengineering": {
-    "title": "Structural Engineering",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Advanced structural knowledge required before choosing a final Engineering specialization.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:bricks"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 3,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_fortification_4"
-        }
-      }
-    ]
-  },
-  "engineering_2_advancedmanufacturing": {
-    "title": "Advanced Manufacturing",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks advanced Create components required before choosing Create Automation.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "create:precision_mechanism"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_automation"
-        }
-      }
-    ]
-  },
-  "engineering_2_turretengineering": {
-    "title": "Turret Engineering",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks Auto and Shotgun Turrets and raises your global turret capacity to 2.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:observer"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 3,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_turret_engineering"
-        }
-      }
-    ],
-    "required_spent_points": 6
-  },
-  "scavenging_1_animalsense": {
-    "title": "Animal Sense",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Shows nearby passive food animals on Advanced Compass at 9, 18, 27 or 33 blocks across four nodes.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:compass"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_animal_sense"
-        }
-      }
-    ]
-  },
-  "scavenging_1_prospector": {
-    "title": "Prospector",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds +2% chance for one extra raw ore from eligible ore blocks; maximum 10%.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:raw_iron"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_prospector"
-        }
-      }
-    ]
-  },
-  "scavenging_1_haggler": {
-    "title": "Haggler",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Reduces merchant prices by 4% per node; maximum 16%.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:emerald"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_haggler"
-        }
-      }
-    ]
-  },
-  "scavenging_1_forager": {
-    "title": "Forager",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds +2.5% chance for one extra Sweet Berry when gathering a wild bush; player-planted bushes do not qualify. Maximum 22.5% across nine nodes.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:sweet_berries"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_forager"
-        }
-      }
-    ]
-  },
-  "scavenging_1_scavenger": {
-    "title": "Scavenger",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds +3% chance for one extra eligible stackable item the first time generated loot is opened, plus +0.5 Luck. Locked reward chests, artifacts, keys and weapons are excluded. Maximum 15% and +2.5 Luck.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
       "type": "texture",
       "data": {
-        "texture": "seven_days_to_craft:textures/gui/skill/scavenger_clover.png"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_scavenger"
-        }
-      },
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "generic.luck",
-          "value": 0.5,
-          "operation": "addition"
-        }
-      }
-    ]
-  },
-  "scavenging_2_oresense": {
-    "title": "Ore Sense I",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Ore blocks within 20 blocks glow at light level 8 of 15.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:amethyst_shard"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_ore_sense"
-        }
-      }
-    ],
-    "required_spent_points": 1
-  },
-  "scavenging_2_salvager": {
-    "cost": 2,
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "required_spent_points": 2,
-    "title": "Salvager",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:shears"
-      }
-    },
-    "rewards": [
-      {
-        "data": {
-          "tag": "7dtc_salvager"
-        },
-        "type": "puffish_skills:tag"
-      }
-    ],
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Salvage all at the Central Forge gives 25% more primary materials (rounded down). Rare and epic materials never get a bonus.",
-        "color": "gray"
-      }
-    ]
-  },
-  "scavenging_2_lumberjack": {
-    "title": "Lumberjack",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Fells a whole tree when its lowest log is broken with an axe. This intermediate milestone leads to the Scavenging specializations.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:diamond_axe"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
     "cost": 3,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_lumberjack"
-        }
-      }
-    ],
-    "required_spent_points": 7
-  },
-  "scavenging_2_backpacktraining": {
-    "title": "Backpack Training",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Allows equipping and opening the Quark Backpack.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:bundle"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_backpack"
+          "tag": "7dtc_breakfall_reflex"
         }
       }
     ]
   },
-  "scavenging_2_keyhunter": {
-    "title": "Key Hunter",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Raises eligible mob key drops to 6% / 8% / 18% / 32% by threat level, and improves Fallen Adventurer key chances.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "wrd:keystrongholdchest_iron"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_key_hunter"
-        }
-      }
-    ],
-    "required_spent_points": 6
-  },
-  "combat_1_meleetraining": {
-    "title": "Melee Training",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +3% melee damage.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_combat_1_meleetraining": {
+    "title": "Combate · Treino corpo a corpo",
+    "description": "+6% de dano corpo a corpo e +4% de velocidade de ataque.\nFunciona nos ataques que utilizam esses atributos.\nCusto: 1 ponto. Nenhum pré-requisito.\nBônus permanentes enquanto aprendido; não aumenta a cadência de armas de fogo.",
     "icon": {
       "type": "item",
       "data": {
@@ -1749,153 +179,39 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
     "cost": 1,
+    "required_skills": 0,
     "rewards": [
       {
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:melee_damage",
-          "value": 0.03,
+          "value": 0.06,
           "operation": "multiply_total"
         }
-      }
-    ]
-  },
-  "combat_1_graverunner": {
-    "title": "Grave Runner",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
       },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Adds 60 seconds to damage resistance, regeneration and infection immunity received after respawning from death.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:recovery_compass"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_grave_runner"
-        }
-      }
-    ]
-  },
-  "combat_1_toughness": {
-    "title": "Toughness",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +1 maximum health.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "texture",
-      "data": {
-        "texture": "seven_days_to_craft:textures/gui/skill/toughness_heart.png"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "generic.max_health",
-          "value": 1,
-          "operation": "addition"
-        }
-      }
-    ]
-  },
-  "combat_1_fasthands": {
-    "title": "Fast Hands",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +2% attack speed.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "artifacts:power_glove"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
       {
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "generic.attack_speed",
-          "value": 0.02,
+          "value": 0.04,
           "operation": "multiply_total"
         }
       }
     ]
   },
-  "combat_1_armortraining": {
-    "title": "Armor Training",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +0.5 armor.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_combat_1_toughness": {
+    "title": "Resistência física",
+    "description": "+2 de vida máxima, equivalentes a 1 coração, e +0,5 de armadura.\nFunciona enquanto a habilidade está aprendida.\nCusto: 2 pontos. Requer Treino corpo a corpo.\nNão recupera corações perdidos permanentemente pelo sistema de morte.",
     "icon": {
       "type": "item",
       "data": {
@@ -1903,13 +219,26 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "task"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 1,
+    "cost": 2,
+    "required_skills": 1,
     "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      },
       {
         "type": "puffish_skills:attribute",
         "data": {
@@ -1920,372 +249,9 @@
       }
     ]
   },
-  "combat_1_marksman": {
-    "title": "Marksman",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +2% projectile damage, including compatible firearms.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:spyglass"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "puffish_attributes:ranged_damage",
-          "value": 0.02,
-          "operation": "multiply_total"
-        }
-      }
-    ]
-  },
-  "combat_1_defensivestance": {
-    "title": "Defensive Stance",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +0.3 armor toughness.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:shield"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "generic.armor_toughness",
-          "value": 0.3,
-          "operation": "addition"
-        }
-      }
-    ]
-  },
-  "combat_1_arrowretrieval": {
-    "title": "Arrow Retrieval",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node adds +7% chance to recover an ordinary arrow or CGM ammunition fired into a creature; maximum 28%. Arrow retrieval works by approaching the creature or collecting it after death. Firearm ammunition returns to your inventory. Special arrows, Infinity and piercing arrows are excluded.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:arrow"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_arrow_retrieval"
-        }
-      }
-    ]
-  },
-  "combat_1_heavyblows": {
-    "title": "Heavy Blows",
-    "description": [
-      {
-        "text": "Requires 1 skill point",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Each node grants +0.25 attack knockback.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:iron_axe"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "task"
-      }
-    },
-    "cost": 1,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "generic.attack_knockback",
-          "value": 0.25,
-          "operation": "addition"
-        }
-      }
-    ]
-  },
-  "combat_2_extendedreach": {
-    "title": "Extended Reach",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Adds 2 blocks of reach when attacking or interacting with entities. Shared intermediate Combat milestone.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "divine_weaponry:iron_spear"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:attribute",
-        "data": {
-          "attribute": "forge:entity_reach",
-          "value": 2.0,
-          "operation": "addition"
-        }
-      },
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_extended_reach"
-        }
-      }
-    ]
-  },
-  "combat_2_embeddedarrows": {
-    "title": "Embedded Arrows",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Adds a fixed 30% chance to recover one ordinary arrow lodged in a monster after that monster dies. Separate from the four Arrow Retrieval nodes; no firearms, special arrows, Infinity or piercing arrows.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:target"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_embedded_arrows"
-        }
-      }
-    ],
-    "required_spent_points": 2
-  },
-  "combat_2_fieldrecovery": {
-    "title": "Field Recovery",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Adrenaline Syringes restore 2 permanently lost hearts instead of 1. Shared intermediate milestone.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:golden_apple"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_field_recovery"
-        }
-      }
-    ],
-    "required_spent_points": 2
-  },
-  "combat_2_threatsense": {
-    "title": "Threat Sense I",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Shows hostile monsters within 10 blocks on Advanced Compass. Also warns with a heartbeat and screen pulse when an Elite or Boss targets you.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:echo_shard"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_threat_sense"
-        }
-      }
-    ],
-    "required_spent_points": 1
-  },
-  "combat_2_threatsense2": {
-    "title": "Threat Sense II",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Extends hostile-monster detection on Advanced Compass to 30 blocks. Keeps the Elite and Boss aggro warning from Threat Sense I.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:echo_shard"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 2,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_threat_sense_2"
-        }
-      }
-    ],
-    "required_spent_points": 2
-  },
-  "combat_2_ranger": {
-    "title": "Ranger",
-    "description": [
-      {
-        "text": "Requires 2 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Increases ranged damage by 25%, including bows, crossbows and compatible firearms. Shared intermediate Combat milestone.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_combat_1_marksman": {
+    "title": "Atirador",
+    "description": "+10% de dano à distância pelo atributo de dano do Pufferfish Attributes.\nFunciona com projéteis e armas integrados a esse atributo.\nCusto: 2 pontos. Requer Resistência física.\nNão aumenta a cadência, não economiza munição e não garante compatibilidade com toda arma de outros mods.",
     "icon": {
       "type": "item",
       "data": {
@@ -2293,159 +259,69 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
     "cost": 2,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:attribute",
         "data": {
           "attribute": "puffish_attributes:ranged_damage",
-          "value": 0.25,
+          "value": 0.1,
           "operation": "multiply_total"
         }
-      },
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_ranger"
-        }
       }
-    ],
-    "required_spent_points": 2
+    ]
   },
-  "mobility_3_emergencymobility": {
-    "title": "Emergency Mobility",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "At 20% health or lower, gain +20% movement speed and unlimited ParCool stamina for 15 seconds. 3-minute cooldown. Your first Mobility specialization opens the other Mobility paths.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_combat_2_threatsense": {
+    "title": "Threat Sense · Estilo",
+    "description": "Mostra monstros a até 30 blocos na Advanced Compass e habilita os avisos pessoais de ameaça.\nO som de início de perseguição busca alvos na região de 32 blocos; o alerta de elite ou chefe busca na região de 48 blocos.\nCusto: 3 pontos. Requer Atirador; a sequência anterior custa 5 pontos.\nOcupa uma das duas escolhas de estilo. O alerta de elite ou chefe tem intervalo mínimo de 5 segundos; não revela inimigos descarregados.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:firework_rocket"
+        "item": "minecraft:echo_shard"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 4,
+    "size": 1.25,
+    "cost": 3,
+    "required_skills": 1,
+    "required_exclusions": 2,
     "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_adrenaline_rush"
+          "tag": "7dtc_threat_sense"
         }
-      }
-    ],
-    "required_spent_points": 8
-  },
-  "mobility_3_breakfallreflex": {
-    "title": "Breakfall Reflex",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
       },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Completely prevents one instance of fall damage, then enters a 30-second cooldown. Your first Mobility specialization opens the other Mobility paths.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:hay_block"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
-    "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_breakfall_reflex"
+          "tag": "7dtc_threat_sense_2"
         }
       }
-    ],
-    "required_spent_points": 7
+    ]
   },
-  "mobility_3_endertraversal": {
-    "title": "Ender Traversal",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Allows use of the Ender Staff and Ender Grappling Hook. Your first Mobility specialization opens the other Mobility paths.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "grapplemod:launcheritem"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_ender_traversal"
-        }
-      }
-    ],
-    "required_spent_points": 11
-  },
-  "combat_3_enduringvitality": {
-    "title": "Enduring Vitality",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "After 20 seconds without taking damage, restores 4 health (2 hearts) every 45 seconds. Your first Combat specialization opens the other Combat paths.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_combat_3_secondwind": {
+    "title": "Segundo fôlego",
+    "description": "Recupera até 2 de vida, equivalentes a 1 coração, em quatro parcelas de 0,5.\nAtiva ao matar um Monster com dano atribuído a você, se sua vida estiver incompleta.\nCusto: 3 pontos. Requer Treino corpo a corpo.\nAs parcelas chegam ao longo de 4 segundos. Recarga: 10 segundos. Contribuir sem receber a atribuição da morte não ativa o efeito atual.",
     "icon": {
       "type": "item",
       "data": {
@@ -2453,89 +329,17 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 4,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_enduring_vitality"
-        }
-      }
-    ],
-    "required_spent_points": 7
-  },
-  "combat_3_paintolerance": {
-    "title": "Pain Tolerance",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "At 20% health or lower, gain Resistance I for 60 seconds. 5-minute cooldown. Your first Combat specialization opens the other Combat paths.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:totem_of_undying"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_pain_tolerance"
-        }
-      }
-    ],
-    "required_spent_points": 7
-  },
-  "combat_3_secondwind": {
-    "title": "Second Wind",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Killing a hostile mob restores 2 health over 4 seconds. 10-second cooldown. Your first Combat specialization opens the other Combat paths.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:potion",
-        "nbt": "{Potion:\"minecraft:healing\"}"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
+    "cost": 3,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
@@ -2543,100 +347,117 @@
           "tag": "7dtc_second_wind"
         }
       }
-    ],
-    "required_spent_points": 9
+    ]
   },
-  "scavenging_3_keyconservation": {
-    "title": "Key Conservation",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "When unlocking a chest, has a 30% absolute chance to preserve the required key. Your first Scavenging specialization opens the other Scavenging paths.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_combat_3_enduringvitality": {
+    "title": "Vitalidade persistente",
+    "description": "Recupera 4 de vida, equivalentes a 2 corações.\nFunciona com vida incompleta, depois de pelo menos 20 segundos sem dano registrado.\nCusto: 3 pontos. Requer Resistência física.\nIntervalo mínimo entre curas: 45 segundos. O efeito atual não exige sair da perseguição.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "wrd:keystrongholdchest_gold"
+        "item": "minecraft:golden_carrot"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 4,
+    "cost": 3,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_key_conservation"
+          "tag": "7dtc_enduring_vitality"
         }
       }
-    ],
-    "required_spent_points": 10
+    ]
   },
-  "scavenging_3_darkadaptation": {
-    "title": "Fire Swallower",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Sneak and right-click into the air with a torch in your main hand to consume it and gain 10 seconds of Night Vision. Stack up to 6 charges (60 seconds).",
-        "color": "gray"
-      }
-    ],
+  "7dtc_engineering_1_toolproficiency": {
+    "title": "Engenharia · Domínio de ferramentas",
+    "description": "+20% de velocidade para quebrar blocos.\nFunciona quando o item na mão principal é a ferramenta correta para obter os drops do bloco.\nCusto: 1 ponto. Nenhum pré-requisito.\nNão aumenta o rendimento e não substitui o nível de mineração exigido.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "minecraft:fire_charge"
+        "item": "minecraft:iron_pickaxe"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 4,
+    "cost": 1,
+    "required_skills": 0,
+    "rewards": []
+  },
+  "7dtc_engineering_1_repairefficiency": {
+    "title": "Reparo eficiente",
+    "description": "+15% sobre a durabilidade restaurada pelos Repair Kits compatíveis.\nFunciona nos Repair Kits I, II e III (arrastar o kit sobre o item danificado).\nCusto: 2 pontos. Requer Domínio de ferramentas.\nO adicional é arredondado e respeita a durabilidade máxima. Não reduz o consumo do kit.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": []
+  },
+  "7dtc_engineering_2_salvager": {
+    "title": "Salvager",
+    "description": "+25% de materiais marcados como primários no desmonte.\nFunciona ao confirmar o desmonte na Central Forge.\nCusto: 2 pontos. Requer Reparo eficiente.\nArredonda para baixo por material. A prévia atual mostra a base sem o bônus; outros materiais não recebem esse adicional.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blast_furnace"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_dark_adaptation"
+          "tag": "7dtc_salvager"
         }
       }
-    ],
-    "required_spent_points": 11
+    ]
   },
-  "scavenging_3_mastersalvager": {
+  "7dtc_engineering_3_mastersalvager": {
     "title": "Master Salvager",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Salvage all at the Central Forge gives 50% more primary materials instead of 25%. Rare and epic materials never get a bonus. Your first Scavenging specialization opens the other Scavenging paths.",
-        "color": "gray"
-      }
-    ],
+    "description": "Eleva de 25% para 50% o bônus de materiais marcados como primários no desmonte.\nFunciona ao confirmar o desmonte na Central Forge.\nCusto: 3 pontos. Requer Salvager; a sequência anterior custa 5 pontos.\nSubstitui o bônus de 25%, sem somá-lo. Arredonda para baixo por material. A prévia atual não inclui o bônus. Não ocupa escolha de estilo.",
     "icon": {
       "type": "item",
       "data": {
@@ -2644,12 +465,18 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 4,
+    "size": 1.15,
+    "cost": 3,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
@@ -2657,138 +484,128 @@
           "tag": "7dtc_master_salvager"
         }
       }
-    ],
-    "required_spent_points": 7
+    ]
   },
-  "engineering_3_createautomation": {
-    "title": "Create Automation",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks Create automatic assembly, logistics, trains and advanced production systems.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_engineering_1_buildersreach": {
+    "title": "Alcance de trabalho",
+    "description": "+0,6 bloco de alcance de interação com blocos.\nFunciona nas interações que utilizam o atributo forge:block_reach.\nCusto: 2 pontos. Requer Domínio de ferramentas.\nO efeito atual amplia interação com blocos em geral, não somente construção. Não aumenta o alcance de ataque a entidades.",
     "icon": {
       "type": "item",
       "data": {
-        "item": "create:mechanical_arm"
+        "item": "minecraft:scaffolding"
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
-    "cost": 4,
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.6,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "7dtc_scavenging_1_forager": {
+    "title": "Exploração · Coleta de campo",
+    "description": "15% de chance de obter uma Sweet Berries adicional por colheita elegível.\nFunciona ao colher com a mão principal um Sweet Berry Bush totalmente maduro que não esteja registrado como plantado por jogador.\nCusto: 1 ponto. Nenhum pré-requisito.\nO bônus é uma única fruta por sucesso. Não se aplica a toda comida selvagem.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sweet_berries"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 1,
+    "required_skills": 0,
+    "rewards": []
+  },
+  "7dtc_scavenging_1_scavenger": {
+    "title": "Busca proveitosa",
+    "description": "9% de chance de obter uma unidade adicional de um item elegível e +1,5 de Luck.\nO sorteio funciona na primeira abertura reconhecida de um contêiner com loot ainda não gerado, respeitando as exclusões existentes.\nCusto: 2 pontos. Requer Coleta de campo.\nNão repete ao reabrir. Não duplica uma pilha inteira. Luck só ajuda nas tabelas que utilizam esse atributo.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "generic.luck",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "7dtc_scavenging_2_keyhunter": {
+    "title": "Caçador de chaves",
+    "description": "Aumenta as chances de chaves dos monstros elegíveis para 6%, 8%, 18% ou 32%, conforme o nível de ameaça; também melhora as chances nos Fallen Adventurers.\nFunciona nas rotas de loot de chaves reconhecidas pelo 7DTC.\nCusto: 2 pontos. Requer Busca proveitosa.\nNão garante uma chave e não concede chaves exclusivas de quests.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tripwire_hook"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
     "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_create_automation"
+          "tag": "7dtc_key_hunter"
         }
       }
-    ],
-    "required_spent_points": 12
+    ]
   },
-  "engineering_3_fortressconstruction": {
-    "title": "Fortress Construction",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Allows placing Smooth Stone as a permanent fortification that Enhanced AI miners cannot break.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:smooth_stone"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_fortress_construction"
-        }
-      }
-    ],
-    "required_spent_points": 7
-  },
-  "engineering_3_automateddefense": {
-    "title": "Automated Defense",
-    "description": [
-      {
-        "text": "Requires 4 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Unlocks the Explosive Turret, advanced turret modules and raises global turret capacity to 3. Explosive Turrets consume 2 capacity.",
-        "color": "gray"
-      }
-    ],
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "minecraft:target"
-      }
-    },
-    "frame": {
-      "type": "advancement",
-      "data": {
-        "frame": "challenge"
-      }
-    },
-    "cost": 4,
-    "rewards": [
-      {
-        "type": "puffish_skills:tag",
-        "data": {
-          "tag": "7dtc_automated_defense"
-        }
-      }
-    ],
-    "required_spent_points": 7
-  },
-  "scavenging_2_oresense2": {
-    "title": "Ore Sense II",
-    "description": [
-      {
-        "text": "Requires 3 skill points",
-        "color": "yellow"
-      },
-      {
-        "text": "\n"
-      },
-      {
-        "text": "Requires Ore Sense I. Removes the distance limit: loaded ore blocks glow wherever they are visible.",
-        "color": "gray"
-      }
-    ],
+  "7dtc_scavenging_2_oresense": {
+    "title": "Ore Sense · Estilo",
+    "description": "Faz os minérios elegíveis emitirem luz visual de nível 8 no cliente, dentro de 20 blocos.\nFunciona com blocos da tag forge:ores próximos do personagem.\nCusto: 3 pontos. Requer Caçador de chaves; a sequência anterior custa 5 pontos.\nOcupa uma das duas escolhas de estilo. Não revela blocos através de paredes e não aumenta a iluminação real do servidor.",
     "icon": {
       "type": "item",
       "data": {
@@ -2796,19 +613,125 @@
       }
     },
     "frame": {
-      "type": "advancement",
+      "type": "texture",
       "data": {
-        "frame": "challenge"
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
       }
     },
+    "size": 1.25,
     "cost": 3,
+    "required_skills": 1,
+    "required_exclusions": 2,
     "rewards": [
       {
         "type": "puffish_skills:tag",
         "data": {
-          "tag": "7dtc_ore_sense_2"
+          "tag": "7dtc_ore_sense"
         }
       }
     ]
+  },
+  "7dtc_scavenging_1_fielddressing": {
+    "title": "Aproveitamento da caça",
+    "description": "+12% de rendimento esperado sobre as pilhas de drops dos animais abatidos.\nFunciona quando o dano que matou um Animal é atribuído a você.\nCusto: 2 pontos. Requer Coleta de campo.\nCada pilha recebe sua parte inteira e um sorteio para a fração restante. O efeito atual inclui animais criados por jogadores.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": []
+  },
+  "7dtc_scavenging_3_keyconservation": {
+    "title": "Conservação de chaves",
+    "description": "30% de chance de preservar a chave consumida na abertura de um baú pela rotina de trancas 7DTC.\nFunciona ao concluir uma abertura elegível nessa rotina.\nCusto: 3 pontos. Requer Caçador de chaves.\nNão é garantia e não se aplica automaticamente às fechaduras nativas de outros mods.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_nugget"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 3,
+    "required_skills": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "7dtc_key_conservation"
+        }
+      }
+    ]
+  },
+  "7dtc_scavenging_1_vulturestomach": {
+    "title": "Estômago de urubu",
+    "description": "Rotten Flesh não causa Hunger, mas enche só 1 coxinha (sem a habilidade: 2 coxinhas e Hunger quase sempre).\nVocê também fica imune ao cheiro podre e às moscas do Born in Chaos.\nCusto: 2 pontos. Requer Caçador de chaves (alternativa à Conservação de chaves no mesmo nível).",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rotten_flesh"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": []
+  },
+  "7dtc_engineering_1_fuelefficiency": {
+    "title": "Eficiência de combustível",
+    "description": "O combustível que você coloca em Furnace, Smoker ou Blast Furnace queima 15% mais tempo.\nCusto: 2 pontos. Requer Domínio de ferramentas.\nA fornalha lembra quem colocou o combustível por último à mão; hoppers mantêm esse dono. O bônus vale a partir da próxima unidade que começar a queimar.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:coal"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_locked.png",
+        "available": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_available.png",
+        "affordable": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_affordable.png",
+        "unlocked": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_unlocked.png",
+        "excluded": "seven_days_skill_bridge:textures/gui/skills/7dtc_node_excluded.png"
+      }
+    },
+    "cost": 2,
+    "required_skills": 1,
+    "rewards": []
   }
 }

@@ -1,0 +1,9 @@
+{
+  "_doc": "23/11/2026: other mods' chat messages go to the bottom centre. keepInChat: translation key prefixes or mod ids that stay in chat (reviewed case by case).",
+  "enabled": true,
+  "keepInChat": [],
+  "_doc_literal": "24/11/2026: literalToOverlay = text prefixes of other mods' untranslated chat lines that go to the bottom centre (Born in Chaos warning).",
+  "literalToOverlay": [
+    "You feel like something is chasing you"
+  ]
+}

@@ -3,30 +3,66 @@
 	default_quest_shape: ""
 	filename: "7dtc_side_quests"
 	group: "7D7C000000000002"
-	icon: "minecraft:compass"
+	icon: "seven_days_sidequests:7dtc_sealed_cargo"
 	id: "7D7C600000000000"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Side quests are optional events found while exploring:"
-				"survivors asking for help, escorts, searches and places worth a detour."
-				""
-				"They are coming in a future update."
-			]
-			icon: "minecraft:compass"
-			id: "7D7C600000000001"
-			optional: true
+			subtitle: "{7dtc:text key:7dtc.quest.side_quests.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_quests.0.description.1}"]
+			icon: "minecraft:bell"
+			id: "7D7C600000000003"
+			disable_toast: true
+			invisible: true
 			tasks: [{
-				id: "7D7C610000000001"
-				title: "Coming soon"
-				type: "checkmark"
+				advancement: "7dtc:side/roadside_cargo_accepted"
+				criterion: "completed"
+				id: "7D7C610000000003"
+				title: "{7dtc.quest.side_quests.0.task_title.1}"
+				type: "advancement"
 			}]
-			title: "Side Quests (coming soon)"
+			title: "{7dtc.quest.side_quests.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C600000000003"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_quests.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_quests.1.description.1}", "{7dtc:text key:7dtc.quest.side_quests.1.description.2}"]
+			hide_until_deps_complete: true
+			icon: "seven_days_sidequests:7dtc_sealed_cargo"
+			id: "7D7C600000000001"
+			tasks: [{
+				consume_items: false
+				id: "7D7C610000000001"
+				item: "seven_days_sidequests:7dtc_sealed_cargo"
+				title: "{7dtc.quest.side_quests.1.task_title.1}"
+				type: "item"
+			}]
+			title: "{7dtc.quest.side_quests.1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["7D7C600000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_quests.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_quests.2.description.1}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:barrel"
+			id: "7D7C600000000002"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/roadside_cargo"
+				criterion: "completed"
+				id: "7D7C610000000002"
+				title: "{7dtc.quest.side_quests.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_quests.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
 	]
-	title: "Coming Soon"
+	title: "{7dtc.chapter.side_roadside_cargo}"
 }

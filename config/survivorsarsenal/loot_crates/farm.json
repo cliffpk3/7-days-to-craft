@@ -50,7 +50,7 @@
         {
           "item": "minecraft:carrot",
           "weight": 8,
-          "chance": 0.64,
+          "chance": 0.288,
           "count": {
             "min": 1,
             "max": 5
@@ -59,7 +59,7 @@
         {
           "item": "minecraft:potato",
           "weight": 8,
-          "chance": 0.64,
+          "chance": 0.288,
           "count": {
             "min": 1,
             "max": 5
@@ -68,7 +68,7 @@
         {
           "item": "minecraft:apple",
           "weight": 5,
-          "chance": 0.34,
+          "chance": 0.153,
           "count": {
             "min": 1,
             "max": 3
@@ -77,7 +77,7 @@
         {
           "item": "minecraft:bread",
           "weight": 5,
-          "chance": 0.34,
+          "chance": 0.153,
           "count": {
             "min": 1,
             "max": 2
@@ -100,7 +100,7 @@
             "minecraft:rotten_flesh"
           ],
           "weight": 4,
-          "chance": 0.3,
+          "chance": 0.135,
           "count": {
             "min": 1,
             "max": 2
@@ -157,7 +157,7 @@
             "#sa_decor:crafting_materials",
             "sa_core:metal_scrap",
             "sa_core:scrap_nugget",
-            "sa_core:electric_scrap",
+            "survival_instinct:electronic_scrap",
             "sa_core:nails",
             "sa_core:wire",
             "sa_core:copper_wire",
@@ -204,16 +204,6 @@
         },
         {
           "item": "minecraft:iron_shovel",
-          "weight": 3,
-          "chance": 0.18,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:rake",
           "weight": 3,
           "chance": 0.18,
           "count": {

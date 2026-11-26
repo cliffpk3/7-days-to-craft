@@ -1,6 +1,6 @@
 {
 	chapter_groups: [
-		{ id: "7D7C000000000001", title: "Main Quests" }
-		{ id: "7D7C000000000002", title: "Side Quests" }
+		{ id: "7D7C000000000001", title: "{7dtc.quest.groups.1.title}" }
+		{ id: "7D7C000000000002", title: "{7dtc.quest.groups.2.title}" }
 	]
 }

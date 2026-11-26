@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": {
+      "item": "scguns:raw_phosphor"
+    },
+    "title": "darkzone_returned",
+    "description": "7DTC Main Quests step",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "completed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

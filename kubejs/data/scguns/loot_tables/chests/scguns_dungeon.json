@@ -23,7 +23,7 @@
               }
             }
           ],
-          "name": "scguns:blueprint_scrap"
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon"
         },
         {
           "type": "minecraft:item",
@@ -70,13 +70,13 @@
             {
               "function": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 2,
-                "type": "minecraft:uniform"
+                "max": 3
               }
             }
           ],
-          "name": "minecraft:gunpowder",
+          "name": "sa_core:screws",
           "weight": 1
         },
         {

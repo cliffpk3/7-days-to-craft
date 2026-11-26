@@ -33,7 +33,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "scguns:copper_gun_frame",
+          "name": "minecraft:copper_ingot",
           "weight": 140
         },
         {
@@ -145,7 +145,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "scguns:gun_grip",
+          "name": "minecraft:oak_planks",
           "weight": 40
         },
         {
@@ -170,14 +170,14 @@
             {
               "add": false,
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 5,
-                "type": "minecraft:uniform"
+                "max": 3
               },
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:gunpowder",
+          "name": "sa_core:screws",
           "weight": 30
         },
         {
@@ -322,7 +322,7 @@
               }
             }
           ],
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_rare",
           "weight": 24
         },
         {

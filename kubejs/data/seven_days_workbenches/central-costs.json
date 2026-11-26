@@ -99,7 +99,7 @@
           "count": 2
         },
         {
-          "item": "scguns:armor_plate",
+          "item": "sa_core:fiber_fabric",
           "count": 2
         }
       ]
@@ -124,7 +124,7 @@
           "count": 1
         },
         {
-          "item": "scguns:heavy_armor_plate",
+          "item": "scguns:armor_plate",
           "count": 2
         }
       ]
@@ -431,8 +431,12 @@
       "level": 3,
       "materials": [
         {
+          "item": "scguns:armor_plate",
+          "count": 1
+        },
+        {
           "item": "sa_core:kevlar",
-          "count": 2
+          "count": 1
         },
         {
           "item": "scguns:diamond_steel_ingot",
@@ -443,7 +447,62 @@
           "count": 1
         }
       ]
+    },
+    {
+      "output": "seven_days_radio:7dtc_field_radio",
+      "count": 1,
+      "level": 1,
+      "materials": [
+        {
+          "item": "survival_instinct:electronic_scrap",
+          "count": 4
+        },
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 3
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
+        }
+      ],
+      "limit": "central"
+    },
+    {
+      "level": 2,
+      "output": "scguns:armor_plate",
+      "count": 1,
+      "materials": [
+        {
+          "item": "scguns:treated_iron_ingot",
+          "count": 1
+        },
+        {
+          "item": "sa_core:fiber_fabric",
+          "count": 1
+        },
+        {
+          "item": "born_in_chaos_v1:monster_skin",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "output": "scguns:vehement_coal",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:coal",
+          "count": 2
+        },
+        {
+          "item": "seven_days_salvage:7dtc_volatile_compound",
+          "count": 1
+        }
+      ]
     }
   ],
-  "_comment_dedup_20261115": "Materials are made only here (bench duplicates removed 15/11/2026). Plasma Cell is ammo and stays in Ordnance. Diamond Steel smelts at N2 (it was Utility N2 before)."
+  "_comment_dedup_20261115": "Materials are made only here (bench duplicates removed 15/11/2026). Plasma Cell is ammo and stays in Ordnance. Diamond Steel smelts at N2 (it was Utility N2 before).",
+  "_comment_radio_20261122": "Field Radio (user, 22/11/2026): made at the Central Forge N1 from electric scrap, copper and screws (the two sa_decor radios have no recipe)."
 }

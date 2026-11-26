@@ -52,7 +52,7 @@
             "#sa_decor:crafting_materials",
             "sa_core:metal_scrap",
             "sa_core:scrap_nugget",
-            "sa_core:electric_scrap",
+            "survival_instinct:electronic_scrap",
             "sa_core:nails",
             "sa_core:wire",
             "sa_core:copper_wire",
@@ -139,7 +139,6 @@
             "sa_core:scissor",
             "sa_core:saw",
             "sa_core:mortar_and_pestle",
-            "sa_combat:flashlight",
             "sa_combat:repair_kit_i",
             "minecraft:flint_and_steel",
             "minecraft:shears"

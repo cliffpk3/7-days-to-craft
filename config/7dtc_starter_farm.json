@@ -1,0 +1,11 @@
+{
+  "_doc": "Fazenda inicial (19/11/2026): uma fazenda por mundo entre minDistance e maxDistance blocos do spawn, ao lado de uma estrada e ligada a ela por um caminho. E colocada quando os chunks carregam e ninguem esta a menos de noPopRadius blocos, em terreno com desnivel ate maxSlope.",
+  "enabled": true,
+  "structure": "survival_instinct:the_farm",
+  "minDistance": 300,
+  "maxDistance": 550,
+  "roadOffsetMin": 18,
+  "roadOffsetMax": 26,
+  "noPopRadius": 64,
+  "maxSlope": 4
+}

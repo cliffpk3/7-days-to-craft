@@ -490,11 +490,37 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:red_soda",
-          "weight": 2
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 1
         }
       ],
       "functions": [],
       "name": "7dtc_signature"
+    },
+    {
+      "name": "7dtc_lore_home_2",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.07
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Three Days at the Pump\",author:\"Unsigned\",generation:2,pages:['{\"translate\": \"7dtc.doc.home_2.1\"}'],7dtc_doc:\"home_2\"}"
+            }
+          ]
+        }
+      ]
     }
   ],
   "random_sequence": "survival_instinct:chests/gas_station_loot"

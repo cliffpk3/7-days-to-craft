@@ -160,7 +160,7 @@
             "sa_core:dirty_rags",
             "sa_core:cardboard",
             "sa_core:plastic",
-            "sa_combat:garbage_bag",
+            "survival_instinct:garbage_bag",
             "minecraft:paper",
             "minecraft:string",
             "minecraft:rotten_flesh",

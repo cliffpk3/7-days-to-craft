@@ -49,18 +49,7 @@
       "entries": [
         {
           "matches": [
-            "#sa_decor:clothing",
-            "sa_combat:blue_jeans",
-            "sa_combat:green_t_shirt",
-            "sa_combat:leon_s_kennedy_jacket",
-            "sa_combat:rpd_police_hat",
-            "sa_combat:rpd_police_uniform",
-            "sa_combat:rpd_police_pants",
-            "sa_combat:rpd_police_boots",
-            "sa_combat:firefighter_helmet",
-            "sa_combat:firefighter_jacket",
-            "sa_combat:firefighter_pants",
-            "sa_combat:firefighter_boots"
+            "#sa_decor:clothing"
           ],
           "weight": 8,
           "chance": 0.4,
@@ -72,28 +61,7 @@
         },
         {
           "matches": [
-            "#sa_decor:bags",
-            "sa_combat:leather_backpack",
-            "sa_combat:satchel_black",
-            "sa_combat:satchel_brown",
-            "sa_combat:satchel_green",
-            "sa_combat:satchel_white",
-            "sa_combat:small_backpack_black",
-            "sa_combat:small_backpack_blue",
-            "sa_combat:small_backpack_green",
-            "sa_combat:small_backpack_pink",
-            "sa_combat:duffel_bag_black",
-            "sa_combat:duffel_bag_blue",
-            "sa_combat:duffel_bag_red",
-            "sa_combat:duffel_bag_yellow",
-            "sa_combat:hiking_backpack_black",
-            "sa_combat:hiking_backpack_blue",
-            "sa_combat:hiking_backpack_green",
-            "sa_combat:hiking_backpack_red",
-            "sa_combat:military_backpack_desert",
-            "sa_combat:military_backpack_blue",
-            "sa_combat:military_backpack_camo",
-            "sa_combat:military_backpack_green"
+            "#sa_decor:bags"
           ],
           "weight": 4,
           "chance": 0.14,
@@ -105,17 +73,10 @@
         {
           "matches": [
             "#sa_decor:medical_supplies",
-            "sa_combat:bandage",
-            "sa_combat:bandage_sterilized",
-            "sa_combat:plaster",
-            "sa_combat:splint",
-            "sa_combat:alcohol_wipes",
-            "sa_combat:first_aid_kit",
-            "sa_combat:first_aid_spray",
-            "sa_combat:painkiller_pills",
-            "sa_combat:stamina_boost_pills",
-            "sa_combat:painkiller",
-            "sa_combat:stamina_boost",
+            "survival_instinct:homemade_bandage",
+            "survival_instinct:bandage",
+            "survival_instinct:alcohol_wipes",
+            "survival_instinct:medkit_bag",
             "sa_core:sterilized_rags",
             "sa_core:antiseptic",
             "sa_core:medical_adhesive",
@@ -140,14 +101,11 @@
       "entries": [
         {
           "matches": [
-            "#sa_decor:valuables",
             "sa_core:money",
             "sa_core:money_bundle",
             "sa_core:cellphone",
             "sa_core:camera",
             "sa_core:classic_watch",
-            "sa_combat:currency_wallet",
-            "minecraft:emerald",
             "minecraft:gold_nugget"
           ],
           "weight": 5,
@@ -232,29 +190,17 @@
         {
           "matches": [
             "#sa_decor:melee_weapons",
-            "sa_combat:baseball_bat",
-            "sa_combat:aluminum_baseball_bat",
-            "sa_combat:pipe_wrench",
-            "sa_combat:pipe",
+            "zombie_extreme:baseball_bat",
             "sa_core:crowbar",
-            "sa_combat:kitchen_knife",
-            "sa_combat:combat_knife",
-            "sa_combat:cleaver",
-            "sa_combat:iron_machete",
-            "sa_combat:scrap_knife",
+            "survival_instinct:kitchen_knife",
+            "survival_instinct:tactical_knife",
+            "zombie_extreme:cleaver",
             "sa_core:screwdrive",
             "sa_core:claw_hammer",
             "sa_core:wrench",
             "sa_core:saw",
             "sa_core:metal_saw",
             "sa_core:bolt_cutter",
-            "sa_combat:golf_stick",
-            "sa_combat:police_baton",
-            "sa_combat:rake",
-            "sa_combat:rolling_pin",
-            "sa_combat:plank",
-            "sa_combat:nailed_plank",
-            "sa_combat:wooden_spear",
             "minecraft:iron_axe",
             "minecraft:iron_sword"
           ],
@@ -278,7 +224,7 @@
             {
               "weight": 1,
               "chance": 1,
-              "item": "minecraft:gunpowder",
+              "item": "sa_core:screws",
               "count": {
                 "min": 1,
                 "max": 1

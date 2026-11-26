@@ -74,7 +74,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:cloth",
-          "weight": 160,
+          "weight": 480,
           "functions": [
             {
               "function": "set_count",
@@ -88,7 +88,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:medkit_bag",
-          "weight": 80,
+          "weight": 240,
           "functions": [
             {
               "function": "set_count",
@@ -115,8 +115,22 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 240,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:air",
-          "weight": 200,
+          "weight": 600,
           "functions": [
             {
               "function": "set_count",
@@ -272,7 +286,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:rice_cookie",
-          "weight": 60,
+          "weight": 36,
           "functions": [
             {
               "function": "set_count",
@@ -286,7 +300,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:military_can",
-          "weight": 40,
+          "weight": 24,
           "functions": [
             {
               "function": "set_count",
@@ -314,7 +328,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bread",
-          "weight": 60,
+          "weight": 36,
           "functions": [
             {
               "function": "set_count",
@@ -324,6 +338,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 64
         }
       ],
       "conditions": [
@@ -596,15 +614,15 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:gunpowder",
+          "name": "sa_core:screws",
           "weight": 10,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 3,
-                "type": "minecraft:uniform"
+                "max": 3
               }
             }
           ]
@@ -809,18 +827,23 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 240
+        },
+        {
+          "type": "minecraft:item",
           "name": "survival_instinct:antibiotics",
-          "weight": 60
+          "weight": 180
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:adrenaline_injector",
-          "weight": 40
+          "weight": 120
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:morphine_injector",
-          "weight": 40
+          "weight": 120
         }
       ],
       "name": "seven_days_medical_common"
@@ -1357,7 +1380,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:copper_repair_kit",
+          "name": "sa_combat:repair_kit_i",
           "weight": 3,
           "functions": [
             {
@@ -1543,7 +1566,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:iron_repair_kit",
+          "name": "sa_combat:repair_kit_ii",
           "weight": 3
         },
         {
@@ -1688,7 +1711,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:golden_repair_kit",
+          "name": "sa_combat:repair_kit_iii",
           "weight": 2
         },
         {

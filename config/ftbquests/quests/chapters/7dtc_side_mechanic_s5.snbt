@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_mechanic_s5"
+	group: "7D7C000000000002"
+	icon: "sa_core:wrench"
+	id: "7D7C640000000050"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_mechanic.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_mechanic.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_mechanic.0.lore}"]
+			icon: "minecraft:bell"
+			id: "7D7C640000000051"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/mechanic_accepted_s5"
+				criterion: "completed"
+				id: "7D7C650000000051"
+				title: "{7dtc.quest.side_mechanic.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_mechanic.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C640000000051"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_mechanic.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_mechanic.1.description.1}", "{7dtc:text key:7dtc.quest.side_mechanic.1.description.2}"]
+			hide_until_deps_complete: true
+			icon: "sa_core:wrench"
+			id: "7D7C640000000052"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/mechanic_ready_s5"
+				criterion: "completed"
+				id: "7D7C650000000052"
+				title: "{7dtc.quest.side_mechanic.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_mechanic.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C640000000052"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_mechanic.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_mechanic.2.description.1}"]
+			hide_until_deps_complete: true
+			icon: "sa_core:battery"
+			id: "7D7C640000000053"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:side/mechanic_s5"
+				criterion: "completed"
+				id: "7D7C650000000053"
+				title: "{7dtc.quest.side_mechanic.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_mechanic.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_mechanic_s5}"
+}

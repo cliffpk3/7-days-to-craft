@@ -1,0 +1,12 @@
+{
+  "_7dtc": "26/11/2026 (user): military structures only from 600 blocks of the spawn. Distance from the chunk centre to the world origin and to the current world spawn. Read once per game start.",
+  "min_distance": 600,
+  "structures": [
+    "pmc_structures:camp",
+    "pmc_structures:buggy",
+    "survival_instinct:military_camp",
+    "modstructureabandoned:military",
+    "modstructureabandoned:bunker",
+    "abandoned_mcp:mcp"
+  ]
+}

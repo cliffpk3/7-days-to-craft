@@ -1,0 +1,66 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_death_recovery"
+	group: "7D7C000000000001"
+	icon: "minecraft:totem_of_undying"
+	id: "7D7CA80000000000"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.death_recovery.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.death_recovery.1.description.1}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.2}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.3}"]
+			icon: "minecraft:skeleton_skull"
+			id: "7D7C210000000001"
+			invisible: true
+			rewards: [{
+				id: "7D7C2A0000000001"
+				item: "survival_instinct:blood_syringe"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "seven_days_to_craft:medical/first_death"
+				criterion: "completed"
+				id: "7D7C2B0000000001"
+				title: "{7dtc.quest.death_recovery.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.death_recovery.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7C210000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.death_recovery.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.death_recovery.2.description.1}", "{7dtc:text key:7dtc.quest.death_recovery.2.description.2}"]
+			icon: "survival_instinct:adrenaline_syringe"
+			id: "7D7C210000000002"
+			rewards: [{
+					count: 1
+					id: "7D7C2A0000000002"
+					item: {
+						Count: 1b
+						id: "seven_days_workbenches:basic_supply_bundle"
+						tag: {
+							BundleName: "Medical Supply Bundle"
+							BundleTable: "seven_days_workbenches:bundles/medical"
+						}
+					}
+					type: "item"
+				}]
+			tasks: [{
+				advancement: "seven_days_to_craft:medical/recover_heart"
+				criterion: "completed"
+				id: "7D7C2B0000000002"
+				title: "{7dtc.quest.death_recovery.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.death_recovery.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.death_recovery}"
+}

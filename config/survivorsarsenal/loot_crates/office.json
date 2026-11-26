@@ -53,7 +53,7 @@
           "chance": 0.86,
           "count": {
             "min": 1,
-            "max": 6
+            "max": 3
           }
         },
         {
@@ -118,14 +118,13 @@
       "entries": [
         {
           "matches": [
-            "#sa_decor:electronic_loot",
             "sa_core:battery",
             "sa_core:electric_scrap",
             "sa_core:copper_wire",
             "sa_core:wire",
             "sa_core:cellphone",
             "sa_core:camera",
-            "minecraft:redstone"
+            "survival_instinct:electronic_scrap"
           ],
           "weight": 8,
           "chance": 0.44,
@@ -153,7 +152,7 @@
           }
         },
         {
-          "item": "minecraft:redstone",
+          "item": "survival_instinct:electronic_scrap",
           "weight": 4,
           "chance": 0.26,
           "count": {
@@ -182,14 +181,11 @@
         },
         {
           "matches": [
-            "#sa_decor:valuables",
             "sa_core:money",
             "sa_core:money_bundle",
             "sa_core:cellphone",
             "sa_core:camera",
             "sa_core:classic_watch",
-            "sa_combat:currency_wallet",
-            "minecraft:emerald",
             "minecraft:gold_nugget"
           ],
           "weight": 5,
@@ -198,16 +194,52 @@
             "min": 1,
             "max": 2
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "7dtc_components",
+      "rolls": {
+        "min": 0,
+        "max": 1
+      },
+      "allow_duplicates": true,
+      "entries": [
         {
-          "item": "sa_combat:flashlight",
-          "weight": 2,
-          "chance": 0.08,
+          "item": "survival_instinct:electronic_scrap",
+          "weight": 4,
+          "chance": 1.0,
           "count": {
             "min": 1,
             "max": 1
-          },
-          "nbt": "{Damage:0}"
+          }
+        },
+        {
+          "item": "sa_core:screws",
+          "weight": 4,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_mechanical_component",
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
         }
       ]
     }

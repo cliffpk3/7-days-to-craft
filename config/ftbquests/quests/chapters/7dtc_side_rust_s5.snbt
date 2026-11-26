@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_rust_s5"
+	group: "7D7C000000000002"
+	icon: "minecraft:raw_iron_block"
+	id: "7D7C800000000050"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_rust.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_rust.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_rust.0.lore}"]
+			icon: "minecraft:raw_iron_block"
+			id: "7D7C800000000051"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/rust_accepted_s5"
+				criterion: "completed"
+				id: "7D7C810000000051"
+				title: "{7dtc.quest.side_rust.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_rust.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C800000000051"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_rust.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_rust.1.description.1}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "minecraft:raw_iron_block"
+			id: "7D7C800000000052"
+			tasks: [{
+				advancement: "7dtc:side/rust_found_s5"
+				criterion: "completed"
+				id: "7D7C810000000052"
+				title: "{7dtc.quest.side_rust.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_rust.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C800000000052"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_rust.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_rust.2.description.1}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "minecraft:raw_iron_block"
+			id: "7D7C800000000053"
+			tasks: [{
+				advancement: "7dtc:side/rust_s5"
+				criterion: "completed"
+				id: "7D7C810000000053"
+				title: "{7dtc.quest.side_rust.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_rust.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_rust_s5}"
+}

@@ -9,14 +9,15 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:charcoal",
+          "name": "sa_core:metal_scrap",
           "weight": 100,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 1
+                "max": 3
               }
             }
           ]
@@ -37,14 +38,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 25,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 1
+                "max": 3
               }
             }
           ]
@@ -80,14 +82,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:sulfur_chunk",
+          "name": "seven_days_salvage:7dtc_chemical",
           "weight": 60,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 1
+                "max": 3
               }
             }
           ]
@@ -99,7 +102,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:adrenaline_injector",
+          "name": "survival_instinct:adrenaline_syringe",
           "weight": 40,
           "functions": [
             {
@@ -200,7 +203,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:morphine_injector",
+          "name": "survival_instinct:morphine_syringe",
           "weight": 40,
           "functions": [
             {
@@ -237,7 +240,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:polyethylene_sheet",
-          "weight": 200,
+          "weight": 600,
           "functions": [
             {
               "function": "set_count",
@@ -264,8 +267,22 @@
         },
         {
           "type": "minecraft:item",
+          "name": "survival_instinct:homemade_bandage",
+          "weight": 200,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
           "name": "sa_core:copper_wire",
-          "weight": 160,
+          "weight": 480,
           "functions": [
             {
               "function": "set_count",
@@ -279,7 +296,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:mre",
-          "weight": 100,
+          "weight": 300,
           "functions": [
             {
               "function": "set_count",
@@ -293,7 +310,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:adrenaline_syringe",
-          "weight": 100,
+          "weight": 300,
           "functions": [
             {
               "function": "set_count",
@@ -307,12 +324,12 @@
         {
           "type": "minecraft:loot_table",
           "name": "seven_days_workbenches:blueprint_groups/gear_l3",
-          "weight": 40
+          "weight": 120
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:blood_syringe",
-          "weight": 14,
+          "weight": 42,
           "functions": [
             {
               "function": "set_count",
@@ -691,7 +708,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:copper_repair_kit",
+          "name": "sa_combat:repair_kit_i",
           "weight": 3,
           "functions": [
             {
@@ -877,7 +894,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:iron_repair_kit",
+          "name": "sa_combat:repair_kit_ii",
           "weight": 3
         },
         {
@@ -1022,7 +1039,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:golden_repair_kit",
+          "name": "sa_combat:repair_kit_iii",
           "weight": 2
         },
         {
@@ -1054,7 +1071,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 1,
           "conditions": [
             {

@@ -25,6 +25,28 @@
               "tag": "{\"UnlockId\": \"item/scguns:gas_grenade\"}"
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"UnlockId\": \"item/sa_combat:frag_grenade\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:blueprint",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"UnlockId\": \"item/sa_combat:incendiary_grenade\"}"
+            }
+          ]
         }
       ]
     }

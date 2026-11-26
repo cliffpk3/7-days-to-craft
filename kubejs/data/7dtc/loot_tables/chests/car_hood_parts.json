@@ -67,7 +67,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:redstone",
+          "name": "survival_instinct:electronic_scrap",
           "weight": 8,
           "functions": [
             {
@@ -102,7 +102,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 1,
           "conditions": [
             {
@@ -154,7 +154,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_grip",
+          "name": "minecraft:oak_planks",
           "weight": 12,
           "functions": [
             {
@@ -199,7 +199,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 3,
           "functions": [
             {
@@ -289,7 +289,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:raw_steellium",
+          "name": "scguns:gun_parts",
           "weight": 1,
           "conditions": [
             {

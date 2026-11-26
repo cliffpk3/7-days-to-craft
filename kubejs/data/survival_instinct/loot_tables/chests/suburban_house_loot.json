@@ -119,6 +119,28 @@
           ]
         }
       ]
+    },
+    {
+      "name": "7dtc_lore_home_1",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.09
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Leave the Radio On\",author:\"Unsigned\",generation:2,pages:['{\"translate\": \"7dtc.doc.home_1.1\"}','{\"translate\": \"7dtc.doc.home_1.2\"}'],7dtc_doc:\"home_1\"}"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

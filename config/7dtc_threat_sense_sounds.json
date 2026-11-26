@@ -1,0 +1,73 @@
+{
+  "_doc": "Threat Sense aggro cue (18/11/2026): played once, only to the player with Threat Sense, when a mob starts targeting them. byEntity (\"namespace:path\" or \"namespace:*\") wins over byTier (threat tier from kubejs/config/7dtc_mob_registry.json: 1 common .. 4 horde boss), which wins over default. One cue is picked at random; pitch varies between pitchMin and pitchMax. Sound ids are vanilla or any mod's sound events.",
+  "defaults": [
+    {
+      "sound": "minecraft:entity.warden.heartbeat",
+      "volume": 0.2,
+      "pitchMin": 0.72,
+      "pitchMax": 0.84
+    },
+    {
+      "sound": "minecraft:block.sculk_sensor.clicking",
+      "volume": 0.25,
+      "pitchMin": 0.6,
+      "pitchMax": 0.75
+    },
+    {
+      "sound": "minecraft:block.note_block.basedrum",
+      "volume": 0.22,
+      "pitchMin": 0.5,
+      "pitchMax": 0.62
+    }
+  ],
+  "byTier": {
+    "4": [
+      {
+        "sound": "minecraft:entity.warden.heartbeat",
+        "volume": 0.4,
+        "pitchMin": 0.5,
+        "pitchMax": 0.55
+      }
+    ],
+    "3": [
+      {
+        "sound": "minecraft:entity.warden.heartbeat",
+        "volume": 0.3,
+        "pitchMin": 0.6,
+        "pitchMax": 0.68
+      },
+      {
+        "sound": "minecraft:block.sculk_shrieker.shriek",
+        "volume": 0.1,
+        "pitchMin": 1.4,
+        "pitchMax": 1.6
+      }
+    ]
+  },
+  "byEntity": {
+    "minecraft:spider": [
+      {
+        "sound": "minecraft:entity.spider.ambient",
+        "volume": 0.25,
+        "pitchMin": 0.5,
+        "pitchMax": 0.6
+      }
+    ],
+    "minecraft:skeleton": [
+      {
+        "sound": "minecraft:entity.skeleton.ambient",
+        "volume": 0.2,
+        "pitchMin": 0.55,
+        "pitchMax": 0.65
+      }
+    ],
+    "minecraft:cave_spider": [
+      {
+        "sound": "minecraft:entity.spider.ambient",
+        "volume": 0.25,
+        "pitchMin": 0.7,
+        "pitchMax": 0.8
+      }
+    ]
+  }
+}

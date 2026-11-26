@@ -1,7 +1,7 @@
 {
-  "notes": "Contagious Zombie (vanilla zombie variant with red glowing eyes). chance: natural spawn outside cities; cityChance: inside Lost Cities; cap: at most capCount within capRadius blocks; any hit on an uninfected player applies hordes:infected for infectionTicks. parasiteChance: on death, chance to burst into Zombie Extreme parasites (parasiteMin..parasiteMax, even odds). deepChance/deepY/deepCapCount (13/11/2026): below deepY (the deepslate) and above the bedrock, a new common zombie becomes Contagious with deepChance, up to deepCapCount within capRadius.",
+  "notes": "Contagious Zombie (vanilla zombie variant with red glowing eyes). chance: natural spawn outside cities; cityChance: inside Lost Cities; cap: at most capCount within capRadius blocks; any hit on an uninfected player applies hordes:infected for infectionTicks. parasiteChance: on death, chance to burst into Zombie Extreme parasites (parasiteMin..parasiteMax, even odds). deepChance/deepY/deepCapCount (13/11/2026): below deepY (the deepslate) and above the bedrock, a new common zombie becomes Contagious with deepChance, up to deepCapCount within capRadius. 19/11/2026 (user: too rare in cities): cityChance 0.06 -> 0.12, own cap cityCapCount (4) inside Lost Cities. 20/11/2026 (user: parasites too aggressive): parasiteSpeed multiplies their speed (0.85 = a little slower); parasiteBiteGapTicks = at least that many ticks between two bites (30 = 1,5 s; a zombie bites every 20).",
   "chance": 0.02,
-  "cityChance": 0.06,
+  "cityChance": 0.12,
   "capRadius": 64,
   "capCount": 2,
   "infectionTicks": 6000,
@@ -10,5 +10,8 @@
   "parasiteMax": 1,
   "deepChance": 0.25,
   "deepY": 0,
-  "deepCapCount": 5
+  "deepCapCount": 5,
+  "cityCapCount": 4,
+  "parasiteSpeed": 0.85,
+  "parasiteBiteGapTicks": 30
 }

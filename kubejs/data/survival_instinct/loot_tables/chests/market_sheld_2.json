@@ -493,31 +493,57 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bean_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tuna_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:sardine_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:fruit_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:meat_can",
-          "weight": 2
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 5
         }
       ],
       "functions": [],
       "name": "7dtc_signature"
+    },
+    {
+      "name": "7dtc_lore_rollout_1",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.02
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"A Better Connected Tomorrow\",author:\"Vantel Communications\",generation:2,pages:['{\"translate\": \"7dtc.doc.rollout_1.1\"}'],7dtc_doc:\"rollout_1\"}"
+            }
+          ]
+        }
+      ]
     }
   ],
   "random_sequence": "survival_instinct:chests/market_sheld_2"

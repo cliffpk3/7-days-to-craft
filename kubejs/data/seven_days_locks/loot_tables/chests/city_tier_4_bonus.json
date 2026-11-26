@@ -10,28 +10,28 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "minecraft:gunpowder",
+              "name": "sa_core:screws",
               "functions": [
                 {
                   "function": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:uniform",
-                    "min": 6,
-                    "max": 11
+                    "min": 1,
+                    "max": 3
                   }
                 }
               ]
             },
             {
               "type": "minecraft:item",
-              "name": "survival_instinct:raw_steellium",
+              "name": "scguns:gun_parts",
               "functions": [
                 {
                   "function": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:uniform",
-                    "min": 4,
-                    "max": 9
+                    "min": 1,
+                    "max": 3
                   }
                 }
               ],
@@ -51,14 +51,14 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "minecraft:gunpowder",
+              "name": "sa_core:screws",
               "functions": [
                 {
                   "function": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:uniform",
-                    "min": 4,
-                    "max": 6
+                    "min": 1,
+                    "max": 3
                   }
                 }
               ]
@@ -85,14 +85,14 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "minecraft:gunpowder",
+              "name": "sa_core:screws",
               "functions": [
                 {
                   "function": "minecraft:set_count",
                   "count": {
                     "type": "minecraft:uniform",
-                    "min": 6,
-                    "max": 10
+                    "min": 1,
+                    "max": 3
                   }
                 }
               ]
@@ -706,7 +706,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:copper_repair_kit",
+          "name": "sa_combat:repair_kit_i",
           "weight": 3,
           "functions": [
             {
@@ -892,7 +892,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:iron_repair_kit",
+          "name": "sa_combat:repair_kit_ii",
           "weight": 3
         },
         {
@@ -1037,7 +1037,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "iron_repair_kits:golden_repair_kit",
+          "name": "sa_combat:repair_kit_iii",
           "weight": 2
         },
         {

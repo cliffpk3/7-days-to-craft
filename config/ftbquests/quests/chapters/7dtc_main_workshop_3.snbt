@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_workshop_3"
+	group: "7D7C000000000001"
+	icon: "seven_days_workbenches:boss_core"
+	id: "7D7CA70000000000"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7C710000000090"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_3.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_3.1.description.1}"]
+			icon: "seven_days_workbenches:boss_core"
+			id: "7D7CA71000000001"
+			tasks: [
+				{
+					id: "7D7CA72000000001"
+					item: "seven_days_workbenches:boss_core"
+					type: "item"
+					consume_items: false
+					title: "{7dtc.quest.main_workshop_3.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_3.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA71000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_3.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_3.2.description.1}"]
+			icon: "scguns:diamond_steel_ingot"
+			id: "7D7CA71000000002"
+			tasks: [
+				{
+					id: "7D7CA72000000002"
+					item: "scguns:diamond_steel_ingot"
+					type: "item"
+					consume_items: false
+					title: "{7dtc.quest.main_workshop_3.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_3.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA71000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_3.3.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_3.3.description.1}", "{7dtc:text key:7dtc.quest.main_workshop_3.3.description.2}", "{7dtc:text key:7dtc.economy.shell_right}"]
+			icon: "seven_days_workbenches:7dtc_central_forge"
+			id: "7D7CA71000000003"
+			tasks: [
+				{
+					id: "7D7CA72000000003"
+					advancement: "seven_days_workbenches:workbenches/weapons_workbench_level_3"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_workshop_3.3.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_3.3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA71000000003"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_workshop_3.4.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_workshop_3.4.description.1}"]
+			icon: "seven_days_workbenches:weapons_workbench"
+			id: "7D7CA71000000004"
+			rewards: [
+				{
+					count: 1
+					id: "7D7CA73000000040"
+					item: "seven_days_workbenches:rare_supply_bundle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					icon: "seven_days_workbenches:weapons_workbench"
+					id: "7D7CA72000000004"
+					advancement: "7dtc:main/craft_level_3"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_workshop_3.4.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_workshop_3.4.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_workshop_3}"
+}

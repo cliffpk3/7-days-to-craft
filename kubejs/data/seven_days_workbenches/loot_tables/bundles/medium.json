@@ -167,12 +167,12 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:adrenaline_injector",
+          "name": "survival_instinct:adrenaline_syringe",
           "weight": 165
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:morphine_injector",
+          "name": "survival_instinct:morphine_syringe",
           "weight": 165
         },
         {

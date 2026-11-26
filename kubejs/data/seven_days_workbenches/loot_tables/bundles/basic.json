@@ -17,7 +17,7 @@
               }
             }
           ],
-          "weight": 30
+          "weight": 90
         },
         {
           "type": "minecraft:item",
@@ -32,7 +32,7 @@
               }
             }
           ],
-          "weight": 30
+          "weight": 90
         },
         {
           "type": "minecraft:item",
@@ -47,7 +47,7 @@
               }
             }
           ],
-          "weight": 30
+          "weight": 90
         },
         {
           "type": "minecraft:group",
@@ -81,7 +81,7 @@
               ]
             }
           ],
-          "weight": 45
+          "weight": 135
         },
         {
           "type": "minecraft:item",
@@ -96,7 +96,7 @@
               }
             }
           ],
-          "weight": 30
+          "weight": 90
         },
         {
           "type": "minecraft:item",
@@ -116,46 +116,46 @@
         {
           "type": "minecraft:item",
           "name": "wrd:keystrongholdchest_iron",
-          "weight": 30
+          "weight": 90
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_pickaxe",
-          "weight": 10
+          "weight": 30
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_axe",
-          "weight": 10
+          "weight": 30
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_shovel",
-          "weight": 10
+          "weight": 30
         },
         {
           "type": "minecraft:item",
           "name": "seven_days_traps:wire_trap",
-          "weight": 24
+          "weight": 72
         },
         {
           "type": "minecraft:item",
           "name": "artifacts:panic_necklace",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "artifacts:golden_hook",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:item",
           "name": "nameless_trinkets:miners_soul",
-          "weight": 2
+          "weight": 6
         },
         {
           "type": "minecraft:group",
-          "weight": 45,
+          "weight": 135,
           "children": [
             {
               "type": "minecraft:item",
@@ -200,16 +200,16 @@
               }
             }
           ],
-          "weight": 30
+          "weight": 90
         },
         {
           "type": "minecraft:item",
           "name": "sa_core:fiber_fabric",
-          "weight": 20
+          "weight": 60
         },
         {
           "type": "minecraft:group",
-          "weight": 30,
+          "weight": 90,
           "children": [
             {
               "type": "minecraft:item",
@@ -244,7 +244,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tuna_can",
-          "weight": 20,
+          "weight": 60,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -259,7 +259,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:chocolate_bar",
-          "weight": 15,
+          "weight": 45,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -274,7 +274,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:homemade_bandage",
-          "weight": 20,
+          "weight": 150,
           "functions": [
             {
               "function": "minecraft:set_count",

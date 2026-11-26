@@ -1,7 +1,7 @@
 
 [Rendering]
 	#Controls whether the client should render alert icons
-	renderAlertIcon = true
+	renderAlertIcon = false
 	#Only render alert icons for mobs within this range
 	#Range: 8 ~ 64
 	renderRange = 32

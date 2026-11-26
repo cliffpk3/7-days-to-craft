@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "revision": "7dtc-difficulty-pilot-1",
+  "evaluationIntervalTicks": 100,
+  "levelMinimumScores": [0, 20, 40, 60, 80],
+  "signals": {
+    "technology": {
+      "enabled": true,
+      "scoresByLevel": [0, 40, 70],
+      "advancementNamespace": "seven_days_workbenches",
+      "advancementPattern": "workbenches/{kind}_level_{level}",
+      "kinds": [
+        "weapons_workbench",
+        "armor_workbench",
+        "ordnance_workbench",
+        "utility_potion_workbench"
+      ],
+      "recordConfirmedCentralUse": true,
+      "keepHistoricalMaximum": true
+    },
+    "equipment": {
+      "enabled": false,
+      "scoresByCategory": [0, 10, 20],
+      "itemTags": [
+        "7dtc:difficulty/combat_basic",
+        "7dtc:difficulty/combat_intermediate",
+        "7dtc:difficulty/combat_advanced"
+      ],
+      "confirmationTicks": 2400,
+      "confirmOnRelevantUse": true,
+      "keepHistoricalMaximum": true
+    },
+    "usableCombatBlueprint": {
+      "enabled": false,
+      "score": 5,
+      "requireConfirmedStationAccess": true,
+      "requireCraftingLevel": true,
+      "keepHistoricalMaximum": true
+    },
+    "personalHordeCompletion": {
+      "enabled": true,
+      "score": 5,
+      "advancement": "7dtc:main/horde_survived",
+      "requireAliveAtEnd": true,
+      "keepHistoricalMaximum": true
+    },
+    "combatSkillMilestone": {
+      "enabled": false,
+      "score": 5,
+      "keepHistoricalMaximum": false
+    },
+    "worldDay": {
+      "enabled": false,
+      "score": 0
+    }
+  },
+  "group": {
+    "questRadius": 48,
+    "hordeRadius": 64,
+    "naturalSpawnRadius": 48,
+    "maximumWeight": 0.6,
+    "meanWeight": 0.4,
+    "sameDimensionRequired": true,
+    "excludeCreative": true,
+    "excludeSpectators": true,
+    "excludeDead": true,
+    "entryDelayTicks": 200,
+    "exitDelayTicks": 600,
+    "extraPlayerMultiplier": 0.25,
+    "maximumCountedPlayers": 4,
+    "maximumQuantityMultiplier": 1.75,
+    "unrelatedPlayersPolicy": "nearest_player_team"
+  },
+  "stability": {
+    "promotionDelayTicks": 600,
+    "demotionDelayTicks": 2400,
+    "demotionMarginPoints": 5,
+    "freezeLevelAtEventStart": true,
+    "freezeConfigAtEventStart": true,
+    "allowQuantityReductionAfterDeparture": true,
+    "allowQuantityIncreaseDuringEvent": false,
+    "clearHistoricalSignalsOnDeath": false
+  },
+  "systems": {
+    "sidequests": {
+      "enabled": true,
+      "unlistedQuestPolicy": "unchanged",
+      "profiles": {
+        "mechanic": {
+          "enabled": true,
+          "minimumLevel": 1,
+          "maximumLevel": 5,
+          "baseWaveCount": [1, 2],
+          "quantityMultipliers": [1.0, 1.1, 1.25, 1.4, 1.55],
+          "infectedShares": [0.0, 0.0, 0.15, 0.25, 0.35],
+          "commonMob": "minecraft:zombie",
+          "advancedMob": "zombie_extreme:infected",
+          "npcHealthByLevel": [40, 40, 44, 48, 48],
+          "waveIntervalTicks": 600,
+          "durationMultiplier": 1.0,
+          "maximumOwnMobsAlive": 8,
+          "maximumHostilesWithin32Blocks": 16,
+          "maximumSpawnedPerWave": 6,
+          "infernalMobsAllowed": false,
+          "rounding": "stochastic"
+        }
+      }
+    },
+    "hordes": {
+      "enabled": false,
+      "quantityMultipliers": [1.0, 1.05, 1.1, 1.15, 1.2],
+      "maximumFinalQuantityMultiplier": 2.0,
+      "replaceLegacyOnlinePlayerScaling": true,
+      "replaceLegacyThreatQuantityScaling": true,
+      "preserveCalendarSchedule": true,
+      "preserveExistingRoleAttributes": true,
+      "performanceAdjustmentEnabled": false,
+      "maximumPerformanceAdjustment": 0.1,
+      "requireSharedBudgetForOverlappingEvents": true,
+      "automaticBossUnlockByGroupLevel": false
+    },
+    "naturalSpawns": {
+      "enabled": false,
+      "mode": "variant_retention",
+      "variantRetentionMultipliers": [0.7, 0.85, 1.0, 1.1, 1.2],
+      "maximumRetention": 1.0,
+      "preserveDensity": true,
+      "preserveAttributes": true,
+      "preserveCurrentLocationFilters": true,
+      "preserveCurrentSpawnTypeFilters": true,
+      "modifyExistingEntities": false,
+      "noEligiblePlayerPolicy": "unchanged"
+    },
+    "loot": {
+      "enabled": false,
+      "eventConsumableMultipliers": [1.0, 1.05, 1.1, 1.15, 1.2],
+      "eventBonusMaximumRolls": 1,
+      "eventBonusPool": "7dtc:rewards/difficulty_consumables",
+      "freezeAtEventStart": true,
+      "applyOncePerOccurrence": true,
+      "scaleCommonContainers": false,
+      "scaleOreGeneration": false,
+      "changeRarity": false,
+      "preserveGuaranteedRewards": true,
+      "preserveExclusiveRewards": true,
+      "preservePlayerZombieDrops": true
+    }
+  },
+  "display": {
+    "showQuestPreview": true,
+    "showEventLevel": true,
+    "showPermanentHud": false,
+    "showChangeNoticeTicks": 80,
+    "showCalculationInCommand": true
+  },
+  "diagnostics": {
+    "logEveryEvaluation": false,
+    "logEventSnapshots": true,
+    "maximumDetailedSnapshots": 32
+  }
+}

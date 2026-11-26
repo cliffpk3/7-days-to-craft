@@ -52,8 +52,8 @@
           "weight": 12,
           "chance": 0.86,
           "count": {
-            "min": 3,
-            "max": 14
+            "min": 1,
+            "max": 5
           }
         },
         {
@@ -122,7 +122,6 @@
             "sa_core:scissor",
             "sa_core:saw",
             "sa_core:mortar_and_pestle",
-            "sa_combat:flashlight",
             "sa_combat:repair_kit_i",
             "minecraft:flint_and_steel",
             "minecraft:shears"
@@ -139,16 +138,6 @@
           "item": "sa_core:claw_hammer",
           "weight": 6,
           "chance": 0.36,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "nbt": "{Damage:0}"
-        },
-        {
-          "item": "sa_combat:sledgehammer",
-          "weight": 2,
-          "chance": 0.1,
           "count": {
             "min": 1,
             "max": 1
@@ -214,7 +203,7 @@
           "chance": 0.3,
           "count": {
             "min": 1,
-            "max": 4
+            "max": 2
           }
         },
         {

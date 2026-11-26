@@ -1,0 +1,104 @@
+{
+  "id": "7dtc_luck_civil",
+  "display_name": "Lucky Find",
+  "description": "7DTC (24/11/2026): the one lucky find of a structure.",
+  "rolls": {
+    "min": 0,
+    "max": 0
+  },
+  "search": {
+    "enabled": true
+  },
+  "lock": {
+    "enabled": false,
+    "spawn_chance": 0.72,
+    "lockpick": true,
+    "consume_lockpick_on_fail": false,
+    "damage_lockpick_on_success": 1,
+    "damage_lockpick_on_fail": 8
+  },
+  "empty": {
+    "enabled": false,
+    "spawn_chance": 0.0
+  },
+  "open_pass": {
+    "enabled": false,
+    "amount": 1,
+    "consume": true,
+    "bypass_lock": true,
+    "bypass_search": true,
+    "items": [],
+    "tags": []
+  },
+  "respawn": {
+    "enabled": false,
+    "time_ticks": 24000,
+    "only_if_empty": true,
+    "clear_before_respawn": true
+  },
+  "per_player": true,
+  "allow_duplicates": false,
+  "clear_before_generate": false,
+  "loot_tables": [],
+  "entries": [],
+  "pools": [
+    {
+      "id": "7dtc_luck",
+      "rolls": {
+        "min": 1,
+        "max": 1
+      },
+      "allow_duplicates": false,
+      "entries": [
+        {
+          "item": "survival_instinct:survival_medkit",
+          "weight": 40,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 30,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"item/survival_instinct:medkit_bag\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 10,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"armor_scrap\"}"
+        },
+        {
+          "item": "seven_days_workbenches:blueprint",
+          "weight": 10,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          },
+          "nbt": "{UnlockId: \"armor_soldier\"}"
+        },
+        {
+          "item": "sa_core:classic_watch",
+          "weight": 10,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      ]
+    }
+  ]
+}

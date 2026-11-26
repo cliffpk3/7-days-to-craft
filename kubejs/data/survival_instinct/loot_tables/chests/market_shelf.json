@@ -237,7 +237,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:orange_juice",
-          "weight": 2,
+          "weight": 1,
           "functions": [
             {
               "function": "set_count",
@@ -265,7 +265,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:apple_juice",
-          "weight": 2,
+          "weight": 1,
           "functions": [
             {
               "function": "set_count",
@@ -275,6 +275,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 2
         }
       ]
     },
@@ -352,27 +356,31 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bean_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tuna_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:sardine_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:fruit_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:meat_can",
-          "weight": 2
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 5
         }
       ],
       "functions": [],

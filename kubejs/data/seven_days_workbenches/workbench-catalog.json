@@ -746,20 +746,10 @@
       "bench": "weapons",
       "tab": "attachments",
       "level": 2,
-      "item": "scguns:light_grip",
-      "unlock": "individual_blueprint",
-      "blueprint": "attachment_light_grip",
-      "source": "city_t2_or_militia",
-      "note": "Confirm compatibility and effect in game."
-    },
-    {
-      "bench": "weapons",
-      "tab": "attachments",
-      "level": 2,
       "item": "scguns:silencer",
       "unlock": "individual_blueprint",
       "blueprint": "attachment_silencer",
-      "source": "city_t2_or_militia",
+      "source": "7dtc_quest_entitlement",
       "note": "Confirm compatibility and effect in game."
     },
     {
@@ -1163,7 +1153,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 1,
       "item": "scguns:stone_gun_barrel",
@@ -1173,7 +1163,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 1,
       "item": "scguns:gun_barrel",
@@ -1183,17 +1173,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 1,
-      "item": "scguns:copper_gun_frame",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "city_salvage_or_common_materials",
-      "note": ""
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 1,
       "item": "scguns:firing_unit",
@@ -1203,7 +1183,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 1,
       "item": "scguns:wooden_stock",
@@ -1214,43 +1194,33 @@
     },
     {
       "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 1,
-      "item": "scguns:gun_grip",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "city_salvage_or_common_materials",
-      "note": ""
-    },
-    {
-      "bench": "utility_potion",
       "tab": "utilities",
       "level": 1,
-      "item": "iron_repair_kits:copper_repair_kit",
+      "item": "sa_combat:repair_kit_i",
       "unlock": "default",
       "blueprint": "",
       "source": "surface",
-      "note": ""
+      "note": "24/11/2026: replaces the iron_repair_kits kit (sa_combat slice 4). Repairs 20% per use, 3 uses: drag it onto a damaged item in the inventory."
     },
     {
       "bench": "utility_potion",
       "tab": "utilities",
       "level": 2,
-      "item": "iron_repair_kits:iron_repair_kit",
+      "item": "sa_combat:repair_kit_ii",
       "unlock": "default",
       "blueprint": "",
       "source": "utility_workbench_level_2",
-      "note": "Restores 40% of maximum durability in the Central Forge."
+      "note": "24/11/2026: replaces the iron_repair_kits kit (sa_combat slice 4). Repairs 35% per use, 4 uses: drag it onto a damaged item in the inventory."
     },
     {
       "bench": "utility_potion",
       "tab": "utilities",
       "level": 3,
-      "item": "iron_repair_kits:golden_repair_kit",
+      "item": "sa_combat:repair_kit_iii",
       "unlock": "default",
       "blueprint": "",
       "source": "utility_workbench_level_3",
-      "note": "Restores 80% of maximum durability in the Central Forge."
+      "note": "24/11/2026: replaces the iron_repair_kits kit (sa_combat slice 4). Repairs 50% per use, 5 uses: drag it onto a damaged item in the inventory."
     },
     {
       "bench": "ordnance",
@@ -1265,7 +1235,7 @@
     {
       "bench": "utility_potion",
       "tab": "potions",
-      "level": 1,
+      "level": 2,
       "item": "scguns:enchanted_bandage",
       "unlock": "default",
       "blueprint": "",
@@ -1273,17 +1243,7 @@
       "note": "Check effect magnitude before release."
     },
     {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 2,
-      "item": "scguns:iron_gun_frame",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "elite_drop_or_utility_craft",
-      "note": ""
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 2,
       "item": "scguns:gun_magazine",
@@ -1293,17 +1253,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 2,
-      "item": "scguns:armor_plate",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "elite_drop_or_utility_craft",
-      "note": ""
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 2,
       "item": "scguns:rapid_firing_unit",
@@ -1313,7 +1263,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 2,
       "item": "scguns:heavy_gun_barrel",
@@ -1323,7 +1273,7 @@
       "note": ""
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 3,
       "item": "scguns:diamond_steel_gun_frame",
@@ -1365,7 +1315,7 @@
     {
       "bench": "utility_potion",
       "tab": "potions",
-      "level": 1,
+      "level": 2,
       "item": "survival_instinct:bandage",
       "unlock": "default",
       "blueprint": "",
@@ -1395,32 +1345,22 @@
     {
       "bench": "utility_potion",
       "tab": "potions",
-      "level": 2,
-      "item": "survival_instinct:morphine_injector",
+      "level": 1,
+      "item": "survival_instinct:adrenaline_syringe",
       "unlock": "default",
       "blueprint": "",
       "source": "medical_loot_and_utility_craft",
-      "note": "Medical batch 1; original SI effects retained."
+      "note": "21/11/2026 (user): no blueprint needed (the injector's recipe, level 1)."
     },
     {
       "bench": "utility_potion",
       "tab": "potions",
-      "level": 2,
-      "item": "survival_instinct:adrenaline_syringe",
-      "unlock": "blueprint",
-      "blueprint": "item/survival_instinct:adrenaline_syringe",
-      "source": "medical_loot_and_utility_craft",
-      "note": "Medical batch 1; original SI effects retained."
-    },
-    {
-      "bench": "utility_potion",
-      "tab": "potions",
-      "level": 2,
+      "level": 1,
       "item": "survival_instinct:morphine_syringe",
-      "unlock": "blueprint",
-      "blueprint": "item/survival_instinct:morphine_syringe",
+      "unlock": "default",
+      "blueprint": "",
       "source": "medical_loot_and_utility_craft",
-      "note": "Medical batch 1; original SI effects retained."
+      "note": "21/11/2026 (user): no blueprint needed (the injector's recipe, level 1)."
     },
     {
       "bench": "utility_potion",
@@ -1567,9 +1507,9 @@
       "tab": "defense",
       "level": 3,
       "item": "scguns:shell_catcher_turret_module",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "workbench",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/scguns:shell_catcher_turret_module",
+      "source": "7dtc_quest_entitlement",
       "note": "Turret upgrade: keeps casings."
     },
     {
@@ -1707,10 +1647,10 @@
       "tab": "utilities",
       "level": 2,
       "item": "grapplemod:grapplinghook",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "workbench",
-      "note": "Migrated from the legacy CGM Workbench screen (7/11/2026)."
+      "unlock": "individual_blueprint",
+      "blueprint": "item/grapplemod:grapplinghook",
+      "source": "7dtc_quest_entitlement",
+      "note": "Blueprint only from the side quest A Voice Upstairs (17/11/2026, docs/7DTC-ITENS-RESERVADOS.md)."
     },
     {
       "bench": "armor",
@@ -2896,7 +2836,7 @@
       "bench": "ordnance",
       "tab": "ammo",
       "level": 1,
-      "item": "survival_instinct:nail",
+      "item": "sa_core:nails",
       "unlock": "default",
       "blueprint": "",
       "source": "surface",
@@ -3053,7 +2993,7 @@
       "note": "13/11/2026: thrown light and noise lure for the Dark Zone."
     },
     {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 2,
       "item": "scguns:treated_iron_gun_frame",
@@ -3063,17 +3003,7 @@
       "note": "15/11/2026: recipe added so the weapons that use it can be made."
     },
     {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 2,
-      "item": "scguns:treated_brass_gun_frame",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "7dtc_recipes_lot2",
-      "note": "15/11/2026: recipe added so the weapons that use it can be made."
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 2,
       "item": "scguns:empty_tank",
@@ -3083,40 +3013,10 @@
       "note": "15/11/2026: recipe added so the weapons that use it can be made."
     },
     {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 2,
-      "item": "scguns:vehement_coal",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "7dtc_recipes_lot2",
-      "note": "15/11/2026: recipe added so the weapons that use it can be made."
-    },
-    {
-      "bench": "utility_potion",
+      "bench": "weapons",
       "tab": "weapon_parts",
       "level": 2,
       "item": "scguns:large_iron_casing",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "7dtc_recipes_lot2",
-      "note": "15/11/2026: recipe added so the weapons that use it can be made."
-    },
-    {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 3,
-      "item": "scguns:scorched_gun_frame",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "7dtc_recipes_lot2",
-      "note": "15/11/2026: recipe added so the weapons that use it can be made."
-    },
-    {
-      "bench": "utility_potion",
-      "tab": "weapon_parts",
-      "level": 3,
-      "item": "scguns:plasma_core",
       "unlock": "default",
       "blueprint": "",
       "source": "7dtc_recipes_lot2",
@@ -3131,16 +3031,6 @@
       "blueprint": "",
       "source": "7dtc_recipes_lot2",
       "note": "15/11/2026: recipe added so the weapons that use it can be made."
-    },
-    {
-      "bench": "weapons",
-      "tab": "attachments",
-      "level": 1,
-      "item": "scguns:light_stock",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "7dtc_centralize_20261116",
-      "note": "16/11/2026: moved from the plain crafting table to the bench."
     },
     {
       "bench": "weapons",
@@ -3241,6 +3131,121 @@
       "blueprint": "",
       "source": "7dtc_centralize_20261116",
       "note": "16/11/2026: moved from the plain crafting table to the bench."
+    },
+    {
+      "bench": "utility_potion",
+      "tab": "potions",
+      "level": 1,
+      "item": "survival_instinct:alcohol_wipes",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "medical_loot_and_utility_craft",
+      "note": "Medical batch 1; original SI effects retained."
+    },
+    {
+      "bench": "weapons",
+      "tab": "firearms",
+      "level": 1,
+      "item": "sa_combat:improvised_crossbow",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/sa_combat:improvised_crossbow",
+      "source": "blueprint_group:firearms_l2",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "weapons",
+      "tab": "firearms",
+      "level": 2,
+      "item": "sa_combat:compound_bow",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/sa_combat:compound_bow",
+      "source": "blueprint_group:firearms_l2",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "ammo",
+      "level": 1,
+      "item": "sa_combat:improvised_bolt",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "surface",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "ammo",
+      "level": 2,
+      "item": "sa_combat:tactical_bolt",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "surface",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "explosives",
+      "level": 1,
+      "item": "sa_combat:molotov",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "surface",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "explosives",
+      "level": 1,
+      "item": "sa_combat:smoke_grenade",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "surface",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "explosives",
+      "level": 2,
+      "item": "sa_combat:pipe_bomb",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/sa_combat:pipe_bomb",
+      "source": "blueprint_group:explosives_l2",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "explosives",
+      "level": 2,
+      "item": "sa_combat:nail_bomb",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/sa_combat:nail_bomb",
+      "source": "blueprint_group:explosives_l2",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "explosives",
+      "level": 3,
+      "item": "sa_combat:frag_grenade",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/sa_combat:frag_grenade",
+      "source": "blueprint_group:explosives_l3",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "ordnance",
+      "tab": "explosives",
+      "level": 3,
+      "item": "sa_combat:incendiary_grenade",
+      "unlock": "individual_blueprint",
+      "blueprint": "item/sa_combat:incendiary_grenade",
+      "source": "blueprint_group:explosives_l3",
+      "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
     }
+  ],
+  "7dtc_reserved_blueprints": [
+    "attachment_silencer",
+    "item/grapplemod:grapplinghook",
+    "item/scguns:shell_catcher_turret_module"
   ]
 }

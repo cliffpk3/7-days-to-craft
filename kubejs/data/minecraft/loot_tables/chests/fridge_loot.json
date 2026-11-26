@@ -10,7 +10,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:rotten_apple",
-          "weight": 500,
+          "weight": 300,
           "functions": [
             {
               "function": "set_count",
@@ -24,7 +24,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:rotten_flesh",
-          "weight": 500,
+          "weight": 300,
           "functions": [
             {
               "function": "set_count",
@@ -52,7 +52,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:apple",
-          "weight": 140,
+          "weight": 84,
           "functions": [
             {
               "function": "set_count",
@@ -66,7 +66,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:porkchop",
-          "weight": 20,
+          "weight": 12,
           "functions": [
             {
               "function": "set_count",
@@ -80,7 +80,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:beef",
-          "weight": 20,
+          "weight": 12,
           "functions": [
             {
               "function": "set_count",
@@ -104,6 +104,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 472
         }
       ]
     },
@@ -116,7 +120,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:mushroom_stew",
-          "weight": 80,
+          "weight": 48,
           "functions": [
             {
               "function": "set_count",
@@ -144,7 +148,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:rotten_flesh",
-          "weight": 300,
+          "weight": 180,
           "functions": [
             {
               "function": "set_count",
@@ -158,7 +162,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:military_can",
-          "weight": 40,
+          "weight": 24,
           "functions": [
             {
               "function": "set_count",
@@ -172,7 +176,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bean_can",
-          "weight": 40,
+          "weight": 24,
           "functions": [
             {
               "function": "set_count",
@@ -186,7 +190,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tomato_soup",
-          "weight": 40,
+          "weight": 24,
           "functions": [
             {
               "function": "set_count",
@@ -200,7 +204,7 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:meat_can",
-          "weight": 40,
+          "weight": 24,
           "functions": [
             {
               "function": "set_count",
@@ -210,6 +214,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 216
         }
       ]
     },
@@ -233,7 +241,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:blueprint_scrap",
+          "name": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
           "weight": 1
         }
       ]
@@ -265,27 +273,31 @@
         {
           "type": "minecraft:item",
           "name": "survival_instinct:bean_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:tuna_can",
-          "weight": 3
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:sardine_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:fruit_can",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "survival_instinct:meat_can",
-          "weight": 2
+          "weight": 1
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 5
         }
       ],
       "functions": [],

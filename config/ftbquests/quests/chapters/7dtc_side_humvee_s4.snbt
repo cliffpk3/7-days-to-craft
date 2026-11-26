@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_side_humvee_s4"
+	group: "7D7C000000000002"
+	icon: "sa_core:wrench"
+	id: "7D7C820000000040"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			subtitle: "{7dtc:text key:7dtc.quest.side_humvee.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_humvee.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_humvee.0.lore}"]
+			icon: "sa_core:wrench"
+			id: "7D7C820000000041"
+			invisible: true
+			tasks: [{
+				advancement: "7dtc:side/humvee_accepted_s4"
+				criterion: "completed"
+				id: "7D7C830000000041"
+				title: "{7dtc.quest.side_humvee.0.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_humvee.0.title}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C820000000041"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_humvee.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_humvee.1.description.1}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "sa_core:wrench"
+			id: "7D7C820000000042"
+			tasks: [{
+				advancement: "7dtc:side/humvee_found_s4"
+				criterion: "completed"
+				id: "7D7C830000000042"
+				title: "{7dtc.quest.side_humvee.1.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_humvee.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C820000000042"]
+			subtitle: "{7dtc:text key:7dtc.quest.side_humvee.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.side_humvee.2.description.1}", "{7dtc:text key:7dtc.quest.side_humvee.2.description.2}"]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "sa_core:wrench"
+			id: "7D7C820000000043"
+			tasks: [{
+				advancement: "7dtc:side/humvee_s4"
+				criterion: "completed"
+				id: "7D7C830000000043"
+				title: "{7dtc.quest.side_humvee.2.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.side_humvee.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.side_humvee_s4}"
+}

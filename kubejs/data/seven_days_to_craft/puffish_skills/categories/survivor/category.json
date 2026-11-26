@@ -1,15 +1,50 @@
 {
   "unlocked_by_default": true,
-  "starting_points": 1,
+  "starting_points": 0,
   "spent_points_limit": 60,
   "exclusive_root": false,
-  "title": "Survivor",
-  "description": "Mobility, scavenging, combat and engineering. Earn skill points through combat, mining, smelting, fishing and enchanting.",
+  "erase_on_death": false,
+  "title": "Sobrevivente",
+  "description": "Misture Mobilidade, Combate, Engenharia e Exploração desde a primeira compra. Receba 1 ponto por nível, até o nível 60. Cada habilidade custa de 1 a 3 pontos.",
+  "extra_description": "Parkour, Threat Sense e Ore Sense são habilidades de estilo. Cada uma exige a sequência anterior do próprio galho, com 5 pontos investidos. Você pode aprender no máximo duas. Master Salvager é apoio de Engenharia e não ocupa uma escolha de estilo. Use /7dtcskills respec para consultar a reespecialização gratuita deste piloto.",
   "icon": {
     "type": "item",
     "data": {
       "item": "minecraft:book"
     }
   },
-  "background": "textures/gui/advancements/backgrounds/stone.png"
+  "background": {
+    "texture": "seven_days_skill_bridge:textures/gui/skills/7dtc_background.png",
+    "width": 32,
+    "height": 32,
+    "position": "tile"
+  },
+  "colors": {
+    "points": {
+      "fill": "#C6C6C6",
+      "stroke": "#000000"
+    },
+    "connections": {
+      "locked": {
+        "fill": "#373737",
+        "stroke": "#000000"
+      },
+      "available": {
+        "fill": "#555555",
+        "stroke": "#000000"
+      },
+      "affordable": {
+        "fill": "#C6C6C6",
+        "stroke": "#000000"
+      },
+      "unlocked": {
+        "fill": "#09D400",
+        "stroke": "#000000"
+      },
+      "excluded": {
+        "fill": "#748AA0",
+        "stroke": "#000000"
+      }
+    }
+  }
 }

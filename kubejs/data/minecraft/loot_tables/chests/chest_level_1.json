@@ -3,8 +3,8 @@
   "pools": [
     {
       "rolls": {
-        "min": 4,
-        "max": 8
+        "min": 3,
+        "max": 7
       },
       "bonus_rolls": {
         "min": 1,
@@ -113,14 +113,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "sa_core:money",
           "weight": 23,
           "functions": [
             {
               "function": "set_count",
               "count": {
-                "min": 3,
-                "max": 9
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
               }
             }
           ]
@@ -222,7 +223,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_apple",
-          "weight": 3,
+          "weight": 2,
           "functions": [
             {
               "function": "set_count",
@@ -235,15 +236,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:gunpowder",
+          "name": "sa_core:screws",
           "weight": 20,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 3,
-                "type": "minecraft:uniform"
+                "max": 3
               }
             }
           ]
@@ -251,7 +252,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:carrot",
-          "weight": 25,
+          "weight": 15,
           "functions": [
             {
               "function": "set_count",
@@ -293,7 +294,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:rotten_flesh",
-          "weight": 60,
+          "weight": 36,
           "functions": [
             {
               "function": "set_count",
@@ -320,26 +321,31 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:coal",
+          "name": "sa_core:metal_scrap",
           "weight": 70,
           "functions": [
             {
               "function": "set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
-                "max": 4
+                "max": 3
               }
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:diamond",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 1,
           "functions": [
             {
               "function": "set_count",
-              "count": 1
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
             }
           ]
         },
@@ -370,6 +376,10 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 35
         }
       ]
     }

@@ -57,7 +57,7 @@
             "sa_core:dirty_rags",
             "sa_core:cardboard",
             "sa_core:plastic",
-            "sa_combat:garbage_bag",
+            "survival_instinct:garbage_bag",
             "minecraft:paper",
             "minecraft:string",
             "minecraft:rotten_flesh",
@@ -126,7 +126,7 @@
             "#sa_decor:crafting_materials",
             "sa_core:metal_scrap",
             "sa_core:scrap_nugget",
-            "sa_core:electric_scrap",
+            "survival_instinct:electronic_scrap",
             "sa_core:nails",
             "sa_core:wire",
             "sa_core:copper_wire",
@@ -162,14 +162,11 @@
         },
         {
           "matches": [
-            "#sa_decor:valuables",
             "sa_core:money",
             "sa_core:money_bundle",
             "sa_core:cellphone",
             "sa_core:camera",
             "sa_core:classic_watch",
-            "sa_combat:currency_wallet",
-            "minecraft:emerald",
             "minecraft:gold_nugget"
           ],
           "weight": 1,

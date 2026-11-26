@@ -1,0 +1,21 @@
+{
+  "_doc": "7DTC herbs (22/11/2026): right-click in the air chews one herb. herbs: item id -> list of \"effect_id seconds [level]\" (level 1 = I). cooldownTicks between chews.",
+  "cooldownTicks": 30,
+  "herbs": {
+    "seven_days_medicine:7dtc_yarrow": [
+      "minecraft:nausea 5",
+      "minecraft:regeneration 3"
+    ],
+    "seven_days_medicine:7dtc_goldenseal": [
+      "minecraft:hunger 10",
+      "minecraft:regeneration 4"
+    ],
+    "minecraft:poppy": [
+      "minecraft:nausea 6",
+      "minecraft:slowness 8"
+    ],
+    "born_in_chaos_v1:river_mint": [
+      "minecraft:hunger 10"
+    ]
+  }
+}

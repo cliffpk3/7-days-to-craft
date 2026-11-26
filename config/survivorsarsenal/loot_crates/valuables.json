@@ -66,7 +66,7 @@
           }
         },
         {
-          "item": "minecraft:emerald",
+          "item": "sa_core:money",
           "weight": 2,
           "chance": 0.16,
           "count": {
@@ -95,14 +95,11 @@
       "entries": [
         {
           "matches": [
-            "#sa_decor:valuables",
             "sa_core:money",
             "sa_core:money_bundle",
             "sa_core:cellphone",
             "sa_core:camera",
             "sa_core:classic_watch",
-            "sa_combat:currency_wallet",
-            "minecraft:emerald",
             "minecraft:gold_nugget"
           ],
           "weight": 7,

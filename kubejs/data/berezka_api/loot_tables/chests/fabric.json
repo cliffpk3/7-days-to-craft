@@ -57,12 +57,12 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:coal",
+          "name": "sa_core:metal_scrap",
           "weight": 3
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:charcoal",
+          "name": "sa_core:metal_scrap",
           "weight": 3
         },
         {
