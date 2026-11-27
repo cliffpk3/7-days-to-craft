@@ -231,5 +231,7 @@
   ],
   "malePitch": 0.95,
   "femalePitch": 1.4,
-  "offerGapTicks": 24000
+  "offerGapTicks": 24000,
+  "rustMinDay": 5,
+  "rustMapIronCost": 4
 }

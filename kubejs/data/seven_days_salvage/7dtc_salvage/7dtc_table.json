@@ -732,12 +732,6 @@
       }
     },
     {
-      "item": "survival_instinct:money",
-      "outputs": {
-        "minecraft:paper": 2
-      }
-    },
-    {
       "item": "sa_core:money",
       "outputs": {
         "minecraft:paper": 2

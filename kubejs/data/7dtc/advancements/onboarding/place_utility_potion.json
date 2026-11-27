@@ -1,31 +1,21 @@
 {
   "display": {
     "icon": {
-      "item": "seven_days_workbenches:utility_potion_workbench"
+      "item": "minecraft:brewing_stand"
     },
-    "title": "Workbench placed",
-    "description": "Place the workbench.",
+    "title": {
+      "translate": "advancement.7dtc.tab.utility_potion.title"
+    },
+    "description": {
+      "translate": "advancement.7dtc.tab.utility_potion.description"
+    },
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": true
   },
   "criteria": {
     "completed": {
-      "trigger": "minecraft:placed_block",
-      "conditions": {
-        "location": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "block": {
-                "blocks": [
-                  "seven_days_workbenches:utility_potion_workbench"
-                ]
-              }
-            }
-          }
-        ]
-      }
+      "trigger": "minecraft:impossible"
     }
   }
 }

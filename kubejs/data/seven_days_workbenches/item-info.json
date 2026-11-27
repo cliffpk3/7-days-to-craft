@@ -1,2810 +1,2810 @@
-{
-  "schema": 1,
-  "items": [
-    {
-      "item": "scguns:raw_anthralite",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "zombie_extreme:raw_lead",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "zombie_extreme:raw_steel"
-    },
-    {
-      "item": "zombie_extreme:raw_aluminum",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "seven_days_workbenches:elite_mechanism",
-      "uses": {
-        "pt_br": [
-          "Eleva todas as bancadas ao N2"
-        ],
-        "en_us": [
-          "Upgrades all workbenches to N2"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_workbenches:boss_core",
-      "uses": {
-        "pt_br": [
-          "Eleva todas as bancadas ao N3"
-        ],
-        "en_us": [
-          "Upgrades all workbenches to N3"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_workbenches:blueprint",
-      "uses": {
-        "pt_br": [
-          "Libera receitas do projeto"
-        ],
-        "en_us": [
-          "Unlocks blueprint recipes"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:bandage",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:antibiotics",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:adrenaline_injector",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:morphine_injector",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:adrenaline_syringe",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:morphine_syringe",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:medkit_bag",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:survival_medkit",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:blood_syringe",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "seven_days_traps:wire_trap",
-      "uses": {
-        "pt_br": [
-          "Fere inimigos que atravessam"
-        ],
-        "en_us": [
-          "Damages enemies crossing it"
-        ]
-      }
-    },
-    {
-      "item": "scguns:raw_phosphor",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "zombie_extreme:ignot_aluminum",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "zombie_extreme:ignotsteel"
-    },
-    {
-      "item": "zombie_extreme:ignotlead",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:sulfur_chunk",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:turret_platform",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:basic_turret",
-      "uses": {
-        "pt_br": [
-          "Defesa de médio alcance"
-        ],
-        "en_us": [
-          "Medium-range defense"
-        ]
-      }
-    },
-    {
-      "item": "scguns:auto_turret",
-      "uses": {
-        "pt_br": [
-          "Tiro rápido a curta distância"
-        ],
-        "en_us": [
-          "Rapid fire at short range"
-        ]
-      }
-    },
-    {
-      "item": "scguns:shotgun_turret",
-      "uses": {
-        "pt_br": [
-          "Defesa de curto alcance"
-        ],
-        "en_us": [
-          "Short-range defense"
-        ]
-      }
-    },
-    {
-      "item": "scguns:sniper_turret",
-      "uses": {
-        "pt_br": [
-          "Defesa de longo alcance"
-        ],
-        "en_us": [
-          "Long-range defense"
-        ]
-      }
-    },
-    {
-      "item": "scguns:anthralite_ingot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:nails",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:needle",
-      "uses": {
-        "pt_br": [
-          "Munição de armas pneumáticas"
-        ],
-        "en_us": [
-          "Air-gun ammunition"
-        ]
-      }
-    },
-    {
-      "item": "scguns:air_canister",
-      "uses": {
-        "pt_br": [
-          "Fornece ar para armas pneumáticas"
-        ],
-        "en_us": [
-          "Supplies air to pneumatic weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:reinforced_air_canister",
-      "uses": {
-        "pt_br": [
-          "Reserva ampliada de ar para armas pneumáticas"
-        ],
-        "en_us": [
-          "An expanded air supply for pneumatic weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:krahg_round",
-      "uses": {
-        "pt_br": [
-          "Munição especial para armas compatíveis"
-        ],
-        "en_us": [
-          "Special ammunition for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:osborne_slug",
-      "uses": {
-        "pt_br": [
-          "Munição especial para armas compatíveis"
-        ],
-        "en_us": [
-          "Special ammunition for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:blaze_fuel",
-      "uses": {
-        "pt_br": [
-          "Combustível para armas compatíveis"
-        ],
-        "en_us": [
-          "Fuel for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:syringe",
-      "uses": {
-        "pt_br": [
-          "Munição especial para armas compatíveis"
-        ],
-        "en_us": [
-          "Special ammunition for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:frog_dart",
-      "uses": {
-        "pt_br": [
-          "Munição especial para armas compatíveis"
-        ],
-        "en_us": [
-          "Special ammunition for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:microjet",
-      "uses": {
-        "pt_br": [
-          "Munição especial para armas compatíveis"
-        ],
-        "en_us": [
-          "Special ammunition for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:amethyst_block",
-      "uses": {
-        "pt_br": [
-          "Bloco decorativo de ametista"
-        ],
-        "en_us": [
-          "A decorative amethyst block"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:copper_ingot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:netherite_ingot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:diamond",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:iron_ingot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:gold_ingot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:leather",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:oak_planks",
-      "uses": {
-        "pt_br": [
-          "Material de construção"
-        ],
-        "en_us": [
-          "Building material"
-        ]
-      }
-    },
-    {
-      "item": "wrd:keystrongholdchest_treasure",
-      "uses": {
-        "pt_br": [
-          "Abre o baú correspondente da fortaleza"
-        ],
-        "en_us": [
-          "Unlocks the matching stronghold chest"
-        ]
-      }
-    },
-    {
-      "item": "artifacts:cloud_in_a_bottle",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "artifacts:crystal_heart",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "artifacts:digging_claws",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "artifacts:feral_claws",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "artifacts:golden_hook",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "artifacts:obsidian_skull",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "nameless_trinkets:lucky_rock",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "nameless_trinkets:miners_soul",
-      "uses": {
-        "pt_br": [
-          "Concede seu efeito quando equipado"
-        ],
-        "en_us": [
-          "Grants its effect while equipped"
-        ]
-      }
-    },
-    {
-      "item": "wrd:keystrongholdchest_diamond",
-      "uses": {
-        "pt_br": [
-          "Abre o baú correspondente da fortaleza"
-        ],
-        "en_us": [
-          "Unlocks the matching stronghold chest"
-        ]
-      }
-    },
-    {
-      "item": "quark:forgotten_hat"
-    },
-    {
-      "item": "wrd:keystrongholdchest_gold",
-      "uses": {
-        "pt_br": [
-          "Abre o baú correspondente da fortaleza"
-        ],
-        "en_us": [
-          "Unlocks the matching stronghold chest"
-        ]
-      }
-    },
-    {
-      "item": "quark:pathfinders_quill"
-    },
-    {
-      "item": "wrd:keystrongholdchest_iron",
-      "uses": {
-        "pt_br": [
-          "Abre o baú correspondente da fortaleza"
-        ],
-        "en_us": [
-          "Unlocks the matching stronghold chest"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:empty_can"
-    },
-    {
-      "item": "create:zinc_ingot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "create:brass_ingot"
-    },
-    {
-      "item": "create:andesite_alloy",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "zombie_extreme:raw_titan"
-    },
-    {
-      "item": "zombie_extreme:ignot_titan"
-    },
-    {
-      "item": "zombie_extreme:titan_plate"
-    },
-    {
-      "item": "zombie_extreme:ruby"
-    },
-    {
-      "item": "survival_instinct:body_armor_plate_i",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:body_armor_plate_ii",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:enchanted_book",
-      "uses": {
-        "pt_br": [
-          "Transfere seu encantamento"
-        ],
-        "en_us": [
-          "Transfers its enchantment"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:experience_bottle",
-      "uses": {
-        "pt_br": [
-          "Libera experiência ao ser arremessado"
-        ],
-        "en_us": [
-          "Releases experience when thrown"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:fire_charge",
-      "uses": {
-        "pt_br": [
-          "Acende fogo"
-        ],
-        "en_us": [
-          "Starts fires"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:glistering_melon_slice",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:lava_bucket",
-      "uses": {
-        "pt_br": [
-          "Transporta lava"
-        ],
-        "en_us": [
-          "Carries lava"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:map",
-      "uses": {
-        "pt_br": [
-          "Mapeia os arredores"
-        ],
-        "en_us": [
-          "Maps the surrounding area"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:music_disc_11",
-      "uses": {
-        "pt_br": [
-          "Reproduz sua gravação em uma Jukebox"
-        ],
-        "en_us": [
-          "Plays its recording in a Jukebox"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:music_disc_13",
-      "uses": {
-        "pt_br": [
-          "Reproduz sua gravação em uma Jukebox"
-        ],
-        "en_us": [
-          "Plays its recording in a Jukebox"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:music_disc_cat",
-      "uses": {
-        "pt_br": [
-          "Reproduz sua gravação em uma Jukebox"
-        ],
-        "en_us": [
-          "Plays its recording in a Jukebox"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:music_disc_otherside",
-      "uses": {
-        "pt_br": [
-          "Reproduz sua gravação em uma Jukebox"
-        ],
-        "en_us": [
-          "Plays its recording in a Jukebox"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:name_tag",
-      "uses": {
-        "pt_br": [
-          "Dá nome a uma criatura"
-        ],
-        "en_us": [
-          "Names a creature"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:phantom_membrane",
-      "uses": {
-        "pt_br": [
-          "Repara Elytra"
-        ],
-        "en_us": [
-          "Repairs Elytra"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:rabbit_foot",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "minecraft:tipped_arrow",
-      "uses": {
-        "pt_br": [
-          "Aplica seu efeito ao atingir"
-        ],
-        "en_us": [
-          "Applies its effect on hit"
-        ]
-      }
-    },
-    {
-      "item": "minecraft:totem_of_undying",
-      "uses": {
-        "pt_br": [
-          "Evita uma morte quando segurado"
-        ],
-        "en_us": [
-          "Prevents death while held"
-        ]
-      }
-    },
-    {
-      "item": "quark:crab_shell",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:garbage_bag",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:empty_bag",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:compact_advanced_round",
-      "uses": {
-        "pt_br": [
-          "Munição compacta avançada"
-        ],
-        "en_us": [
-          "Advanced compact ammunition"
-        ]
-      }
-    },
-    {
-      "item": "scguns:compact_copper_round",
-      "uses": {
-        "pt_br": [
-          "Munição compacta para armas compatíveis"
-        ],
-        "en_us": [
-          "Compact ammunition for compatible weapons"
-        ]
-      }
-    },
-    {
-      "item": "scguns:empty_cell",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:he_grenade_round",
-      "uses": {
-        "pt_br": [
-          "Munição explosiva para lançadores compatíveis"
-        ],
-        "en_us": [
-          "Explosive ammunition for compatible launchers"
-        ]
-      }
-    },
-    {
-      "item": "scguns:powder_and_ball",
-      "uses": {
-        "pt_br": [
-          "Munição de pólvora negra"
-        ],
-        "en_us": [
-          "Black-powder ammunition"
-        ]
-      }
-    },
-    {
-      "item": "scguns:rocket",
-      "uses": {
-        "pt_br": [
-          "Foguete explosivo"
-        ],
-        "en_us": [
-          "Explosive rocket"
-        ]
-      }
-    },
-    {
-      "item": "scguns:standard_copper_round",
-      "uses": {
-        "pt_br": [
-          "Munição convencional"
-        ],
-        "en_us": [
-          "Conventional ammunition"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:bean_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:fruit_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:meat_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:military_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:sardine_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:tuna_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:cod_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:tomato_soup",
-      "uses": {
-        "pt_br": [
-          "Refeição pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat meal"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:rice_cookie",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:potato_chips",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:cheese_chips",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:chocolate_bar",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:bottle_of_water",
-      "uses": {
-        "pt_br": [
-          "Água para beber"
-        ],
-        "en_us": [
-          "Drinking water"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:gallon_of_water",
-      "uses": {
-        "pt_br": [
-          "Água para beber"
-        ],
-        "en_us": [
-          "Drinking water"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:blue_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:mre",
-      "uses": {
-        "pt_br": [
-          "Clique direito para abrir uma refeição"
-        ],
-        "en_us": [
-          "Right-click to unpack a ready meal"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:cloth",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:fiber_fabric",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:kevlar",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:metal_scrap",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:copper_wire",
-      "uses": {
-        "pt_br": [
-          "Repara Wire Traps e Barbed Wire"
-        ],
-        "en_us": [
-          "Repairs Wire Traps and Barbed Wire"
-        ]
-      }
-    },
-    {
-      "item": "sa_core:battery",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:screws",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:duct_tape",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_core:empty_can",
-      "uses": {
-        "pt_br": [
-          "Repara Can Alarms"
-        ],
-        "en_us": [
-          "Repairs Can Alarms"
-        ]
-      }
-    },
-    {
-      "item": "sa_core:empty_glass_bottle",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:energy_storage_battery",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:exo_component",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "born_in_chaos_v1:monster_skin",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "fracturepoint:polymer_compound",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "born_in_chaos_v1:river_mint",
-      "uses": {
-        "pt_br": [
-          "Encontrada em planícies, rios e praias"
-        ],
-        "en_us": [
-          "Found in plains, riversides and beaches"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
-      "uses": {
-        "pt_br": [
-          "Monta uma Uncommon Blueprint"
-        ],
-        "en_us": [
-          "Assembles an Uncommon Blueprint"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_workbenches:7dtc_blueprint_scrap_rare",
-      "uses": {
-        "pt_br": [
-          "Monta uma Rare Blueprint"
-        ],
-        "en_us": [
-          "Assembles a Rare Blueprint"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_workbenches:7dtc_blueprint_scrap_epic",
-      "uses": {
-        "pt_br": [
-          "Monta uma Epic Blueprint"
-        ],
-        "en_us": [
-          "Assembles an Epic Blueprint"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_salvage:7dtc_chemical",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "seven_days_salvage:7dtc_mechanical_component",
-      "uses": {
-        "pt_br": [
-          "Repara Bear Traps"
-        ],
-        "en_us": [
-          "Repairs Bear Traps"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_salvage:7dtc_volatile_compound",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:homemade_bandage",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "survival_instinct:alcohol_wipes",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "seven_days_medicine:7dtc_yarrow",
-      "uses": {
-        "pt_br": [
-          "Encontrada em planícies, savanas e florestas"
-        ],
-        "en_us": [
-          "Found in plains, savannas and forests"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_medicine:7dtc_goldenseal",
-      "uses": {
-        "pt_br": [
-          "Cresce isolada em florestas e taigas"
-        ],
-        "en_us": [
-          "Grows alone in forests and taigas"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:apple_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:barbecue_chips_bag",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:beer",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:berry_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:big_burger",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:big_burger_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:biscuit",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:biscuit_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:brigadeiro",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:burger",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:burger_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:burrito",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:burrito_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:butter",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:candy_package",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:candys",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_beans",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_beans_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_carrots",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_carrots_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_chilli",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_chilli_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corn",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corn_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corned_beef",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corned_beef_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_dog_food",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_dog_food_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_evaporated_milk",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_evaporated_milk_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_beverage",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_beverage_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_cocktail",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_cocktail_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_mushroom_soup",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_mushroom_soup_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peaches",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peaches_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peas",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peas_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_pineapple",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_pineapple_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_potato",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_potato_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_sardines",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_spaghetti_bolognese",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_spaghetti_bolognese_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_tuna",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_vegetable_soup",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_vegetable_soup_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal_fruit_loops",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal_fruit_loops_flakes",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal_kelloggys",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal_kelloggys_flakes",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cheese",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cheese_bread",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cheese_burger",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cheese_burger_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:chips",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:chocolate_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:coffee",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cola",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:coxinha",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:coxinha_dough",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_combat:donut",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:donut_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:duff_beer",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:energy_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:energy_drink",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:fanta_grape_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:fanta_orange_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:fruit_jam",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:granola_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:grape_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:guarana_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:hot_dog",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:hot_dog_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:meat_pastel",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:milk_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:milk_gallon",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:monster",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:orange_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pacoquita",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pastel_dough",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_combat:peach_juice_bottle",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:peanut_butter",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pepsi",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pineapple_juice_bottle",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pizza",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pizza_box",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:plain_chips_bag",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:raw_cheese_pastel",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_combat:raw_coxinha",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_combat:raw_meat_pastel",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_combat:raw_wind_pastel",
-      "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "sa_combat:rotten_coxinha",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:salt_vinegar_chips_bag",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:saltine_cracker",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:smirkers_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:sniksnak_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:sour_cream_onion_chips_bag",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:taco",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:taco_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:toast",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:toast_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:vodka",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:waffles",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:waffles_rotten",
-      "uses": {
-        "pt_br": [
-          "Pode causar doença"
-        ],
-        "en_us": [
-          "May cause sickness"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:whiskey",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:wind_pastel",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:wine",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:improvised_crossbow",
-      "uses": {
-        "pt_br": [
-          "Troque os virotes com Shift + clique esquerdo"
-        ],
-        "en_us": [
-          "Switch bolts with Shift + left-click"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:compound_bow",
-      "uses": {
-        "pt_br": [
-          "Arco silencioso"
-        ],
-        "en_us": [
-          "Quiet bow"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:improvised_bolt",
-      "uses": {
-        "pt_br": [
-          "Virote de baixo dano para bestas"
-        ],
-        "en_us": [
-          "Low-damage crossbow bolt"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:tactical_bolt",
-      "uses": {
-        "pt_br": [
-          "Virote de alto dano para bestas"
-        ],
-        "en_us": [
-          "High-damage crossbow bolt"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:molotov",
-      "uses": {
-        "pt_br": [
-          "Incendeia uma área"
-        ],
-        "en_us": [
-          "Sets an area on fire"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:smoke_grenade",
-      "uses": {
-        "pt_br": [
-          "Cria uma cortina de fumaça"
-        ],
-        "en_us": [
-          "Creates a smoke screen"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pipe_bomb",
-      "uses": {
-        "pt_br": [
-          "Explosivo de arremesso"
-        ],
-        "en_us": [
-          "Thrown explosive"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:nail_bomb",
-      "uses": {
-        "pt_br": [
-          "Explosivo de arremesso com estilhaços"
-        ],
-        "en_us": [
-          "Thrown explosive with shrapnel"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:frag_grenade",
-      "uses": {
-        "pt_br": [
-          "Granada de fragmentação"
-        ],
-        "en_us": [
-          "Fragmentation grenade"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:incendiary_grenade",
-      "uses": {
-        "pt_br": [
-          "Granada incendiária"
-        ],
-        "en_us": [
-          "Incendiary grenade"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:repair_kit_i",
-      "uses": {
-        "pt_br": [
-          "Repara 20% por uso"
-        ],
-        "en_us": [
-          "Repairs 20% per use"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:repair_kit_ii",
-      "uses": {
-        "pt_br": [
-          "Repara 35% por uso"
-        ],
-        "en_us": [
-          "Repairs 35% per use"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:repair_kit_iii",
-      "uses": {
-        "pt_br": [
-          "Repara 50% por uso"
-        ],
-        "en_us": [
-          "Repairs 50% per use"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_beans",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_food",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_fruit",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_soup",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_stew",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_apples",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:cat_food",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:dog_food",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:electronic_scrap",
-      "uses": {
-        "pt_br": [
-          "Primário de eletrônica para Battery e Field Radio na Central N1"
-        ],
-        "en_us": [
-          "Electronic primary for Battery and Field Radio at Central N1"
-        ]
-      }
-    },
-    {
-      "item": "sa_core:electric_scrap",
-      "uses": {
-        "pt_br": [
-          "Convertida 1:1 em Electronic Scrap no inventário ou na mochila equipada"
-        ],
-        "en_us": [
-          "Converted 1:1 to Electronic Scrap in the inventory or equipped backpack"
-        ]
-      }
-    },
-    {
-      "item": "scguns:armor_plate",
-      "uses": {
-        "pt_br": [
-          "Reforça proteção N2 e Heavy Armor Plate N3; usada no upgrade da Central para N3"
-        ],
-        "en_us": [
-          "Reinforces N2 armor and N3 Heavy Armor Plate; used to upgrade the Central to N3"
-        ]
-      }
-    },
-    {
-      "item": "scguns:heavy_armor_plate",
-      "uses": {
-        "pt_br": [
-          "Reforço de proteção N3, feito com Armor Plate na Central"
-        ],
-        "en_us": [
-          "N3 armor reinforcement, made with Armor Plate at the Central"
-        ]
-      }
-    },
-    {
-      "item": "alexscaves:notor_gizmo",
-      "uses": {
-        "pt_br": [
-          "Achado de Magnetic Ruins; desmonte em 3 Electronic Scrap e 2 Mechanical Components; conserva usos nativos"
-        ],
-        "en_us": [
-          "Magnetic Ruins find; salvage into 3 Electronic Scrap and 2 Mechanical Components; native uses remain"
-        ]
-      }
-    },
-    {
-      "item": "scguns:copper_gun_frame",
-      "uses": {
-        "pt_br": [
-          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
-        ],
-        "en_us": [
-          "Retired part; recover materials through Salvage, without conversion to advanced frames"
-        ]
-      }
-    },
-    {
-      "item": "scguns:iron_gun_frame",
-      "uses": {
-        "pt_br": [
-          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
-        ],
-        "en_us": [
-          "Retired part; recover materials through Salvage, without conversion to advanced frames"
-        ]
-      }
-    },
-    {
-      "item": "scguns:scorched_gun_frame",
-      "uses": {
-        "pt_br": [
-          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
-        ],
-        "en_us": [
-          "Retired part; recover materials through Salvage, without conversion to advanced frames"
-        ]
-      }
-    },
-    {
-      "item": "scguns:gun_grip",
-      "uses": {
-        "pt_br": [
-          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
-        ],
-        "en_us": [
-          "Retired part; recover materials through Salvage, without conversion to advanced frames"
-        ]
-      }
-    },
-    {
-      "item": "scguns:treated_brass_gun_frame",
-      "uses": {
-        "pt_br": [
-          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
-        ],
-        "en_us": [
-          "Retired part; recover materials through Salvage, without conversion to advanced frames"
-        ]
-      }
-    },
-    {
-      "item": "scguns:light_grip",
-      "uses": {
-        "pt_br": [
-          "Exclusivo do mercador; requer Central N2; disponível para recompra"
-        ],
-        "en_us": [
-          "Merchant exclusive; requires Central N2; can be purchased again"
-        ]
-      }
-    },
-    {
-      "item": "scguns:plasma_core",
-      "uses": {
-        "pt_br": [
-          "Exclusivo do mercador; requer Central N3; disponível para recompra"
-        ],
-        "en_us": [
-          "Merchant exclusive; requires Central N3; can be purchased again"
-        ]
-      }
-    },
-    {
-      "item": "scguns:light_stock",
-      "uses": {
-        "pt_br": [
-          "Exclusivo do mercador; requer Central N1; disponível para recompra"
-        ],
-        "en_us": [
-          "Merchant exclusive; requires Central N1; can be purchased again"
-        ]
-      }
-    },
-    {
-      "item": "seven_days_radio:7dtc_field_radio",
-      "uses": {
-        "en_us": [
-          "Key item to get quests and points of interest"
-        ],
-        "pt_br": [
-          "Item chave para obter quests e pontos de interesse"
-        ]
-      }
-    }
-  ]
-}
+{
+  "schema": 1,
+  "items": [
+    {
+      "item": "scguns:raw_anthralite",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "zombie_extreme:raw_lead",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "zombie_extreme:raw_steel"
+    },
+    {
+      "item": "zombie_extreme:raw_aluminum",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "seven_days_workbenches:elite_mechanism",
+      "uses": {
+        "pt_br": [
+          "Melhora a Central Workshop para o nível 2"
+        ],
+        "en_us": [
+          "Upgrades the Central Workshop to level 2"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_workbenches:boss_core",
+      "uses": {
+        "pt_br": [
+          "Melhora a Central Workshop para o nível 3"
+        ],
+        "en_us": [
+          "Upgrades the Central Workshop to level 3"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_workbenches:blueprint",
+      "uses": {
+        "pt_br": [
+          "Libera receitas do projeto"
+        ],
+        "en_us": [
+          "Unlocks blueprint recipes"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:bandage",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:antibiotics",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:adrenaline_injector",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:morphine_injector",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:adrenaline_syringe",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:morphine_syringe",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:medkit_bag",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:survival_medkit",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:blood_syringe",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "seven_days_traps:wire_trap",
+      "uses": {
+        "pt_br": [
+          "Fere inimigos que atravessam"
+        ],
+        "en_us": [
+          "Damages enemies crossing it"
+        ]
+      }
+    },
+    {
+      "item": "scguns:raw_phosphor",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "zombie_extreme:ignot_aluminum",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "zombie_extreme:ignotsteel"
+    },
+    {
+      "item": "zombie_extreme:ignotlead",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "scguns:sulfur_chunk",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "scguns:turret_platform",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "scguns:basic_turret",
+      "uses": {
+        "pt_br": [
+          "Defesa de médio alcance"
+        ],
+        "en_us": [
+          "Medium-range defense"
+        ]
+      }
+    },
+    {
+      "item": "scguns:auto_turret",
+      "uses": {
+        "pt_br": [
+          "Tiro rápido a curta distância"
+        ],
+        "en_us": [
+          "Rapid fire at short range"
+        ]
+      }
+    },
+    {
+      "item": "scguns:shotgun_turret",
+      "uses": {
+        "pt_br": [
+          "Defesa de curto alcance"
+        ],
+        "en_us": [
+          "Short-range defense"
+        ]
+      }
+    },
+    {
+      "item": "scguns:sniper_turret",
+      "uses": {
+        "pt_br": [
+          "Defesa de longo alcance"
+        ],
+        "en_us": [
+          "Long-range defense"
+        ]
+      }
+    },
+    {
+      "item": "scguns:anthralite_ingot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:nails",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "scguns:needle",
+      "uses": {
+        "pt_br": [
+          "Munição de armas pneumáticas"
+        ],
+        "en_us": [
+          "Air-gun ammunition"
+        ]
+      }
+    },
+    {
+      "item": "scguns:air_canister",
+      "uses": {
+        "pt_br": [
+          "Fornece ar para armas pneumáticas"
+        ],
+        "en_us": [
+          "Supplies air to pneumatic weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:reinforced_air_canister",
+      "uses": {
+        "pt_br": [
+          "Reserva ampliada de ar para armas pneumáticas"
+        ],
+        "en_us": [
+          "An expanded air supply for pneumatic weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:krahg_round",
+      "uses": {
+        "pt_br": [
+          "Munição especial para armas compatíveis"
+        ],
+        "en_us": [
+          "Special ammunition for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:osborne_slug",
+      "uses": {
+        "pt_br": [
+          "Munição especial para armas compatíveis"
+        ],
+        "en_us": [
+          "Special ammunition for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:blaze_fuel",
+      "uses": {
+        "pt_br": [
+          "Combustível para armas compatíveis"
+        ],
+        "en_us": [
+          "Fuel for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:syringe",
+      "uses": {
+        "pt_br": [
+          "Munição especial para armas compatíveis"
+        ],
+        "en_us": [
+          "Special ammunition for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:frog_dart",
+      "uses": {
+        "pt_br": [
+          "Munição especial para armas compatíveis"
+        ],
+        "en_us": [
+          "Special ammunition for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:microjet",
+      "uses": {
+        "pt_br": [
+          "Munição especial para armas compatíveis"
+        ],
+        "en_us": [
+          "Special ammunition for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:amethyst_block",
+      "uses": {
+        "pt_br": [
+          "Bloco decorativo de ametista"
+        ],
+        "en_us": [
+          "A decorative amethyst block"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:netherite_ingot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:diamond",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:leather",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:oak_planks",
+      "uses": {
+        "pt_br": [
+          "Material de construção"
+        ],
+        "en_us": [
+          "Building material"
+        ]
+      }
+    },
+    {
+      "item": "wrd:keystrongholdchest_treasure",
+      "uses": {
+        "pt_br": [
+          "Abre o baú correspondente da fortaleza"
+        ],
+        "en_us": [
+          "Unlocks the matching stronghold chest"
+        ]
+      }
+    },
+    {
+      "item": "artifacts:cloud_in_a_bottle",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "artifacts:crystal_heart",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "artifacts:digging_claws",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "artifacts:feral_claws",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "artifacts:golden_hook",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "artifacts:obsidian_skull",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "nameless_trinkets:lucky_rock",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "nameless_trinkets:miners_soul",
+      "uses": {
+        "pt_br": [
+          "Concede seu efeito quando equipado"
+        ],
+        "en_us": [
+          "Grants its effect while equipped"
+        ]
+      }
+    },
+    {
+      "item": "wrd:keystrongholdchest_diamond",
+      "uses": {
+        "pt_br": [
+          "Abre o baú correspondente da fortaleza"
+        ],
+        "en_us": [
+          "Unlocks the matching stronghold chest"
+        ]
+      }
+    },
+    {
+      "item": "quark:forgotten_hat"
+    },
+    {
+      "item": "wrd:keystrongholdchest_gold",
+      "uses": {
+        "pt_br": [
+          "Abre o baú correspondente da fortaleza"
+        ],
+        "en_us": [
+          "Unlocks the matching stronghold chest"
+        ]
+      }
+    },
+    {
+      "item": "quark:pathfinders_quill"
+    },
+    {
+      "item": "wrd:keystrongholdchest_iron",
+      "uses": {
+        "pt_br": [
+          "Abre o baú correspondente da fortaleza"
+        ],
+        "en_us": [
+          "Unlocks the matching stronghold chest"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:empty_can"
+    },
+    {
+      "item": "create:zinc_ingot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "create:brass_ingot"
+    },
+    {
+      "item": "create:andesite_alloy",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "zombie_extreme:raw_titan"
+    },
+    {
+      "item": "zombie_extreme:ignot_titan"
+    },
+    {
+      "item": "zombie_extreme:titan_plate"
+    },
+    {
+      "item": "zombie_extreme:ruby"
+    },
+    {
+      "item": "survival_instinct:body_armor_plate_i",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:body_armor_plate_ii",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "uses": {
+        "pt_br": [
+          "Transfere seu encantamento"
+        ],
+        "en_us": [
+          "Transfers its enchantment"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "uses": {
+        "pt_br": [
+          "Libera experiência ao ser arremessado"
+        ],
+        "en_us": [
+          "Releases experience when thrown"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "uses": {
+        "pt_br": [
+          "Acende fogo"
+        ],
+        "en_us": [
+          "Starts fires"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:glistering_melon_slice",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:lava_bucket",
+      "uses": {
+        "pt_br": [
+          "Transporta lava"
+        ],
+        "en_us": [
+          "Carries lava"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:map",
+      "uses": {
+        "pt_br": [
+          "Mapeia os arredores"
+        ],
+        "en_us": [
+          "Maps the surrounding area"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:music_disc_11",
+      "uses": {
+        "pt_br": [
+          "Reproduz sua gravação em uma Jukebox"
+        ],
+        "en_us": [
+          "Plays its recording in a Jukebox"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:music_disc_13",
+      "uses": {
+        "pt_br": [
+          "Reproduz sua gravação em uma Jukebox"
+        ],
+        "en_us": [
+          "Plays its recording in a Jukebox"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:music_disc_cat",
+      "uses": {
+        "pt_br": [
+          "Reproduz sua gravação em uma Jukebox"
+        ],
+        "en_us": [
+          "Plays its recording in a Jukebox"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:music_disc_otherside",
+      "uses": {
+        "pt_br": [
+          "Reproduz sua gravação em uma Jukebox"
+        ],
+        "en_us": [
+          "Plays its recording in a Jukebox"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:name_tag",
+      "uses": {
+        "pt_br": [
+          "Dá nome a uma criatura"
+        ],
+        "en_us": [
+          "Names a creature"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:phantom_membrane",
+      "uses": {
+        "pt_br": [
+          "Repara Elytra"
+        ],
+        "en_us": [
+          "Repairs Elytra"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:rabbit_foot",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "minecraft:tipped_arrow",
+      "uses": {
+        "pt_br": [
+          "Aplica seu efeito ao atingir"
+        ],
+        "en_us": [
+          "Applies its effect on hit"
+        ]
+      }
+    },
+    {
+      "item": "minecraft:totem_of_undying",
+      "uses": {
+        "pt_br": [
+          "Evita uma morte quando segurado"
+        ],
+        "en_us": [
+          "Prevents death while held"
+        ]
+      }
+    },
+    {
+      "item": "quark:crab_shell",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:garbage_bag",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:empty_bag",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "scguns:compact_advanced_round",
+      "uses": {
+        "pt_br": [
+          "Munição compacta avançada"
+        ],
+        "en_us": [
+          "Advanced compact ammunition"
+        ]
+      }
+    },
+    {
+      "item": "scguns:compact_copper_round",
+      "uses": {
+        "pt_br": [
+          "Munição compacta para armas compatíveis"
+        ],
+        "en_us": [
+          "Compact ammunition for compatible weapons"
+        ]
+      }
+    },
+    {
+      "item": "scguns:empty_cell",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "scguns:he_grenade_round",
+      "uses": {
+        "pt_br": [
+          "Munição explosiva para lançadores compatíveis"
+        ],
+        "en_us": [
+          "Explosive ammunition for compatible launchers"
+        ]
+      }
+    },
+    {
+      "item": "scguns:powder_and_ball",
+      "uses": {
+        "pt_br": [
+          "Munição de pólvora negra"
+        ],
+        "en_us": [
+          "Black-powder ammunition"
+        ]
+      }
+    },
+    {
+      "item": "scguns:rocket",
+      "uses": {
+        "pt_br": [
+          "Foguete explosivo"
+        ],
+        "en_us": [
+          "Explosive rocket"
+        ]
+      }
+    },
+    {
+      "item": "scguns:standard_copper_round",
+      "uses": {
+        "pt_br": [
+          "Munição convencional"
+        ],
+        "en_us": [
+          "Conventional ammunition"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:bean_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:fruit_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:meat_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:military_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:sardine_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:tuna_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:cod_can",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:tomato_soup",
+      "uses": {
+        "pt_br": [
+          "Refeição pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat meal"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:rice_cookie",
+      "uses": {
+        "pt_br": [
+          "Lanche pronto para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat snack"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:potato_chips",
+      "uses": {
+        "pt_br": [
+          "Lanche pronto para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat snack"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:cheese_chips",
+      "uses": {
+        "pt_br": [
+          "Lanche pronto para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat snack"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:chocolate_bar",
+      "uses": {
+        "pt_br": [
+          "Lanche pronto para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat snack"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:bottle_of_water",
+      "uses": {
+        "pt_br": [
+          "Água para beber"
+        ],
+        "en_us": [
+          "Drinking water"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:gallon_of_water",
+      "uses": {
+        "pt_br": [
+          "Água para beber"
+        ],
+        "en_us": [
+          "Drinking water"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:blue_soda",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:mre",
+      "uses": {
+        "pt_br": [
+          "Clique direito para abrir uma refeição"
+        ],
+        "en_us": [
+          "Right-click to unpack a ready meal"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:cloth",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:fiber_fabric",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:kevlar",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:metal_scrap",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:copper_wire",
+      "uses": {
+        "pt_br": [
+          "Repara Wire Traps e Barbed Wire"
+        ],
+        "en_us": [
+          "Repairs Wire Traps and Barbed Wire"
+        ]
+      }
+    },
+    {
+      "item": "sa_core:battery",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:screws",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:duct_tape",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_core:empty_can",
+      "uses": {
+        "pt_br": [
+          "Repara Can Alarms"
+        ],
+        "en_us": [
+          "Repairs Can Alarms"
+        ]
+      }
+    },
+    {
+      "item": "sa_core:empty_glass_bottle",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:energy_storage_battery",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:exo_component",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "born_in_chaos_v1:monster_skin",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "fracturepoint:polymer_compound",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "born_in_chaos_v1:river_mint",
+      "uses": {
+        "pt_br": [
+          "Encontrada em planícies, rios e praias"
+        ],
+        "en_us": [
+          "Found in plains, riversides and beaches"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
+      "uses": {
+        "pt_br": [
+          "Monta uma Uncommon Blueprint"
+        ],
+        "en_us": [
+          "Assembles an Uncommon Blueprint"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_workbenches:7dtc_blueprint_scrap_rare",
+      "uses": {
+        "pt_br": [
+          "Monta uma Rare Blueprint"
+        ],
+        "en_us": [
+          "Assembles a Rare Blueprint"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_workbenches:7dtc_blueprint_scrap_epic",
+      "uses": {
+        "pt_br": [
+          "Monta uma Epic Blueprint"
+        ],
+        "en_us": [
+          "Assembles an Epic Blueprint"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_salvage:7dtc_chemical",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "seven_days_salvage:7dtc_mechanical_component",
+      "uses": {
+        "pt_br": [
+          "Repara Bear Traps"
+        ],
+        "en_us": [
+          "Repairs Bear Traps"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_salvage:7dtc_volatile_compound",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:homemade_bandage",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "survival_instinct:alcohol_wipes",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "seven_days_medicine:7dtc_yarrow",
+      "uses": {
+        "pt_br": [
+          "Encontrada em planícies, savanas e florestas"
+        ],
+        "en_us": [
+          "Found in plains, savannas and forests"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_medicine:7dtc_goldenseal",
+      "uses": {
+        "pt_br": [
+          "Cresce isolada em florestas e taigas"
+        ],
+        "en_us": [
+          "Grows alone in forests and taigas"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:apple_juice_box",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:barbecue_chips_bag",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:beer",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:berry_juice_box",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:big_burger",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:big_burger_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:biscuit",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:biscuit_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:brigadeiro",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:burger",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:burger_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:burrito",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:burrito_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:butter",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:candy_package",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:candys",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_beans",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_beans_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_carrots",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_carrots_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_chilli",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_chilli_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_corn",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_corn_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_corned_beef",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_corned_beef_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_dog_food",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_dog_food_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_evaporated_milk",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_evaporated_milk_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_fruit_beverage",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_fruit_beverage_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_fruit_cocktail",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_fruit_cocktail_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_mushroom_soup",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_mushroom_soup_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_peaches",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_peaches_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_peas",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_peas_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_pineapple",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_pineapple_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_potato",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_potato_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_sardines",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_spaghetti_bolognese",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_spaghetti_bolognese_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_tuna",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_vegetable_soup",
+      "uses": {
+        "pt_br": [
+          "Abra com o Can Opener"
+        ],
+        "en_us": [
+          "Open with a Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:canned_vegetable_soup_open",
+      "uses": {
+        "pt_br": [
+          "Pronto para comer"
+        ],
+        "en_us": [
+          "Ready to eat"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cereal",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cereal_fruit_loops",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cereal_fruit_loops_flakes",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cereal_kelloggys",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cereal_kelloggys_flakes",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cheese",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cheese_bread",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cheese_burger",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cheese_burger_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:chips",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:chocolate_bar",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:coffee",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:cola",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:coxinha",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:coxinha_dough",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_combat:donut",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:donut_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:duff_beer",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:energy_bar",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:energy_drink",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:fanta_grape_soda",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:fanta_orange_soda",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:fruit_jam",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:granola_bar",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:grape_juice_box",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:guarana_soda",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:hot_dog",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:hot_dog_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:meat_pastel",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:milk_box",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:milk_gallon",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:monster",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:orange_juice_box",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pacoquita",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pastel_dough",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_combat:peach_juice_bottle",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:peanut_butter",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pepsi",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pineapple_juice_bottle",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pizza",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pizza_box",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:plain_chips_bag",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:raw_cheese_pastel",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_combat:raw_coxinha",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_combat:raw_meat_pastel",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_combat:raw_wind_pastel",
+      "uses": {
+        "pt_br": [],
+        "en_us": []
+      }
+    },
+    {
+      "item": "sa_combat:rotten_coxinha",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:salt_vinegar_chips_bag",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:saltine_cracker",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:smirkers_bar",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:sniksnak_bar",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:sour_cream_onion_chips_bag",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:taco",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:taco_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:toast",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:toast_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:vodka",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:waffles",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:waffles_rotten",
+      "uses": {
+        "pt_br": [
+          "Pode causar doença"
+        ],
+        "en_us": [
+          "May cause sickness"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:whiskey",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:wind_pastel",
+      "uses": {
+        "pt_br": [
+          "Comida pronta para comer"
+        ],
+        "en_us": [
+          "Ready-to-eat food"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:wine",
+      "uses": {
+        "pt_br": [
+          "Bebida"
+        ],
+        "en_us": [
+          "Drink"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:improvised_crossbow",
+      "uses": {
+        "pt_br": [
+          "Troque os virotes com Shift + clique esquerdo"
+        ],
+        "en_us": [
+          "Switch bolts with Shift + left-click"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:compound_bow",
+      "uses": {
+        "pt_br": [
+          "Arco silencioso"
+        ],
+        "en_us": [
+          "Quiet bow"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:improvised_bolt",
+      "uses": {
+        "pt_br": [
+          "Virote de baixo dano para bestas"
+        ],
+        "en_us": [
+          "Low-damage crossbow bolt"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:tactical_bolt",
+      "uses": {
+        "pt_br": [
+          "Virote de alto dano para bestas"
+        ],
+        "en_us": [
+          "High-damage crossbow bolt"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:molotov",
+      "uses": {
+        "pt_br": [
+          "Incendeia uma área"
+        ],
+        "en_us": [
+          "Sets an area on fire"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:smoke_grenade",
+      "uses": {
+        "pt_br": [
+          "Cria uma cortina de fumaça"
+        ],
+        "en_us": [
+          "Creates a smoke screen"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:pipe_bomb",
+      "uses": {
+        "pt_br": [
+          "Explosivo de arremesso"
+        ],
+        "en_us": [
+          "Thrown explosive"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:nail_bomb",
+      "uses": {
+        "pt_br": [
+          "Explosivo de arremesso com estilhaços"
+        ],
+        "en_us": [
+          "Thrown explosive with shrapnel"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:frag_grenade",
+      "uses": {
+        "pt_br": [
+          "Granada de fragmentação"
+        ],
+        "en_us": [
+          "Fragmentation grenade"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:incendiary_grenade",
+      "uses": {
+        "pt_br": [
+          "Granada incendiária"
+        ],
+        "en_us": [
+          "Incendiary grenade"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:repair_kit_i",
+      "uses": {
+        "pt_br": [
+          "Repara 20% por uso"
+        ],
+        "en_us": [
+          "Repairs 20% per use"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:repair_kit_ii",
+      "uses": {
+        "pt_br": [
+          "Repara 35% por uso"
+        ],
+        "en_us": [
+          "Repairs 35% per use"
+        ]
+      }
+    },
+    {
+      "item": "sa_combat:repair_kit_iii",
+      "uses": {
+        "pt_br": [
+          "Repara 50% por uso"
+        ],
+        "en_us": [
+          "Repairs 50% per use"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:canned_beans",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:canned_food",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:canned_fruit",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:canned_soup",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:canned_stew",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:canned_apples",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:cat_food",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "zombie_extreme:dog_food",
+      "uses": {
+        "en_us": [
+          "Open with a Can Opener"
+        ],
+        "pt_br": [
+          "Abra com o Can Opener"
+        ]
+      }
+    },
+    {
+      "item": "survival_instinct:electronic_scrap",
+      "uses": {
+        "pt_br": [
+          "Primário de eletrônica para Battery e Field Radio na Central N1"
+        ],
+        "en_us": [
+          "Electronic primary for Battery and Field Radio at Central N1"
+        ]
+      }
+    },
+    {
+      "item": "sa_core:electric_scrap",
+      "uses": {
+        "pt_br": [
+          "Convertida 1:1 em Electronic Scrap no inventário ou na mochila equipada"
+        ],
+        "en_us": [
+          "Converted 1:1 to Electronic Scrap in the inventory or equipped backpack"
+        ]
+      }
+    },
+    {
+      "item": "scguns:armor_plate",
+      "uses": {
+        "pt_br": [
+          "Reforça proteção N2 e Heavy Armor Plate N3; usada no upgrade da Central para N3"
+        ],
+        "en_us": [
+          "Reinforces N2 armor and N3 Heavy Armor Plate; used to upgrade the Central to N3"
+        ]
+      }
+    },
+    {
+      "item": "scguns:heavy_armor_plate",
+      "uses": {
+        "pt_br": [
+          "Reforço de proteção N3, feito com Armor Plate na Central"
+        ],
+        "en_us": [
+          "N3 armor reinforcement, made with Armor Plate at the Central"
+        ]
+      }
+    },
+    {
+      "item": "alexscaves:notor_gizmo",
+      "uses": {
+        "pt_br": [
+          "Achado de Magnetic Ruins; desmonte em 3 Electronic Scrap e 2 Mechanical Components; conserva usos nativos"
+        ],
+        "en_us": [
+          "Magnetic Ruins find; salvage into 3 Electronic Scrap and 2 Mechanical Components; native uses remain"
+        ]
+      }
+    },
+    {
+      "item": "scguns:copper_gun_frame",
+      "uses": {
+        "pt_br": [
+          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
+        ],
+        "en_us": [
+          "Retired part; recover materials through Salvage, without conversion to advanced frames"
+        ]
+      }
+    },
+    {
+      "item": "scguns:iron_gun_frame",
+      "uses": {
+        "pt_br": [
+          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
+        ],
+        "en_us": [
+          "Retired part; recover materials through Salvage, without conversion to advanced frames"
+        ]
+      }
+    },
+    {
+      "item": "scguns:scorched_gun_frame",
+      "uses": {
+        "pt_br": [
+          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
+        ],
+        "en_us": [
+          "Retired part; recover materials through Salvage, without conversion to advanced frames"
+        ]
+      }
+    },
+    {
+      "item": "scguns:gun_grip",
+      "uses": {
+        "pt_br": [
+          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
+        ],
+        "en_us": [
+          "Retired part; recover materials through Salvage, without conversion to advanced frames"
+        ]
+      }
+    },
+    {
+      "item": "scguns:treated_brass_gun_frame",
+      "uses": {
+        "pt_br": [
+          "Peça antiga; recupere materiais pelo Salvage, sem conversão para frames avançados"
+        ],
+        "en_us": [
+          "Retired part; recover materials through Salvage, without conversion to advanced frames"
+        ]
+      }
+    },
+    {
+      "item": "scguns:light_grip",
+      "uses": {
+        "pt_br": [
+          "Exclusivo do mercador; requer Central N2; disponível para recompra"
+        ],
+        "en_us": [
+          "Merchant exclusive; requires Central N2; can be purchased again"
+        ]
+      }
+    },
+    {
+      "item": "scguns:plasma_core",
+      "uses": {
+        "pt_br": [
+          "Exclusivo do mercador; requer Central N3; disponível para recompra"
+        ],
+        "en_us": [
+          "Merchant exclusive; requires Central N3; can be purchased again"
+        ]
+      }
+    },
+    {
+      "item": "scguns:light_stock",
+      "uses": {
+        "pt_br": [
+          "Exclusivo do mercador; requer Central N1; disponível para recompra"
+        ],
+        "en_us": [
+          "Merchant exclusive; requires Central N1; can be purchased again"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_radio:7dtc_field_radio",
+      "uses": {
+        "en_us": [
+          "Key item to get quests and points of interest"
+        ],
+        "pt_br": [
+          "Item chave para obter quests e pontos de interesse"
+        ]
+      }
+    }
+  ]
+}

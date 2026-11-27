@@ -99,7 +99,7 @@
     ]
   },
   {
-    "inputItem": "survival_instinct:money:1",
+    "inputItem": "sa_core:money:1",
     "outputItems": [
       "minecraft:paper:2"
     ]

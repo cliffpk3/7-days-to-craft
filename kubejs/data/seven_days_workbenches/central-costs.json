@@ -1,79 +1,6 @@
 {
-  "benches": [
-    {
-      "bench": "weapons",
-      "materials": [
-        {
-          "item": "minecraft:oak_log",
-          "count": 4,
-          "tag": "minecraft:logs"
-        },
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 3
-        },
-        {
-          "item": "minecraft:crafting_table",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "armor",
-      "materials": [
-        {
-          "item": "minecraft:oak_log",
-          "count": 4,
-          "tag": "minecraft:logs"
-        },
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 3
-        },
-        {
-          "item": "minecraft:crafting_table",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "ordnance",
-      "materials": [
-        {
-          "item": "minecraft:oak_log",
-          "count": 4,
-          "tag": "minecraft:logs"
-        },
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 3
-        },
-        {
-          "item": "minecraft:crafting_table",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "bench": "utility_potion",
-      "materials": [
-        {
-          "item": "minecraft:oak_log",
-          "count": 4,
-          "tag": "minecraft:logs"
-        },
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 3
-        },
-        {
-          "item": "minecraft:crafting_table",
-          "count": 1
-        }
-      ]
-    }
-  ],
-  "_comment_20261115": "Central upgrade (user, 15/11/2026): one level for the Central and every bench it builds. Cost = key items of the four old bench upgrades, about half of their sum. Smelt: forge ingots; the forge yields little.",
+  "benches": [],
+  "_comment_20261115": "26/11/2026: only the Central Forge is built. Its level gates every crafting tab. Upgrade costs preserved.",
   "upgrades": [
     {
       "from_level": 1,
@@ -449,26 +376,6 @@
       ]
     },
     {
-      "output": "seven_days_radio:7dtc_field_radio",
-      "count": 1,
-      "level": 1,
-      "materials": [
-        {
-          "item": "survival_instinct:electronic_scrap",
-          "count": 4
-        },
-        {
-          "item": "minecraft:copper_ingot",
-          "count": 3
-        },
-        {
-          "item": "sa_core:screws",
-          "count": 2
-        }
-      ],
-      "limit": "central"
-    },
-    {
       "level": 2,
       "output": "scguns:armor_plate",
       "count": 1,
@@ -504,5 +411,5 @@
     }
   ],
   "_comment_dedup_20261115": "Materials are made only here (bench duplicates removed 15/11/2026). Plasma Cell is ammo and stays in Ordnance. Diamond Steel smelts at N2 (it was Utility N2 before).",
-  "_comment_radio_20261122": "Field Radio (user, 22/11/2026): made at the Central Forge N1 from electric scrap, copper and screws (the two sa_decor radios have no recipe)."
+  "_comment_radio_20261122": "26/11/2026: Field Radio is made at a Crafting Table; no per-Central limit."
 }

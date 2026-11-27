@@ -3838,39 +3838,6 @@
     },
     {
       "bench": "weapons",
-      "level": 1,
-      "output": "scguns:bomb_lance",
-      "count": 1,
-      "materials": [
-        {
-          "item": "minecraft:iron_ingot",
-          "count": 8
-        },
-        {
-          "item": "scguns:gun_parts",
-          "count": 2
-        },
-        {
-          "item": "scguns:gun_barrel",
-          "count": 1
-        },
-        {
-          "item": "scguns:firing_unit",
-          "count": 1
-        },
-        {
-          "item": "scguns:iron_bayonet",
-          "count": 3
-        },
-        {
-          "item": "minecraft:oak_planks",
-          "count": 2,
-          "tag": "minecraft:planks"
-        }
-      ]
-    },
-    {
-      "bench": "weapons",
       "level": 2,
       "output": "scguns:boomstick",
       "count": 1,

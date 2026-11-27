@@ -1730,7 +1730,7 @@
       "required": false
     },
     {
-      "id": "survival_instinct:money",
+      "id": "sa_core:money",
       "required": false
     },
     {

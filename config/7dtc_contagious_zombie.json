@@ -5,7 +5,7 @@
   "capRadius": 64,
   "capCount": 2,
   "infectionTicks": 6000,
-  "parasiteChance": 0.6,
+  "parasiteChance": 0.42,
   "parasiteMin": 1,
   "parasiteMax": 1,
   "deepChance": 0.25,

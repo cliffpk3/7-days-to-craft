@@ -1,11 +1,6 @@
 {
-  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/2": [],
   "The Minimalist Orchard|minecraft:overworld|?|central/1": [
     "survival_instinct:steellium"
-  ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/1": [
-    "sa_combat:molotov",
-    "sa_combat:smoke_grenade"
   ],
   "The Minimalist Orchard|minecraft:overworld|?|central/2": [
     "minecraft:gunpowder",
@@ -16,17 +11,6 @@
     "scguns:gun_parts",
     "seven_days_salvage:7dtc_mechanical_component"
   ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/0": [
-    "minecraft:arrow",
-    "quark:torch_arrow",
-    "sa_combat:improvised_bolt",
-    "sa_core:nails",
-    "scguns:air_canister",
-    "scguns:compact_copper_round",
-    "scguns:needle",
-    "scguns:powder_and_ball",
-    "scguns:standard_copper_round"
-  ],
   "The Minimalist Orchard|minecraft:overworld|?|central/0": [
     "seven_days_radio:7dtc_field_radio",
     "seven_days_workbenches:armor_workbench",
@@ -34,7 +18,6 @@
     "seven_days_workbenches:utility_potion_workbench",
     "seven_days_workbenches:weapons_workbench"
   ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/3": [],
   "The Secluded Twigs|minecraft:overworld|-444, 72, -680|UTILITY_POTION/0": [
     "sa_combat:repair_kit_i",
     "seven_days_traps:barbed_wire",
@@ -42,32 +25,23 @@
     "seven_days_traps:wire_trap",
     "seven_days_workbenches:7dtc_small_backpack"
   ],
-  "The Secluded Twigs|minecraft:overworld|-444, 72, -677|WEAPONS/1": [
-    "scguns:bomb_lance",
-    "scguns:flintlock_pistol",
-    "scguns:longarm",
-    "scguns:musket",
-    "scguns:scrapper"
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/forge/1": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
   ],
-  "The Secluded Twigs|minecraft:overworld|-444, 72, -677|WEAPONS/0": [
-    "divine_weaponry:stone_battleaxe",
-    "divine_weaponry:stone_cutlass",
-    "divine_weaponry:stone_dagger",
-    "divine_weaponry:stone_glaive",
-    "divine_weaponry:stone_hammer",
-    "divine_weaponry:stone_katana",
-    "divine_weaponry:stone_longsword",
-    "divine_weaponry:stone_rapier",
-    "divine_weaponry:stone_scythe",
-    "divine_weaponry:stone_shuriken",
-    "divine_weaponry:stone_sickle",
-    "divine_weaponry:stone_spear"
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/forge/0": [
+    "survival_instinct:steellium"
   ],
   "The Minimalist Orchard|minecraft:overworld|?|central/3": [
     "minecraft:smithing_table"
   ],
-  "The Secluded Twigs|minecraft:overworld|-444, 72, -677|WEAPONS/2": [
-    "scguns:iron_bayonet"
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/forge/2": [
+    "minecraft:smithing_table"
   ],
   "7DTC Showcase 24-11 142530|minecraft:overworld|139, -124, -23|WEAPONS/1": [
     "scguns:bomb_lance",
@@ -123,12 +97,77 @@
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
   ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|-8, -124, -13|UTILITY_POTION/0": [
-    "sa_combat:repair_kit_i",
-    "seven_days_traps:barbed_wire",
-    "seven_days_traps:can_alarm",
-    "seven_days_traps:wire_trap",
-    "seven_days_workbenches:7dtc_small_backpack"
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/weapons/0": [
+    "divine_weaponry:diamond_battleaxe",
+    "divine_weaponry:diamond_cutlass",
+    "divine_weaponry:diamond_dagger",
+    "divine_weaponry:diamond_glaive",
+    "divine_weaponry:diamond_hammer",
+    "divine_weaponry:diamond_katana",
+    "divine_weaponry:diamond_longsword",
+    "divine_weaponry:diamond_rapier",
+    "divine_weaponry:diamond_scythe",
+    "divine_weaponry:diamond_shuriken",
+    "divine_weaponry:diamond_sickle",
+    "divine_weaponry:diamond_spear",
+    "divine_weaponry:iron_shuriken",
+    "divine_weaponry:iron_sickle",
+    "divine_weaponry:iron_spear",
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/weapons/1": [
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/weapons/2": [
+    "scguns:iron_bayonet"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/weapons/3": [
+    "scguns:firing_unit",
+    "scguns:gun_barrel",
+    "scguns:stone_gun_barrel",
+    "scguns:wooden_stock"
+  ],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/weapons/1": [
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
   ],
   "7DTC Showcase 24-11 142530|minecraft:overworld|139, -124, -23|WEAPONS/3": [
     "scguns:copper_gun_frame",
@@ -145,8 +184,12 @@
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/3": [
-    "minecraft:smithing_table"
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/utility/0": [
+    "sa_combat:repair_kit_i",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:can_alarm",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
   ],
   "7DTC Showcase 24-11 212853|minecraft:overworld|-9, -124, -13|ARMOR/0": [
     "minecraft:iron_boots",
@@ -154,10 +197,7 @@
     "minecraft:iron_helmet",
     "minecraft:iron_leggings"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/1": [
-    "survival_instinct:steellium"
-  ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-18, -124, 8|ORDNANCE/0": [
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/ordnance/0": [
     "minecraft:arrow",
     "quark:torch_arrow",
     "sa_combat:improvised_bolt",
@@ -168,15 +208,6 @@
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/2": [
-    "minecraft:gunpowder",
-    "sa_core:battery",
-    "sa_core:copper_wire",
-    "sa_core:duct_tape",
-    "sa_core:fiber_fabric",
-    "scguns:gun_parts",
-    "seven_days_salvage:7dtc_mechanical_component"
-  ],
   "7DTC Showcase 25-11 103947|minecraft:overworld|?|central/0": [
     "seven_days_radio:7dtc_field_radio",
     "seven_days_workbenches:armor_workbench",
@@ -184,48 +215,119 @@
     "seven_days_workbenches:utility_potion_workbench",
     "seven_days_workbenches:weapons_workbench"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/0": [
-    "seven_days_radio:7dtc_field_radio",
-    "seven_days_workbenches:armor_workbench",
-    "seven_days_workbenches:ordnance_workbench",
-    "seven_days_workbenches:utility_potion_workbench",
-    "seven_days_workbenches:weapons_workbench"
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/weapons/2": [
+    "scguns:iron_bayonet"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/2": [
-    "scguns:iron_bayonet",
-    "scguns:light_stock"
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/weapons/3": [
+    "scguns:firing_unit",
+    "scguns:gun_barrel",
+    "scguns:stone_gun_barrel",
+    "scguns:wooden_stock"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/1": [
-    "sa_combat:improvised_crossbow",
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/weapons/2": [
+    "scguns:iron_bayonet"
+  ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/weapons/3": [
+    "scguns:firing_unit",
+    "scguns:gun_barrel",
+    "scguns:stone_gun_barrel",
+    "scguns:wooden_stock"
+  ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/weapons/1": [
     "scguns:bomb_lance",
     "scguns:flintlock_pistol",
     "scguns:longarm",
     "scguns:musket",
     "scguns:scrapper"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/4": [],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/3": [
-    "scguns:copper_gun_frame",
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/weapons/1": [
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/blueprints/4": [],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/blueprints/3": [],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/blueprints/2": [],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/blueprints/1": [],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/blueprints/0": [],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/weapons/3": [
     "scguns:firing_unit",
     "scguns:gun_barrel",
-    "scguns:gun_grip",
     "scguns:stone_gun_barrel",
     "scguns:wooden_stock"
   ],
-  "The Secluded Twigs|minecraft:overworld|-444, 72, -678|ARMOR/0": [
-    "minecraft:iron_boots",
-    "minecraft:iron_chestplate",
-    "minecraft:iron_helmet",
-    "minecraft:iron_leggings"
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/weapons/2": [
+    "scguns:iron_bayonet"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-21, -124, 8|ARMOR/0": [
-    "minecraft:iron_boots",
-    "minecraft:iron_chestplate",
-    "minecraft:iron_helmet",
-    "minecraft:iron_leggings"
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/weapons/1": [
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-21, -124, 8|ARMOR/1": [],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
   "7DTC Showcase 24-11 235242|minecraft:overworld|-5, -124, -2|WEAPONS/4": [],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "7DTC Showcase 24-11 235242|minecraft:overworld|-5, -124, -2|WEAPONS/2": [
     "scguns:bump_stock",
     "scguns:diamond_bayonet",
@@ -240,20 +342,51 @@
     "scguns:speed_mag",
     "scguns:vertical_grip"
   ],
-  "7DTC Showcase 24-11 235242|minecraft:overworld|-4, -124, -2|UTILITY_POTION/3": [],
-  "7DTC Showcase 24-11 235242|minecraft:overworld|-4, -124, -2|UTILITY_POTION/2": [
-    "scguns:enchanted_bandage",
-    "seven_days_skill_bridge:predator_eye_drops",
-    "survival_instinct:adrenaline_injector",
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/blueprints/4": [],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/blueprints/3": [],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/blueprints/2": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/forge/0": [
+    "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/blueprints/1": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/forge/1": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
+  ],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/blueprints/0": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/utility/0": [
     "survival_instinct:adrenaline_syringe",
     "survival_instinct:alcohol_wipes",
-    "survival_instinct:antibiotics",
-    "survival_instinct:bandage",
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
   ],
   "7DTC Showcase 25-11 103947|minecraft:overworld|?|central/3": [
     "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/forge/2": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
   ],
   "7DTC Showcase 25-11 103947|minecraft:overworld|?|central/2": [
     "minecraft:gunpowder",
@@ -267,38 +400,7 @@
   "7DTC Showcase 25-11 103947|minecraft:overworld|?|central/1": [
     "survival_instinct:steellium"
   ],
-  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/0": [
-    "divine_weaponry:stone_battleaxe",
-    "divine_weaponry:stone_cutlass",
-    "divine_weaponry:stone_dagger",
-    "divine_weaponry:stone_glaive",
-    "divine_weaponry:stone_hammer",
-    "divine_weaponry:stone_katana",
-    "divine_weaponry:stone_longsword",
-    "divine_weaponry:stone_rapier",
-    "divine_weaponry:stone_scythe",
-    "divine_weaponry:stone_shuriken",
-    "divine_weaponry:stone_sickle",
-    "divine_weaponry:stone_spear"
-  ],
-  "7DTC Showcase 24-11 235242|minecraft:overworld|-4, -124, -2|UTILITY_POTION/0": [
-    "sa_combat:repair_kit_i",
-    "seven_days_traps:barbed_wire",
-    "seven_days_traps:can_alarm",
-    "seven_days_traps:wire_trap",
-    "seven_days_workbenches:7dtc_small_backpack"
-  ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/3": [
-    "minecraft:smithing_table"
-  ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/0": [
-    "seven_days_radio:7dtc_field_radio",
-    "seven_days_workbenches:armor_workbench",
-    "seven_days_workbenches:ordnance_workbench",
-    "seven_days_workbenches:utility_potion_workbench",
-    "seven_days_workbenches:weapons_workbench"
-  ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/2": [
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/forge/1": [
     "minecraft:gunpowder",
     "sa_core:battery",
     "sa_core:copper_wire",
@@ -307,15 +409,36 @@
     "scguns:gun_parts",
     "seven_days_salvage:7dtc_mechanical_component"
   ],
-  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/1": [
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/forge/0": [
     "survival_instinct:steellium"
   ],
-  "The Secluded Twigs|minecraft:overworld|?|central/0": [
-    "seven_days_radio:7dtc_field_radio",
-    "seven_days_workbenches:armor_workbench",
-    "seven_days_workbenches:ordnance_workbench",
-    "seven_days_workbenches:utility_potion_workbench",
-    "seven_days_workbenches:weapons_workbench"
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/forge/2": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/forge/0": [
+    "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/forge/1": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
+  ],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/utility/0": [
+    "sa_combat:repair_kit_i",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:can_alarm",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
   ],
   "7DTC Showcase 24-11 235242|minecraft:overworld|-2, -124, -2|ARMOR/1": [],
   "7DTC Showcase 24-11 235242|minecraft:overworld|?|central/2": [
@@ -331,6 +454,12 @@
     "scguns:vehement_coal",
     "seven_days_salvage:7dtc_mechanical_component",
     "survival_instinct:energy_storage_battery"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
   ],
   "7DTC Showcase 24-11 212853|minecraft:overworld|-7, -124, -13|WEAPONS/0": [
     "divine_weaponry:stone_battleaxe",
@@ -348,6 +477,17 @@
   ],
   "7DTC Showcase 24-11 235242|minecraft:overworld|?|central/3": [
     "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
   ],
   "7DTC Showcase 24-11 212853|minecraft:overworld|-7, -124, -13|WEAPONS/1": [
     "scguns:bomb_lance",
@@ -400,6 +540,12 @@
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
   ],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/4": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/3": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/2": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/1": [],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/blueprints/0": [],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/0": [],
   "7DTC Showcase 24-11 142530|minecraft:overworld|142, -124, -23|UTILITY_POTION/0": [
     "sa_combat:repair_kit_i",
     "seven_days_traps:barbed_wire",
@@ -418,6 +564,7 @@
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
   ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/blueprints/2": [],
   "7DTC Showcase 24-11 142530|minecraft:overworld|142, -124, -23|UTILITY_POTION/1": [
     "create:andesite_alloy",
     "create:clutch",
@@ -429,6 +576,9 @@
     "create:shaft",
     "create:water_wheel"
   ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/blueprints/1": [],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/blueprints/4": [],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/blueprints/3": [],
   "7DTC Showcase 24-11 142530|minecraft:overworld|142, -124, -23|UTILITY_POTION/2": [
     "survival_instinct:adrenaline_syringe",
     "survival_instinct:alcohol_wipes",
@@ -449,5 +599,346 @@
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
   ],
-  "7DTC Showcase 24-11 142530|minecraft:overworld|142, -124, -23|UTILITY_POTION/3": []
+  "7DTC Showcase 24-11 142530|minecraft:overworld|142, -124, -23|UTILITY_POTION/3": [],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/2": [],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/1": [
+    "sa_combat:molotov",
+    "sa_combat:smoke_grenade"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "The Diverse Grass|minecraft:overworld|179, 55, -206|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|-6, -124, -13|ORDNANCE/3": [],
+  "The Secluded Twigs|minecraft:overworld|-444, 72, -677|WEAPONS/1": [
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "The Secluded Twigs|minecraft:overworld|-444, 72, -677|WEAPONS/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "The Secluded Twigs|minecraft:overworld|-444, 72, -677|WEAPONS/2": [
+    "scguns:iron_bayonet"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|-8, -124, -13|UTILITY_POTION/0": [
+    "sa_combat:repair_kit_i",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:can_alarm",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:alcohol_wipes",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/3": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/1": [
+    "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-18, -124, 8|ORDNANCE/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/2": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
+  ],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/forge/0": [
+    "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|?|central/0": [
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_workbenches:armor_workbench",
+    "seven_days_workbenches:ordnance_workbench",
+    "seven_days_workbenches:utility_potion_workbench",
+    "seven_days_workbenches:weapons_workbench"
+  ],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/forge/2": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/forge/1": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
+  ],
+  "7DTC Showcase 26-11 212344|minecraft:overworld|-10, -124, -4|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:alcohol_wipes",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/forge/2": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/forge/1": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/forge/0": [
+    "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/forge/0": [
+    "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/forge/2": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/2": [
+    "scguns:iron_bayonet",
+    "scguns:light_stock"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/1": [
+    "sa_combat:improvised_crossbow",
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/4": [],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/3": [
+    "scguns:copper_gun_frame",
+    "scguns:firing_unit",
+    "scguns:gun_barrel",
+    "scguns:gun_grip",
+    "scguns:stone_gun_barrel",
+    "scguns:wooden_stock"
+  ],
+  "The Secluded Twigs|minecraft:overworld|-444, 72, -678|ARMOR/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/blueprints/0": [],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-21, -124, 8|ARMOR/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-21, -124, 8|ARMOR/1": [],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/utility/0": [
+    "sa_combat:repair_kit_i",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:can_alarm",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "7DTC Showcase 24-11 235242|minecraft:overworld|-4, -124, -2|UTILITY_POTION/3": [],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/blueprints/0": [],
+  "7DTC Showcase 24-11 235242|minecraft:overworld|-4, -124, -2|UTILITY_POTION/2": [
+    "scguns:enchanted_bandage",
+    "seven_days_skill_bridge:predator_eye_drops",
+    "survival_instinct:adrenaline_injector",
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:alcohol_wipes",
+    "survival_instinct:antibiotics",
+    "survival_instinct:bandage",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "The Minimalist Orchard|minecraft:overworld|-628, 99, -554|ORDNANCE/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 24-11 235242|minecraft:overworld|-4, -124, -2|UTILITY_POTION/0": [
+    "sa_combat:repair_kit_i",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:can_alarm",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/3": [
+    "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/0": [
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_workbenches:armor_workbench",
+    "seven_days_workbenches:ordnance_workbench",
+    "seven_days_workbenches:utility_potion_workbench",
+    "seven_days_workbenches:weapons_workbench"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/2": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "scguns:gun_parts",
+    "seven_days_salvage:7dtc_mechanical_component"
+  ],
+  "7DTC Showcase 24-11 212853|minecraft:overworld|?|central/1": [
+    "survival_instinct:steellium"
+  ],
+  "The Secluded Twigs|minecraft:overworld|?|central/0": [
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_workbenches:armor_workbench",
+    "seven_days_workbenches:ordnance_workbench",
+    "seven_days_workbenches:utility_potion_workbench",
+    "seven_days_workbenches:weapons_workbench"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:alcohol_wipes",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
+  "7DTC Showcase 26-11 175350|minecraft:overworld|-7, -124, 1|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/weapons/1": [
+    "scguns:bomb_lance",
+    "scguns:flintlock_pistol",
+    "scguns:longarm",
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:needle",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/weapons/3": [
+    "scguns:firing_unit",
+    "scguns:gun_barrel",
+    "scguns:stone_gun_barrel",
+    "scguns:wooden_stock"
+  ],
+  "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/weapons/2": [
+    "scguns:iron_bayonet"
+  ],
+  "7DTC Showcase 26-11 182347|minecraft:overworld|-12, -124, -7|central/blueprints/0": []
 }

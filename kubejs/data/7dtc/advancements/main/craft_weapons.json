@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "item": "seven_days_workbenches:weapons_workbench"
+      "item": "minecraft:iron_sword"
     },
     "title": "craft_weapons",
     "description": "7DTC Main Quests step",

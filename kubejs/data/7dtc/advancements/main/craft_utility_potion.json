@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "item": "seven_days_workbenches:utility_potion_workbench"
+      "item": "minecraft:brewing_stand"
     },
     "title": "craft_utility_potion",
     "description": "7DTC Main Quests step",

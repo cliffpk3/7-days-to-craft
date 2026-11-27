@@ -4,6 +4,18 @@
       "type": "other",
       "name": "unknown:SparkOutput"
     },
+    "time": 1795796798228,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Fr5Q6aNacX"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
     "time": 1795661491581,
     "type": "Profiler",
     "data": {

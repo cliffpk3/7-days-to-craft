@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:money",
+          "name": "sa_core:money",
           "weight": 1,
           "functions": [
             {

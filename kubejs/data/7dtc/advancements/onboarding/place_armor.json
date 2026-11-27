@@ -1,31 +1,21 @@
 {
   "display": {
     "icon": {
-      "item": "seven_days_workbenches:armor_workbench"
+      "item": "minecraft:iron_chestplate"
     },
-    "title": "Workbench placed",
-    "description": "Place the workbench.",
+    "title": {
+      "translate": "advancement.7dtc.tab.armor.title"
+    },
+    "description": {
+      "translate": "advancement.7dtc.tab.armor.description"
+    },
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": true
   },
   "criteria": {
     "completed": {
-      "trigger": "minecraft:placed_block",
-      "conditions": {
-        "location": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "block": {
-                "blocks": [
-                  "seven_days_workbenches:armor_workbench"
-                ]
-              }
-            }
-          }
-        ]
-      }
+      "trigger": "minecraft:impossible"
     }
   }
 }

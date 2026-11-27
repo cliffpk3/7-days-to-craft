@@ -1060,6 +1060,7 @@
     {
       "id": "zombie_extreme:wooden_chair",
       "required": false
-    }
+    },
+    "scguns:bomb_lance"
   ]
 }

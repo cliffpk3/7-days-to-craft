@@ -1,93 +1,93 @@
-{
-	default_hide_dependency_lines: false
-	default_quest_shape: ""
-	filename: "7dtc_main_salvage"
-	group: "7D7C000000000001"
-	icon: "doomsday_decoration:trashcan_2"
-	id: "7D7CA20000000000"
-	order_index: 3
-	quest_links: [ ]
-	quests: [
-		{
-			hide_until_deps_complete: true
-			dependencies: ["7D7CA11000000003"]
-			subtitle: "{7dtc:text key:7dtc.quest.main_salvage.1.summary}"
-			description: ["{7dtc:text key:7dtc.quest.main_salvage.1.description.1}"]
-			icon: "seven_days_workbenches:7dtc_central_forge"
-			id: "7D7CA21000000001"
-			tasks: [
-				{
-					id: "7D7CA22000000001"
-					advancement: "seven_days_to_craft:training/recycler_obtain"
-					criterion: "completed"
-					type: "advancement"
-					title: "{7dtc.quest.main_salvage.1.task_title.1}"
-				}
-			]
-			title: "{7dtc.quest.main_salvage.1.title}"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			hide_until_deps_visible: true
-			dependencies: ["7D7CA21000000001"]
-			subtitle: "{7dtc:text key:7dtc.quest.main_salvage.2.summary}"
-			description: ["{7dtc:text key:7dtc.quest.main_salvage.2.description.1}"]
-			icon: "seven_days_workbenches:7dtc_empty_supply_bundle"
-			id: "7D7CA21000000002"
-			tasks: [
-				{
-					id: "7D7CA22000000002"
-					advancement: "7dtc:main/salvage_used"
-					criterion: "completed"
-					type: "advancement"
-					title: "{7dtc.quest.main_salvage.2.task_title.1}"
-				}
-			]
-			title: "{7dtc.quest.main_salvage.2.title}"
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			hide_until_deps_visible: true
-			dependencies: ["7D7CA21000000002"]
-			subtitle: "{7dtc:text key:7dtc.quest.main_salvage.3.summary}"
-			description: ["{7dtc:text key:7dtc.quest.main_salvage.3.description.1}"]
-			icon: "seven_days_workbenches:armor_workbench"
-			id: "7D7CA21000000003"
-			rewards: [
-				{
-					count: 4
-					id: "7D7CA23000000030"
-					item: "sa_core:metal_scrap"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "7D7CA23000000031"
-					item: "survival_instinct:cloth"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7D7CA23000000032"
-					item: "fracturepoint:polymer_compound"
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "7D7CA22000000003"
-					advancement: "7dtc:main/craft_armor"
-					criterion: "completed"
-					type: "advancement"
-					title: "{7dtc.quest.main_salvage.3.task_title.1}"
-				}
-			]
-			title: "{7dtc.quest.main_salvage.3.title}"
-			x: 4.0d
-			y: 0.0d
-		}
-	]
-	title: "{7dtc.chapter.main_salvage}"
-}
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_salvage"
+	group: "7D7C000000000001"
+	icon: "doomsday_decoration:trashcan_2"
+	id: "7D7CA20000000000"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CA11000000003"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_salvage.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_salvage.1.description.1}"]
+			icon: "seven_days_workbenches:7dtc_central_forge"
+			id: "7D7CA21000000001"
+			tasks: [
+				{
+					id: "7D7CA22000000001"
+					advancement: "seven_days_to_craft:training/recycler_obtain"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_salvage.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_salvage.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA21000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_salvage.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_salvage.2.description.1}"]
+			icon: "seven_days_workbenches:7dtc_empty_supply_bundle"
+			id: "7D7CA21000000002"
+			tasks: [
+				{
+					id: "7D7CA22000000002"
+					advancement: "7dtc:main/salvage_used"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_salvage.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_salvage.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA21000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_salvage.3.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_salvage.3.description.1}"]
+			icon: "minecraft:iron_chestplate"
+			id: "7D7CA21000000003"
+			rewards: [
+				{
+					count: 4
+					id: "7D7CA23000000030"
+					item: "sa_core:metal_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7D7CA23000000031"
+					item: "survival_instinct:cloth"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7D7CA23000000032"
+					item: "fracturepoint:polymer_compound"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CA22000000003"
+					advancement: "7dtc:main/craft_armor"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_salvage.3.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_salvage.3.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_salvage}"
+}

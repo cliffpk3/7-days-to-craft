@@ -1785,16 +1785,6 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 1,
-      "item": "scguns:bomb_lance",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "scorched_ocean",
-      "note": "8/11/2026: converted from the Scorched gun bench recipe."
-    },
-    {
-      "bench": "weapons",
-      "tab": "firearms",
       "level": 2,
       "item": "scguns:boomstick",
       "unlock": "individual_blueprint",

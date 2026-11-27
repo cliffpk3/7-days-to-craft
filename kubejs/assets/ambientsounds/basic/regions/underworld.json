@@ -1,0 +1,25 @@
+{
+  "name": "underworld",
+  "absolute-height": {
+    "max": -64,
+    "fade": 5
+  },
+  "sounds": [
+    {
+      "name": "underworld",
+      "category": "cave",
+      "files": [
+        "ambientsounds:cave.underworld"
+      ],
+      "volume": 0.6
+    }
+  ],
+  "sky": {
+    "max": 0.5,
+    "fade": 0.1
+  },
+  "relative-height": {
+    "max": -10,
+    "fade": 5
+  }
+}
