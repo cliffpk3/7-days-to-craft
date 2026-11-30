@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "first_playable_pass",
+  "status": "first_playable_pass; 7dtc_intro_radio_20261128",
   "items": [
     {
       "bench": "weapons",
@@ -2981,6 +2981,16 @@
       "blueprint": "",
       "source": "dark_zone_phosphor",
       "note": "13/11/2026: thrown light and noise lure for the Dark Zone."
+    },
+    {
+      "bench": "utility_potion",
+      "tab": "utilities",
+      "level": 1,
+      "item": "seven_days_radio:7dtc_field_radio",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "workbench",
+      "note": "28/11/2026: intro step after the Central Workshop; moved from the Crafting Table. Unique rarity via rarity-overrides."
     },
     {
       "bench": "weapons",

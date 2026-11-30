@@ -211,6 +211,6 @@
     "survival_instinct:survival_medkit",
     "survival_instinct:tactical_knife"
   ],
-  "l1WeaponChance": 0.04,
+  "l1WeaponChance": 0.004,
   "l1StoneShare": 0.75
 }

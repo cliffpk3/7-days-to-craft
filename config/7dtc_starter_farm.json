@@ -1,9 +1,10 @@
 {
   "_doc": "Fazenda inicial (19/11/2026): uma fazenda por mundo entre minDistance e maxDistance blocos do spawn, ao lado de uma estrada e ligada a ela por um caminho. E colocada quando os chunks carregam e ninguem esta a menos de noPopRadius blocos, em terreno com desnivel ate maxSlope.",
+  "_doc_20261129": "Usuario (29/11/2026): farm como 3a-4a estrutura da estrada. Estruturas de beira de estrada a cada 45-75 blocos e nada a menos de 80 do spawn: 170-300 blocos em linha reta.",
   "enabled": true,
   "structure": "survival_instinct:the_farm",
-  "minDistance": 300,
-  "maxDistance": 550,
+  "minDistance": 170,
+  "maxDistance": 300,
   "roadOffsetMin": 18,
   "roadOffsetMax": 26,
   "noPopRadius": 64,

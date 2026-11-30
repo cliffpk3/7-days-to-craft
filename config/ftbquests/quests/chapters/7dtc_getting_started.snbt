@@ -1,302 +1,190 @@
 {
-
 	filename: "7dtc_getting_started"
-
 	group: "7D7C000000000001"
-
 	icon: "minecraft:crafting_table"
-
 	id: "7D7C090000000000"
-
 	order_index: 0
-
 	default_hide_dependency_lines: false
-
 	default_quest_shape: ""
-
 	hide_quest_until_deps_visible: false
-
 	quest_links: [ ]
-
 	quests: [
-
 		{
-
 			subtitle: "{7dtc:text key:7dtc.quest.getting_started.1.summary}"
-
 			description: ["{7dtc:text key:7dtc.quest.getting_started.1.description.1}"]
-
 			icon: "minecraft:compass"
-
 			id: "7D7C110000000001"
-
 			rewards: [
-
 				{
-
 					count: 16
-
 					id: "7D7C1A0000000001"
-
 					item: "minecraft:torch"
-
 					type: "item"
-
 				}
-
 				{
-
 					count: 3
-
 					id: "7D7C1A0000000006"
-
 					item: "minecraft:white_wool"
-
 					type: "item"
-
 				}
-
 			]
-
 			tasks: [{
-
 				icon: "minecraft:crafting_table"
-
 				advancement: "seven_days_to_craft:onboarding/crafting_table"
-
 				criterion: "completed"
-
 				id: "7D7C1B0000000001"
-
 				title: "{7dtc.quest.getting_started.1.task_title.1}"
-
 				type: "advancement"
-
 			}]
-
 			title: "{7dtc.quest.getting_started.1.title}"
-
 			x: 0.0d
-
 			y: 0.0d
-
 		}
-
 		{
-
 			dependencies: ["7D7C110000000001"]
-
 			subtitle: "{7dtc:text key:7dtc.quest.getting_started.2.summary}"
-
 			description: ["{7dtc:text key:7dtc.quest.getting_started.2.description.1}"]
-
 			icon: "minecraft:red_bed"
-
 			id: "7D7C110000000008"
-
 			rewards: [
-
 				{
-
-					count: 6
-
+					count: 2
 					id: "7D7C1A0000000002"
-
 					item: "minecraft:bread"
-
 					type: "item"
-
 				}
-
 			]
-
 			tasks: [{
-
 				icon: "minecraft:red_bed"
-
 				advancement: "seven_days_to_craft:onboarding/any_bed"
-
 				criterion: "completed"
-
 				id: "7D7C1B0000000009"
-
 				title: "{7dtc.quest.getting_started.2.task_title.1}"
-
 				type: "advancement"
-
 			}]
-
 			title: "{7dtc.quest.getting_started.2.title}"
-
 			x: 2.0d
-
 			y: 0.0d
-
 		}
-
 		{
-
 			dependencies: ["7D7C110000000008"]
-
 			subtitle: "{7dtc:text key:7dtc.quest.getting_started.3.summary}"
-
-			description: ["{7dtc:text key:7dtc.quest.getting_started.3.description.1}"]
-
+			description: [
+				"{7dtc:text key:7dtc.quest.getting_started.3.description.1}"
+				""
+				"{7dtc:text key:7dtc.quest.getting_started.3.description.2}"
+			]
 			icon: "seven_days_workbenches:7dtc_central_forge"
-
 			id: "7D7C110000000003"
-
-			rewards: [{
-
-				id: "7D7C1A0000000030"
-
-				item: "seven_days_workbenches:basic_supply_bundle"
-
-				type: "item"
-
-			}]
-
-			tasks: [{
-
-				icon: "seven_days_workbenches:7dtc_central_forge"
-
-				advancement: "seven_days_to_craft:onboarding/workbench"
-
-				criterion: "completed"
-
-				id: "7D7C1B0000000003"
-
-				title: "{7dtc.quest.getting_started.3.task_title.1}"
-
-				type: "advancement"
-
-			}]
-
-			title: "{7dtc.quest.getting_started.3.title}"
-
-			x: 4.0d
-
-			y: 0.0d
-
-		}
-
-		{
-
-			dependencies: ["7D7C110000000003"]
-
-			subtitle: "{7dtc:text key:7dtc.quest.getting_started.4.summary}"
-
-			description: ["{7dtc:text key:7dtc.quest.getting_started.4.description.1}", "{7dtc:text key:7dtc.quest.getting_started.4.description.2}", "{7dtc:text key:7dtc.quest.getting_started.4.description.3}"]
-
-			icon: "minecraft:iron_sword"
-
-			id: "7D7C110000000030"
-
 			rewards: [
-
 				{
-
-					count: 1
-
-					id: "7D7C1A0000000004"
-
-					item: "wrd:keystrongholdchest_iron"
-
+					id: "7D7C1A0000000030"
+					item: "seven_days_workbenches:basic_supply_bundle"
 					type: "item"
-
 				}
-
 				{
-
-					count: 1
-
-					id: "7D7C1A0000000005"
-
-					item: "seven_days_locks:training_cache"
-
+					count: 2
+					id: "7D7C1A0000000034"
+					item: "sa_core:camera"
 					type: "item"
-
 				}
-
-			]
-
-			tasks: [
-
 				{
-
-					advancement: "7dtc:onboarding/place_weapons"
-
-					criterion: "completed"
-
-					id: "7D7C1B0000000030"
-
-					title: "{7dtc.quest.getting_started.4.task_title.1}"
-
-					type: "advancement"
-
-				},
-
-				{
-
-					advancement: "7dtc:onboarding/place_armor"
-
-					criterion: "completed"
-
-					id: "7D7C1B0000000031"
-
-					title: "{7dtc.quest.getting_started.4.task_title.2}"
-
-					type: "advancement"
-
-				},
-
-				{
-
-					advancement: "7dtc:onboarding/place_ordnance"
-
-					criterion: "completed"
-
-					id: "7D7C1B0000000032"
-
-					title: "{7dtc.quest.getting_started.4.task_title.3}"
-
-					type: "advancement"
-
-				},
-
-				{
-
-					advancement: "7dtc:onboarding/place_utility_potion"
-
-					criterion: "completed"
-
-					id: "7D7C1B0000000033"
-
-					title: "{7dtc.quest.getting_started.4.task_title.4}"
-
-					type: "advancement"
-
+					count: 2
+					id: "7D7C1A0000000035"
+					item: "sa_core:cellphone"
+					type: "item"
 				}
-
+				{
+					count: 3
+					id: "7D7C1A0000000032"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
 			]
-
-			title: "{7dtc.quest.getting_started.4.title}"
-
-			x: 6.0d
-
+			tasks: [{
+				icon: "seven_days_workbenches:7dtc_central_forge"
+				advancement: "seven_days_to_craft:onboarding/workbench"
+				criterion: "completed"
+				id: "7D7C1B0000000003"
+				title: "{7dtc.quest.getting_started.3.task_title.1}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.getting_started.3.title}"
+			x: 4.0d
 			y: 0.0d
-
 		}
-
-	
-
-	
-
-	
-
+		{
+			dependencies: ["7D7C110000000003"]
+			description: [
+				"{7dtc:text key:7dtc.quest.getting_started.salvage.desc}"
+				""
+				"{7dtc:text key:7dtc.quest.getting_started.salvage.lore}"
+			]
+			icon: "sa_core:camera"
+			id: "7D7C110000000031"
+			tasks: [
+				{
+					count: 4L
+					id: "7D7C1B0000000034"
+					item: "survival_instinct:electronic_scrap"
+					title: "{7dtc.quest.getting_started.salvage.task_scrap}"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7D7C1B0000000035"
+					item: "sa_core:screws"
+					title: "{7dtc.quest.getting_started.salvage.task_screws}"
+					type: "item"
+				}
+			]
+			subtitle: "{7dtc:text key:7dtc.quest.getting_started.salvage.summary}"
+			title: "{7dtc.quest.getting_started.salvage.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C110000000031"]
+			description: [
+				"{7dtc:text key:7dtc.quest.main_radio.1.desc}"
+				""
+				"{7dtc:text key:7dtc.quest.getting_started.4.description.2}"
+				"{7dtc:text key:7dtc.quest.getting_started.4.description.3}"
+				""
+				"{7dtc:text key:7dtc.quest.main_radio.1.lore}"
+				""
+				"{7dtc:text key:7dtc.quest.main_radio.1.interference}"
+				"{7dtc:text key:7dtc.quest.main_radio.1.interference_lore}"
+			]
+			icon: "seven_days_radio:7dtc_field_radio"
+			id: "7D7C900000000001"
+			rewards: [
+				{
+					count: 1
+					id: "7D7C1A0000000004"
+					item: "wrd:keystrongholdchest_iron"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "7D7C1A0000000005"
+					item: "seven_days_locks:training_cache"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "seven_days_radio:field_radio"
+				criterion: ""
+				icon: "seven_days_radio:7dtc_field_radio"
+				id: "7D7C910000000001"
+				title: "{7dtc.quest.main_radio.1.task_build}"
+				type: "advancement"
+			}]
+			subtitle: "{7dtc:text key:7dtc.quest.main_radio.1.summary}"
+			title: "{7dtc.quest.main_radio.1.title}"
+			x: 8.0d
+			y: 0.0d
+		}
 	]
-
 	title: "{7dtc.quest.getting_started.chapter.title}"
-
 }
-

@@ -182,8 +182,8 @@
           "minY": -48,
           "maxY": 24,
           "mobs": [
-            "zombie_extreme:crawler",
-            "zombie_extreme:crawler"
+            "minecraft:zombie",
+            "minecraft:zombie"
           ]
         },
         {
@@ -192,7 +192,7 @@
           "maxY": 0,
           "mobs": [
             "zombie_extreme:fetus",
-            "zombie_extreme:crawler"
+            "minecraft:zombie"
           ]
         }
       ],

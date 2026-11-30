@@ -8,3 +8,9 @@
 	#Range: 5 ~ 3600
 	missingDrainSeconds = 5
 
+#Interference (29/11/2026): before the Field Radio is crafted (end of Getting Started), half a heart per interval, never lethal.
+[interference]
+	#Seconds between pulses; 0 disables
+	#Range: 0 ~ 3600
+	pulseSeconds = 60
+

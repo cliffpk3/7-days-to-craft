@@ -30,6 +30,8 @@
   "sightHurtMemoryTicks": 100,
   "_doc_7dtc_senses": "11/11/2026. loudAlertMin: pico de ruido (tiro 85, vidro 50, garrafa) que manda na hora os hostis parados no alcance de escuta irem ao som (no maximo maxResponders). sightCone: hostil so mira um jogador novo dentro do cone de visao (sightConeDegrees, pela direcao da cabeca); excecoes: a menos de sightAlwaysWithin blocos, se o jogador o feriu nos ultimos sightHurtMemoryTicks ticks, ou se for da horda.",
   "hearingBlocksPerNoise": 0.4,
+  "decoyImpact": 75,
+  "_doc_decoy_20261129": "29/11/2026 (usuario): garrafa/lata arremessada atrai a ~30 blocos (75 x 0.4).",
   "hearingMinNoise": 8,
   "_doc_7dtc_hearing": "Escuta (11/11/2026): a cada segundo, e na hora em picos >= loudAlertMin, hostis sem alvo a ate ruido x hearingBlocksPerNoise blocos vao ate o som (100 = 40 blocos, correr 40 = 16, andar 15 = 6; abaixo de hearingMinNoise nao atrai). decoyImpact (garrafa/lata) usa a mesma escala 0-100 no ponto de impacto. zaStrengthPerNoise nao e mais usado.",
   "sprintShare": 0.3,

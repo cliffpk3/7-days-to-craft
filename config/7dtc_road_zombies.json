@@ -10,14 +10,14 @@
   "totalMonsterCap": 18,
   "minRadius": 25,
   "maxRadius": 45,
-  "rareChanceDay": 0.1,
-  "rareChanceNight": 0.25,
+  "rareChanceDay": 0.111,
+  "rareChanceNight": 0.111,
   "rareTypes": [
     "zombie_extreme:infected",
     "zombie_extreme:runner",
-    "born_in_chaos_v1:decaying_zombie",
-    "born_in_chaos_v1:swarmer"
+    "born_in_chaos_v1:decaying_zombie"
   ],
   "_doc_20261114b": "14/11/2026 (usuario: spawn muito recorrente): intervalo de volta a 40 s (25 s perto de estruturas); limites 4 de dia, 6 a noite e 6 perto de estruturas. Grupos de 1 a 2 mantidos.",
+  "_doc_20261129": "29/11/2026 (usuario: Swarmer aparecendo perto do spawn): Swarmer fora das variantes da estrada, como ja estava fora do spawn natural (sorteio 8:1).",
   "_doc_20261114c": "14/11/2026 (usuario): de dia prevalece o zumbi comum; variantes 10% de dia e 25% a noite."
 }

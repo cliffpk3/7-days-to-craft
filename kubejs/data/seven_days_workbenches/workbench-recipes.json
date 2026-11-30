@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "first_playable_pass; sa_core_multitools_20261110: multiferramentas so na bancada de utilidades (N2 sucata, N3 aco cinzento); recipe_review_20261112; darkzone_balance_20261113",
+  "status": "first_playable_pass; sa_core_multitools_20261110: multiferramentas so na bancada de utilidades (N2 sucata, N3 aco cinzento); recipe_review_20261112; darkzone_balance_20261113; 7dtc_intro_radio_20261128",
   "recipes": [
     {
       "bench": "weapons",
@@ -7609,6 +7609,26 @@
         }
       ],
       "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Alcohol Wipes had no recipe."
+    },
+    {
+      "bench": "utility_potion",
+      "level": 1,
+      "output": "seven_days_radio:7dtc_field_radio",
+      "count": 1,
+      "materials": [
+        {
+          "item": "survival_instinct:electronic_scrap",
+          "count": 4
+        },
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 3
+        },
+        {
+          "item": "sa_core:screws",
+          "count": 2
+        }
+      ]
     },
     {
       "bench": "weapons",

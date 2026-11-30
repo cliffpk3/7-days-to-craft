@@ -1,0 +1,21 @@
+{
+  "_doc": "Visao dos monstros (29/11/2026). defaultCap: alcance maximo (blocos) para notar e perseguir o jogador; so reduz quem passa disso. followRange: valor exato por tipo. Hordas mantem o padrao. attackDamage e attackIntervalTicks (20 \u003d 1 s) ajustam tipos isolados. Audicao (ruido, grito de zumbi) nao muda.",
+  "enabled": true,
+  "defaultCap": 24.0,
+  "followRange": {
+    "zombie_extreme:runner": 24.0,
+    "minecraft:zombie": 24.0,
+    "zombie_extreme:infected": 35.0
+  },
+  "attackDamage": {
+    "zombie_extreme:runner": 2.0
+  },
+  "attackIntervalTicks": {
+    "zombie_extreme:runner": 30
+  },
+  "_doc_exempt": "Tipos fora do limite (id exato ou namespace terminado em \u0027:\u0027): cacadores da zona escura e chefes de dungeon.",
+  "exempt": [
+    "seven_days_darkzone:hollow_zombie",
+    "wrd:"
+  ]
+}

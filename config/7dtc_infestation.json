@@ -1,0 +1,12 @@
+{
+  "_doc": "Infestacao da primeira visita (29/11/2026). Celulas de 64x64 (cavernas tambem em camadas de 32). Na primeira entrada de um jogador numa celula de caverna ou cidade surgem citySeed/caveSeed zumbis extras (sorteio 8:1) entre seedMin e seedMax blocos. Depois de clearKills monstros mortos por jogadores na celula, os spawns naturais dela passam com fator que sobe de minFactor a 1 em regrowDays dias de jogo desde a ultima morte ali. /7dtcinfest mostra a celula; /7dtcinfest test usa testRegrowSeconds.",
+  "enabled": true,
+  "citySeed": 6,
+  "caveSeed": 4,
+  "seedMin": 16,
+  "seedMax": 36,
+  "clearKills": 6,
+  "regrowDays": 3.0,
+  "minFactor": 0.15,
+  "testRegrowSeconds": 120
+}

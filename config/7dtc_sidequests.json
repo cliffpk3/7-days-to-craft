@@ -233,5 +233,8 @@
   "femalePitch": 1.4,
   "offerGapTicks": 24000,
   "rustMinDay": 5,
-  "rustMapIronCost": 4
+  "rustMapIronCost": 4,
+  "npcMarkerDistance": 24,
+  "npcMarkerVertical": 12,
+  "upstairsMarkerDistance": 72
 }

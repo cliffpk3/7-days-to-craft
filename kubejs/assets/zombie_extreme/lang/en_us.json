@@ -9,5 +9,6 @@
   "item.zombie_extreme.ignot_thorium": "Thorium Ingot",
   "item.zombie_extreme.ignot_tin": "Tin Ingot",
   "item.zombie_extreme.circuit_diagram": "Circuit Board",
-  "item.zombie_extreme.rubber_sheet": "Rubber Sheet"
+  "item.zombie_extreme.rubber_sheet": "Rubber Sheet",
+  "entity.zombie_extreme.infected": "Recent Infected"
 }

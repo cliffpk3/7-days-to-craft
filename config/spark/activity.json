@@ -4,6 +4,67 @@
       "type": "other",
       "name": "unknown:SparkOutput"
     },
+    "time": 1796052594592,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/CiehjLWQia"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
+    "time": 1795986837026,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Yv8OI9GDN4"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
+    "time": 1795972414142,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/QRdHse9qxr"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "cliffpk",
+      "uniqueId": "48ab2cf8-d3d2-4887-9061-5c9785e1eb56"
+    },
+    "time": 1795806927100,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/mcQ630FMlq"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
+    "time": 1795802796640,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/WkhIICnyd4"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
     "time": 1795796798228,
     "type": "Profiler",
     "data": {

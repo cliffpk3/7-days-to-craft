@@ -2799,10 +2799,12 @@
       "item": "seven_days_radio:7dtc_field_radio",
       "uses": {
         "en_us": [
-          "Key item to get quests and points of interest"
+          "Key item to get quests and points of interest",
+          "Unique: only one per world, shared by the group"
         ],
         "pt_br": [
-          "Item chave para obter quests e pontos de interesse"
+          "Item chave para obter quests e pontos de interesse",
+          "Unique: só um por mundo, compartilhado pelo grupo"
         ]
       }
     }

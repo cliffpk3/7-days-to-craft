@@ -10,7 +10,7 @@
 	quests: [
 		{
 			subtitle: "{7dtc:text key:7dtc.quest.death_recovery.1.summary}"
-			description: ["{7dtc:text key:7dtc.quest.death_recovery.1.description.1}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.2}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.3}"]
+			description: ["{7dtc:text key:7dtc.quest.death_recovery.1.description.1}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.2}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.3}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.4}"]
 			icon: "minecraft:skeleton_skull"
 			id: "7D7C210000000001"
 			invisible: true

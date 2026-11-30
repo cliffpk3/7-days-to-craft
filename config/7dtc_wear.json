@@ -1,0 +1,16 @@
+{
+  "_doc": "Desgaste 7DTC (29/11/2026). deathLoss: fracao da durabilidade maxima perdida ao morrer (armas, armaduras, ferramentas, armas de fogo); o item nunca some, fica quebrado. artifactDeathLoss: pontos de integridade (0-100) que os artefatos perdem ao morrer; artifactMinutesPerPoint: minutos equipado para perder 1 ponto (0 \u003d nunca). keepBrokenExtra: ids ou namespaces (\"mod:\") que tambem ficam quebrados em vez de sumir; exclude: ids fora da regra. backpacks: ids cujo conteudo tambem sofre o desgaste da morte.",
+  "deathLoss": 0.25,
+  "artifactDeathLoss": 25,
+  "artifactMinutesPerPoint": 5,
+  "artifactNamespaces": [
+    "artifacts",
+    "celestial_artifacts",
+    "nameless_trinkets"
+  ],
+  "keepBrokenExtra": [],
+  "exclude": [],
+  "backpacks": [
+    "quark:backpack"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_doc": "Nivel do bau trancado generico (29/11/2026). weights: pesos dos niveis 1-4. farDistance/farChance: alem dessa distancia do spawn, chance (%) de +1 nivel. genericLocksPerArea: quantos baus genericos trancam por area 32x32 (os outros ficam abertos com o loot normal).",
+  "weights": [
+    62,
+    28,
+    8,
+    2
+  ],
+  "farDistance": 1500,
+  "farChance": 30,
+  "genericLocksPerArea": 1,
+  "_doc_perfil2": "29/11/2026 perfil 2: mais niveis 1-2 visiveis como nivel 2; 3 e 4 ficam para fontes dirigidas."
+}

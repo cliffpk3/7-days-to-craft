@@ -2,13 +2,13 @@
   "_doc": "Artefatos dos baus trancados (10/11/2026; revisao em docs/7DTC-ARTEFATOS-BAUS-TRANCADOS.md). Fonte unica: o mod de trancas sorteia daqui e tools/7dtc_rarity_index.py usa estas faixas como raridade (cor) dos artefatos. tiers: chance de vir artefato e pesos por raridade. wrd: baus/recompensas das dungeons WRD (chance 1). Relido quando o arquivo muda.",
   "tiers": {
     "1": {
-      "chance": 0.5,
+      "chance": 0.6,
       "weights": {
         "uncommon": 1
       }
     },
     "2": {
-      "chance": 0.5,
+      "chance": 0.65,
       "weights": {
         "uncommon": 40,
         "rare": 60
@@ -163,5 +163,6 @@
   "excluded": [
     "nameless_trinkets:creeper_sense",
     "nameless_trinkets:what_magnet"
-  ]
+  ],
+  "_doc_perfil2": "29/11/2026 perfil 2: artefato nos baus trancados nivel 1 50%->60%, nivel 2 50%->65%."
 }

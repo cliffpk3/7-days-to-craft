@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:chest",
+  "_doc": "29/11/2026 bonus de exploracao (perfil 2): arma de fogo inicial, ja gasta (35-75% de durabilidade), com 4-16 balas dela no mesmo conteiner (pedido do usuario). Nivel 1 das bancadas peso 3, inicio do nivel 2 peso 1. Cada arma tem a sua tabela em bonus_firearm/.",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/flintlock_pistol",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/longarm",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/musket",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/scrapper",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/pax",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/makeshift_rifle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/defender_pistol",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/blunderbuss",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/doublet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/handcannon",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

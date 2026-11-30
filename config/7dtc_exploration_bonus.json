@@ -1,0 +1,73 @@
+{
+  "_doc": "Bonus de exploracao (29/11/2026). Cada area 32x32 sorteia cada bonus uma unica vez, no primeiro conteiner com loot aberto nela (bau, barril, caixa; nao vale para blocos quebrados nem mobs). chance = probabilidade por area; table = tabela rolada uma vez. Sorte adaptativa (30/11/2026), por jogador que abre: needEffects+needMultiplier (infectado = chance x2), pityAreas (infectado, apos N areas sem acerto a proxima acerta), stockItems+stockLimit+stockMultiplier (carregando >= limite, inclusive na mochila, chance x0.5), cooldownAreas+cooldownMultiplier (logo apos um acerto a chance cai e volta ao normal em N areas). Perfil 1: so a cota medica.",
+  "enabled": true,
+  "rolls": [
+    {
+      "key": "firearm",
+      "chance": 0.1667,
+      "table": "7dtc:chests/bonus_firearm",
+      "needEffects": [],
+      "needMultiplier": 1.0,
+      "pityAreas": 0,
+      "stockItems": [],
+      "stockLimit": 0,
+      "stockMultiplier": 1.0,
+      "cooldownAreas": 6,
+      "cooldownMultiplier": 0.5
+    },
+    {
+      "key": "blueprint",
+      "chance": 0.25,
+      "table": "7dtc:chests/bonus_blueprint",
+      "needEffects": [],
+      "needMultiplier": 1.0,
+      "pityAreas": 0,
+      "stockItems": [],
+      "stockLimit": 0,
+      "stockMultiplier": 1.0,
+      "cooldownAreas": 6,
+      "cooldownMultiplier": 0.5
+    },
+    {
+      "key": "antibiotic",
+      "chance": 0.143,
+      "table": "7dtc:chests/bonus_antibiotic",
+      "needEffects": [
+        "hordes:infected"
+      ],
+      "needMultiplier": 2.0,
+      "pityAreas": 6,
+      "stockItems": [
+        "survival_instinct:antibiotics"
+      ],
+      "stockLimit": 2,
+      "stockMultiplier": 0.5,
+      "cooldownAreas": 0,
+      "cooldownMultiplier": 1.0
+    },
+    {
+      "key": "stim",
+      "chance": 0.2,
+      "table": "7dtc:chests/bonus_medical_stim",
+      "needEffects": [
+        "hordes:infected"
+      ],
+      "needMultiplier": 2.0,
+      "pityAreas": 4,
+      "stockItems": [
+        "survival_instinct:adrenaline_syringe",
+        "survival_instinct:morphine_syringe",
+        "survival_instinct:adrenaline_injector",
+        "survival_instinct:morphine_injector"
+      ],
+      "stockLimit": 2,
+      "stockMultiplier": 0.5,
+      "cooldownAreas": 0,
+      "cooldownMultiplier": 1.0
+    }
+  ],
+  "excludeTables": [
+    "seven_days_darkzone:",
+    "7dtc:chests/corpse"
+  ]
+}
