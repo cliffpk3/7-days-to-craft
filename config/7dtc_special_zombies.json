@@ -6,6 +6,8 @@
   "screamerMinDay": 2,
   "climberSpeed": 0.35,
   "climberHealth": 14.0,
+  "_doc_climberAttackTicks": "30/11/2026 (usuario): intervalo minimo entre golpes do Crawler, em ticks (20 = 1 s; o zumbi comum ataca a cada 20).",
+  "climberAttackTicks": 40,
   "screamRadius": 30.0,
   "screamCooldownTicks": 400,
   "grapplerAsFisherman": true,

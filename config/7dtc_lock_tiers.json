@@ -9,5 +9,18 @@
   "farDistance": 1500,
   "farChance": 30,
   "genericLocksPerArea": 1,
-  "_doc_perfil2": "29/11/2026 perfil 2: mais niveis 1-2 visiveis como nivel 2; 3 e 4 ficam para fontes dirigidas."
+  "_doc_perfil2": "29/11/2026 perfil 2: mais niveis 1-2 visiveis como nivel 2; 3 e 4 ficam para fontes dirigidas.",
+  "_doc_blueprint": "30/11/2026 (usuario): chance de blueprint por bau trancado nos niveis 1-4 e a tabela de cada nivel (baixo = grupos L2, medio = L2 com um pouco de L3, alto = L3). Blueprints dadas por quests ficam fora dos grupos.",
+  "blueprintChance": [
+    0.06,
+    0.08,
+    0.1,
+    0.12
+  ],
+  "blueprintTables": [
+    "7dtc:chests/lock_blueprint_low",
+    "7dtc:chests/lock_blueprint_low",
+    "7dtc:chests/lock_blueprint_mid",
+    "7dtc:chests/lock_blueprint_high"
+  ]
 }

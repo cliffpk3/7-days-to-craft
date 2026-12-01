@@ -14,3 +14,9 @@
 	#Range: 0 ~ 3600
 	pulseSeconds = 60
 
+#Groups (30/11/2026, temporary until several groups per world): in a world hosted from a game client (LAN/
+#e4mc), everyone counts as the host's group for the radio, the Core and the Interference. Quests stay per player.
+#Dedicated servers keep one group per FTB team.
+[groups]
+	singleGroupHostedWorld = true
+

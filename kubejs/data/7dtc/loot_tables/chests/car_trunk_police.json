@@ -156,11 +156,6 @@
           "weight": 1
         },
         {
-          "type": "minecraft:item",
-          "name": "survival_instinct:bottle_of_water",
-          "weight": 2
-        },
-        {
           "type": "minecraft:empty",
           "weight": 3
         }

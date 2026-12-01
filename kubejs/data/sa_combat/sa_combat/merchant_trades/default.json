@@ -1,5 +1,5 @@
 {
-  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged.",
+  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged. 30/11/2026: water bottle removed; cans, bottles, screws, mechanical component and gun parts added; special offer per visit in skill-bridge (config/7dtc_merchant_specials.json).",
   "buy": [
     {
       "display_name": "Repair Kit I",
@@ -75,17 +75,6 @@
       },
       "result": {
         "item": "survival_instinct:morphine_syringe",
-        "count": 1
-      }
-    },
-    {
-      "display_name": "Water Bottle",
-      "cost": {
-        "item": "minecraft:gunpowder",
-        "count": 1
-      },
-      "result": {
-        "item": "sa_core:water_bottle",
         "count": 1
       }
     },
@@ -218,6 +207,72 @@
       },
       "result": {
         "item": "scguns:plasma_core",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Tuna Can",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      },
+      "result": {
+        "item": "survival_instinct:tuna_can",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Empty Can",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      },
+      "result": {
+        "item": "sa_core:empty_can",
+        "count": 2
+      }
+    },
+    {
+      "display_name": "Empty Glass Bottle",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 1
+      },
+      "result": {
+        "item": "sa_core:empty_glass_bottle",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Screws",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 2
+      },
+      "result": {
+        "item": "sa_core:screws",
+        "count": 4
+      }
+    },
+    {
+      "display_name": "Mechanical Component",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 5
+      },
+      "result": {
+        "item": "seven_days_salvage:7dtc_mechanical_component",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Gun Parts",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 6
+      },
+      "result": {
+        "item": "scguns:gun_parts",
         "count": 1
       }
     }

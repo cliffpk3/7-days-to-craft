@@ -31,11 +31,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bottle_of_water",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
           "name": "survival_instinct:red_soda",
           "weight": 3
         },

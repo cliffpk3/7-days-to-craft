@@ -1,0 +1,16 @@
+scguns:powder_and_ball
+sa_core:camera
+sa_core:metal_scrap
+seven_days_workbenches:basic_supply_bundle
+sa_core:cellphone
+map_atlases:atlas
+minecraft:filled_map
+minecraft:white_wool
+minecraft:copper_ingot
+scguns:longarm
+wrd:keystrongholdchest_iron
+seven_days_workbenches:7dtc_central_forge
+scguns:standard_copper_round
+minecraft:rotten_flesh
+minecraft:torch
+alexsmobs:maggot

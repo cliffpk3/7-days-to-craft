@@ -13,7 +13,10 @@
       "stockLimit": 0,
       "stockMultiplier": 1.0,
       "cooldownAreas": 6,
-      "cooldownMultiplier": 0.5
+      "cooldownMultiplier": 0.5,
+      "distanceStart": 1000,
+      "distanceFull": 4000,
+      "distanceMaxBonus": 0.5
     },
     {
       "key": "blueprint",
@@ -26,7 +29,12 @@
       "stockLimit": 0,
       "stockMultiplier": 1.0,
       "cooldownAreas": 6,
-      "cooldownMultiplier": 0.5
+      "cooldownMultiplier": 0.5,
+      "distanceStart": 1000,
+      "distanceFull": 4000,
+      "distanceMaxBonus": 0.5,
+      "farTable": "7dtc:chests/lock_blueprint_mid",
+      "farTableFrom": 2000
     },
     {
       "key": "antibiotic",
@@ -69,5 +77,10 @@
   "excludeTables": [
     "seven_days_darkzone:",
     "7dtc:chests/corpse"
-  ]
+  ],
+  "_doc_ammo": "30/11/2026 (usuario): municao por distancia, moderada. Alem de ammoDistanceStart blocos do spawn, pilhas de municao (tag scguns:ammo) crescem ate +ammoMaxBonus (0.5 = +50%) em ammoDistanceFull. Perto do spawn nada muda.",
+  "ammoDistanceStart": 1000,
+  "ammoDistanceFull": 4000,
+  "ammoMaxBonus": 0.5,
+  "_doc_distance": "01/12/2026 (usuario): sorte por distancia na arma e na blueprint. distanceStart/distanceFull/distanceMaxBonus: a chance cresce ate x(1+bonus) longe do spawn; farTable/farTableFrom: a partir dessa distancia a tabela melhor (blueprint: L2 com um pouco de L3)."
 }

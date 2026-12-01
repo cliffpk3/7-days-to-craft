@@ -1,0 +1,41 @@
+{
+  "_doc": "Chaves por abate (30/11/2026). tierN \u003d nivel de ameaca do mob (7dtc_mob_registry.json; Crawler e Screamer \u003d 2). Cada nivel lista chaves da mais rara para a mais comum; a primeira que sair vale (no maximo 1 chave por abate). So mob hostil morto por jogador. keyHunterBonus: aumento relativo com a skill Key Hunter (0.5 \u003d +50%).",
+  "enabled": true,
+  "keyHunterBonus": 0.5,
+  "tier1": [
+    {
+      "key": "wrd:keystrongholdchest_iron",
+      "chance": 0.005
+    }
+  ],
+  "tier2": [
+    {
+      "key": "wrd:keystrongholdchest_gold",
+      "chance": 0.015
+    },
+    {
+      "key": "wrd:keystrongholdchest_iron",
+      "chance": 0.02
+    }
+  ],
+  "tier3": [
+    {
+      "key": "wrd:keystrongholdchest_diamond",
+      "chance": 0.03
+    },
+    {
+      "key": "wrd:keystrongholdchest_gold",
+      "chance": 0.05
+    }
+  ],
+  "tier4": [
+    {
+      "key": "wrd:keystrongholdchest_treasure",
+      "chance": 0.1
+    },
+    {
+      "key": "wrd:keystrongholdchest_diamond",
+      "chance": 1.0
+    }
+  ]
+}

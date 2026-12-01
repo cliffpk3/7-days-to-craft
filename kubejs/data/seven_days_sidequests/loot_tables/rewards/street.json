@@ -132,11 +132,6 @@
           "type": "minecraft:item",
           "name": "survival_instinct:meat_can",
           "weight": 2
-        },
-        {
-          "type": "minecraft:item",
-          "name": "survival_instinct:bottle_of_water",
-          "weight": 3
         }
       ]
     },
@@ -153,6 +148,136 @@
           "weight": 85
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:basic_supply_bundle",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:medium_supply_bundle",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:rare_supply_bundle",
+          "weight": 10
+        }
+      ],
+      "name": "7dtc_side_reward_0"
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.2
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_locks:mimic_cache_2",
+          "weight": 1
+        }
+      ],
+      "name": "7dtc_side_reward_1"
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.06
+        },
+        {
+          "condition": "minecraft:time_check",
+          "value": {
+            "min": 288000
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_locks:mimic_cache_3",
+          "weight": 1
+        }
+      ],
+      "name": "7dtc_side_reward_2"
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.02
+        },
+        {
+          "condition": "minecraft:time_check",
+          "value": {
+            "min": 600000
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_locks:mimic_cache_4",
+          "weight": 1
+        }
+      ],
+      "name": "7dtc_side_reward_3"
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.25
+        },
+        {
+          "condition": "minecraft:time_check",
+          "value": {
+            "min": 240000
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:repair_kit_i",
+          "weight": 1
+        }
+      ],
+      "name": "7dtc_side_reward_4"
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        },
+        {
+          "condition": "minecraft:time_check",
+          "value": {
+            "min": 480000
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:repair_kit_ii",
+          "weight": 1
+        }
+      ],
+      "name": "7dtc_side_reward_5"
     }
   ]
 }

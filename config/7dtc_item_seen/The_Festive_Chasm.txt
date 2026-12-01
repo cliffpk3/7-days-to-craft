@@ -1,0 +1,3 @@
+minecraft:birch_sapling
+survival_instinct:blood_syringe
+minecraft:red_wool

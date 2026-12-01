@@ -2,15 +2,20 @@
 #Range: 20 ~ 72000
 pauseTicks = 3600
 reduceStageItems = ["survival_instinct:antibiotics"]
-pauseItems = ["survival_instinct:adrenaline_syringe", "survival_instinct:morphine_syringe"]
+pauseItems = ["survival_instinct:morphine_syringe"]
 cureItems = ["survival_instinct:blood_syringe"]
 stopZeBleedingItems = ["scguns:enchanted_bandage", "survival_instinct:bandage", "survival_instinct:medkit_bag", "survival_instinct:survival_medkit"]
 #10/11/2026: player effects always show their icon, except effects from these mods (hidden on purpose).
 hiddenEffectIconNamespaces = ["xaerominimap", "xaeroworldmap"]
-#21/11/2026: items that heal traumaHeal health at once and lose every effect the item itself gives.
-traumaItems = ["survival_instinct:adrenaline_injector"]
+#01/12/2026: injectors restore all health; the player stands still for traumaUseTicks while injecting. They lose every effect the item itself gives.
+traumaItems = ["survival_instinct:adrenaline_injector", "survival_instinct:morphine_injector"]
 #Range: 1 ~ 40
 traumaHeal = 12
 #21/11/2026: Regeneration given by a bandage instead of the mod's own: "item=level:seconds" (level 2 = Regeneration II).
 bandageRegeneration = ["survival_instinct:homemade_bandage=2:10", "survival_instinct:bandage=3:10"]
+adrenalineItems = ["survival_instinct:adrenaline_syringe"]
+#Range: 20 ~ 72000
+adrenalineTicks = 2400
+#Range: 1 ~ 1200
+traumaUseTicks = 100
 

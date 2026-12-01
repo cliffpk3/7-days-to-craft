@@ -1,0 +1,8 @@
+minecraft:stone_axe
+minecraft:oak_log
+minecraft:stick
+minecraft:cobblestone
+minecraft:jungle_log
+minecraft:stone_pickaxe
+minecraft:red_wool
+minecraft:oak_planks

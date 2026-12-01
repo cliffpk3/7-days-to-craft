@@ -35,7 +35,9 @@
     "forceToolUsage": false
   },
   "player": {
-    "allowedTags": []
+    "allowedTags": [
+      "7dtc_lumberjack"
+    ]
   },
   "enchantment": {
     "registerEnchant": false,

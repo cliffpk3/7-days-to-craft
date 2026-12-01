@@ -224,20 +224,6 @@
                   }
                 }
               ]
-            },
-            {
-              "type": "minecraft:item",
-              "name": "survival_instinct:bottle_of_water",
-              "functions": [
-                {
-                  "function": "minecraft:set_count",
-                  "count": {
-                    "type": "minecraft:uniform",
-                    "min": 1,
-                    "max": 2
-                  }
-                }
-              ]
             }
           ]
         },
@@ -285,6 +271,16 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:morphine_syringe",
+          "weight": 43
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:adrenaline_syringe",
+          "weight": 43
         }
       ]
     }

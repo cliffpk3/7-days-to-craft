@@ -48,6 +48,18 @@
 			]
 			icon: "minecraft:lightning_rod"
 			id: "7D7C900000000002"
+			rewards: [
+				{
+					id: "7D7C1A0000000301"
+					item: "seven_days_workbenches:medium_supply_bundle"
+					type: "item"
+				}
+				{
+					id: "7D7C1A0000000302"
+					item: "seven_days_locks:mimic_cache_2"
+					type: "item"
+				}
+			]
 			hide_until_deps_complete: true
 			subtitle: "{7dtc:text key:7dtc.quest.main_radio.2.summary}"
 			tasks: [{

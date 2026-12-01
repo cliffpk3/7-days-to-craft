@@ -159,7 +159,7 @@
             "#sa_decor:junk",
             "sa_core:empty_can",
             "sa_core:dented_can",
-            "sa_core:tin_can",
+            "sa_core:empty_can",
             "sa_core:empty_glass_bottle",
             "sa_core:water_bottle_empty",
             "sa_core:dirty_rags",

@@ -10,64 +10,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			subtitle: "{7dtc:text key:7dtc.quest.getting_started.1.summary}"
-			description: ["{7dtc:text key:7dtc.quest.getting_started.1.description.1}"]
-			icon: "minecraft:compass"
-			id: "7D7C110000000001"
-			rewards: [
-				{
-					count: 16
-					id: "7D7C1A0000000001"
-					item: "minecraft:torch"
-					type: "item"
-				}
-				{
-					count: 3
-					id: "7D7C1A0000000006"
-					item: "minecraft:white_wool"
-					type: "item"
-				}
-			]
-			tasks: [{
-				icon: "minecraft:crafting_table"
-				advancement: "seven_days_to_craft:onboarding/crafting_table"
-				criterion: "completed"
-				id: "7D7C1B0000000001"
-				title: "{7dtc.quest.getting_started.1.task_title.1}"
-				type: "advancement"
-			}]
-			title: "{7dtc.quest.getting_started.1.title}"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7D7C110000000001"]
-			subtitle: "{7dtc:text key:7dtc.quest.getting_started.2.summary}"
-			description: ["{7dtc:text key:7dtc.quest.getting_started.2.description.1}"]
-			icon: "minecraft:red_bed"
-			id: "7D7C110000000008"
-			rewards: [
-				{
-					count: 2
-					id: "7D7C1A0000000002"
-					item: "minecraft:bread"
-					type: "item"
-				}
-			]
-			tasks: [{
-				icon: "minecraft:red_bed"
-				advancement: "seven_days_to_craft:onboarding/any_bed"
-				criterion: "completed"
-				id: "7D7C1B0000000009"
-				title: "{7dtc.quest.getting_started.2.task_title.1}"
-				type: "advancement"
-			}]
-			title: "{7dtc.quest.getting_started.2.title}"
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7D7C110000000008"]
 			subtitle: "{7dtc:text key:7dtc.quest.getting_started.3.summary}"
 			description: [
 				"{7dtc:text key:7dtc.quest.getting_started.3.description.1}"
@@ -78,24 +20,28 @@
 			id: "7D7C110000000003"
 			rewards: [
 				{
+					auto: "enabled"
 					id: "7D7C1A0000000030"
 					item: "seven_days_workbenches:basic_supply_bundle"
 					type: "item"
 				}
 				{
 					count: 2
+					auto: "enabled"
 					id: "7D7C1A0000000034"
 					item: "sa_core:camera"
 					type: "item"
 				}
 				{
 					count: 2
+					auto: "enabled"
 					id: "7D7C1A0000000035"
 					item: "sa_core:cellphone"
 					type: "item"
 				}
 				{
 					count: 3
+					auto: "enabled"
 					id: "7D7C1A0000000032"
 					item: "minecraft:copper_ingot"
 					type: "item"
@@ -170,6 +116,15 @@
 					id: "7D7C1A0000000005"
 					item: "seven_days_locks:training_cache"
 					type: "item"
+				}
+				{
+					command: "/7dtcmap starter"
+					elevate_perms: true
+					icon: "minecraft:filled_map"
+					id: "7D7C1A0000000201"
+					silent: true
+					title: "Local Map"
+					type: "command"
 				}
 			]
 			tasks: [{

@@ -204,15 +204,6 @@
           }
         },
         {
-          "item": "sa_core:water_bottle",
-          "weight": 7,
-          "chance": 0.54,
-          "count": {
-            "min": 1,
-            "max": 2
-          }
-        },
-        {
           "matches": [
             "#sa_decor:alcoholic_drinks",
             "sa_combat:beer",

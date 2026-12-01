@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/blunderbuss"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/defender_pistol"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/doublet"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/flintlock_pistol"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/handcannon"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/longarm"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/makeshift_rifle"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/musket"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/pax"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_firearm/scrapper"
+        }
+      ]
+    }
+  ]
+}

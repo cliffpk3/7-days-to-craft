@@ -77,15 +77,6 @@
           }
         },
         {
-          "item": "sa_core:water_bottle",
-          "weight": 10,
-          "chance": 1,
-          "count": {
-            "min": 1,
-            "max": 3
-          }
-        },
-        {
           "matches": [
             "#sa_decor:drinks",
             "sa_core:water_bottle",

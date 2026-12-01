@@ -1,0 +1,140 @@
+{
+  "_doc": "Trades 7DTC (30/11/2026). currency: item que substitui a esmeralda em todos os trades de aldeoes e do mercador ambulante (inclusive de outros mods). ratio: quantas unidades da moeda por esmeralda (minimo 1, maximo uma pilha). Lido ao iniciar o jogo.",
+  "enabled": true,
+  "currency": "minecraft:gunpowder",
+  "ratio": 1.0,
+  "alsoReplace": [],
+  "_doc_distance": "Parte 2 (30/11/2026): nivel maximo de oferta do aldeao pela distancia do spawn: levelByDistance \u003d [ate distanceBands[0], ate distanceBands[1], alem]. Ex.: 2 \u003d Novato e Aprendiz. Ofertas acima do nivel liberado nao aparecem.",
+  "distanceBands": [
+    1000,
+    3000
+  ],
+  "levelByDistance": [
+    2,
+    4,
+    5
+  ],
+  "_doc_extra": "Ofertas do contexto 7DTC por profissao: profession (id), level (1-5), item, count, cost (moeda), maxUses, xp, minDistance.",
+  "extra": [
+    {
+      "profession": "minecraft:cleric",
+      "item": "survival_instinct:bandage",
+      "level": 1,
+      "count": 2,
+      "cost": 3,
+      "maxUses": 8,
+      "xp": 2,
+      "minDistance": 0
+    },
+    {
+      "profession": "minecraft:cleric",
+      "item": "survival_instinct:antibiotics",
+      "level": 3,
+      "count": 1,
+      "cost": 8,
+      "maxUses": 3,
+      "xp": 10,
+      "minDistance": 1000
+    },
+    {
+      "profession": "minecraft:cleric",
+      "item": "survival_instinct:morphine_syringe",
+      "level": 4,
+      "count": 1,
+      "cost": 12,
+      "maxUses": 2,
+      "xp": 15,
+      "minDistance": 1000
+    },
+    {
+      "profession": "minecraft:armorer",
+      "item": "sa_combat:repair_kit_i",
+      "level": 3,
+      "count": 1,
+      "cost": 6,
+      "maxUses": 3,
+      "xp": 10,
+      "minDistance": 1000
+    },
+    {
+      "profession": "minecraft:weaponsmith",
+      "item": "scguns:compact_copper_round",
+      "level": 1,
+      "count": 4,
+      "cost": 4,
+      "maxUses": 6,
+      "xp": 2,
+      "minDistance": 0
+    },
+    {
+      "profession": "minecraft:weaponsmith",
+      "item": "divine_weaponry:iron_katana",
+      "level": 3,
+      "count": 1,
+      "cost": 14,
+      "maxUses": 2,
+      "xp": 10,
+      "minDistance": 1000
+    },
+    {
+      "profession": "minecraft:weaponsmith",
+      "item": "scguns:grenade",
+      "level": 5,
+      "count": 1,
+      "cost": 20,
+      "maxUses": 2,
+      "xp": 20,
+      "minDistance": 3000
+    },
+    {
+      "profession": "minecraft:cartographer",
+      "item": "map_atlases:atlas",
+      "level": 1,
+      "count": 1,
+      "cost": 8,
+      "maxUses": 2,
+      "xp": 5,
+      "minDistance": 0
+    },
+    {
+      "profession": "minecraft:toolsmith",
+      "item": "sa_core:duct_tape",
+      "level": 2,
+      "count": 2,
+      "cost": 3,
+      "maxUses": 8,
+      "xp": 5,
+      "minDistance": 0
+    },
+    {
+      "profession": "minecraft:farmer",
+      "item": "survival_instinct:bean_can",
+      "level": 1,
+      "count": 1,
+      "cost": 2,
+      "maxUses": 6,
+      "xp": 2,
+      "minDistance": 0
+    },
+    {
+      "profession": "minecraft:butcher",
+      "item": "survival_instinct:meat_can",
+      "level": 1,
+      "count": 1,
+      "cost": 3,
+      "maxUses": 6,
+      "xp": 2,
+      "minDistance": 0
+    },
+    {
+      "profession": "minecraft:librarian",
+      "item": "seven_days_salvage:7dtc_mechanical_component",
+      "level": 4,
+      "count": 2,
+      "cost": 8,
+      "maxUses": 4,
+      "xp": 15,
+      "minDistance": 1000
+    }
+  ]
+}

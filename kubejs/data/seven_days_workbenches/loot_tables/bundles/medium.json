@@ -332,6 +332,16 @@
           "type": "minecraft:item",
           "name": "survival_instinct:medkit_bag",
           "weight": 66
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:adrenaline_injector",
+          "weight": 66
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:morphine_injector",
+          "weight": 66
         }
       ]
     }

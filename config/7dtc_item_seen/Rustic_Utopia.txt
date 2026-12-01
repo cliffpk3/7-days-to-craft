@@ -1,0 +1,7 @@
+minecraft:stone_axe
+minecraft:oak_log
+minecraft:stick
+minecraft:torch
+minecraft:cobblestone
+minecraft:stone_pickaxe
+minecraft:oak_planks
