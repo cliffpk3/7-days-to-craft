@@ -427,7 +427,7 @@
   },
   "7dtc_engineering_2_salvager": {
     "title": "Salvager",
-    "description": "+25% de materiais marcados como primários no desmonte.\nFunciona ao confirmar o desmonte na Central Forge.\nCusto: 2 pontos. Requer Reparo eficiente.\nArredonda para baixo por material. A prévia atual mostra a base sem o bônus; outros materiais não recebem esse adicional.",
+    "description": "+25% de materiais marcados como primários no desmonte.\nFunciona ao confirmar o desmonte na Workbench.\nCusto: 2 pontos. Requer Reparo eficiente.\nArredonda para baixo por material. A prévia atual mostra a base sem o bônus; outros materiais não recebem esse adicional.",
     "icon": {
       "type": "item",
       "data": {
@@ -457,7 +457,7 @@
   },
   "7dtc_engineering_3_mastersalvager": {
     "title": "Master Salvager",
-    "description": "Eleva de 25% para 50% o bônus de materiais marcados como primários no desmonte.\nFunciona ao confirmar o desmonte na Central Forge.\nCusto: 3 pontos. Requer Salvager; a sequência anterior custa 5 pontos.\nSubstitui o bônus de 25%, sem somá-lo. Arredonda para baixo por material. A prévia atual não inclui o bônus. Não ocupa escolha de estilo.",
+    "description": "Eleva de 25% para 50% o bônus de materiais marcados como primários no desmonte.\nFunciona ao confirmar o desmonte na Workbench.\nCusto: 3 pontos. Requer Salvager; a sequência anterior custa 5 pontos.\nSubstitui o bônus de 25%, sem somá-lo. Arredonda para baixo por material. A prévia atual não inclui o bônus. Não ocupa escolha de estilo.",
     "icon": {
       "type": "item",
       "data": {

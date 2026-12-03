@@ -23,7 +23,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:baseball_bat_sword",
+          "name": "sa_combat:baseball_bat",
           "weight": 80,
           "functions": [
             {
@@ -70,7 +70,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:machete",
+          "name": "sa_combat:iron_machete",
           "weight": 100,
           "functions": [
             {

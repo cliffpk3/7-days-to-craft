@@ -149,7 +149,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:baseball_bat_sword",
+          "name": "sa_combat:baseball_bat",
           "weight": 160,
           "functions": [
             {
@@ -163,7 +163,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:hunt_knife",
+          "name": "sa_combat:hunting_knife",
           "weight": 200,
           "functions": [
             {
@@ -433,7 +433,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:kitchen_knife",
+          "name": "sa_combat:kitchen_knife",
           "weight": 160,
           "functions": [
             {
@@ -475,7 +475,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:pipe_wrench_mace",
+          "name": "sa_combat:pipe",
           "weight": 40,
           "functions": [
             {

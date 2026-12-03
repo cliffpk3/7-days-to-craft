@@ -239,14 +239,16 @@
           }
         },
         {
-          "item": "survival_instinct:kitchen_knife",
           "weight": 5,
           "chance": 0.24,
           "count": {
             "min": 1,
             "max": 1
           },
-          "nbt": "{Damage:0}"
+          "nbt": "{Damage:0}",
+          "matches": [
+            "sa_combat:kitchen_knife"
+          ]
         },
         {
           "item": "zombie_extreme:cleaver",

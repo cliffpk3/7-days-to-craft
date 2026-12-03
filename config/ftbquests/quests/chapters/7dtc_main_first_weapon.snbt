@@ -37,7 +37,7 @@
 			id: "7D7CA11000000001"
 			tasks: [
 				{
-					icon: "scguns:longarm"
+					icon: "scguns:flintlock_pistol"
 					id: "7D7CA12000000001"
 					advancement: "7dtc:main/first_firearm"
 					criterion: ""

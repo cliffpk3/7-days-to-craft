@@ -49,7 +49,7 @@
       "weight": 2
     },
     {
-      "item": "survival_instinct:machete",
+      "item": "sa_combat:iron_machete",
       "weight": 2
     },
     {
@@ -57,7 +57,7 @@
       "weight": 2
     },
     {
-      "item": "survival_instinct:police_baton_mace",
+      "item": "sa_combat:police_baton",
       "weight": 2
     },
     {
@@ -115,15 +115,15 @@
       "weight": 2
     },
     {
-      "item": "survival_instinct:hunt_knife",
+      "item": "sa_combat:hunting_knife",
       "weight": 2
     },
     {
-      "item": "survival_instinct:fire_axe",
+      "item": "sa_combat:fire_axe",
       "weight": 2
     },
     {
-      "item": "survival_instinct:tactical_knife",
+      "item": "sa_combat:combat_knife",
       "weight": 1
     }
   ],

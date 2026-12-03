@@ -1,8 +1,1 @@
-JEIEvents.hideItems(event => {
-  event.hide([
-    'quark:ancient_chest',
-    'quark:acacia_chest',
-    'quark:prismarine_chest',
-    'quark:nether_brick_chest'
-  ])
-})
+// 02/12/2026 (user): Quark variant chests visible again in JEI (craftable normal chests).

@@ -187,15 +187,16 @@
         },
         {
           "matches": [
-            "#sa_decor:utility_tools",
             "sa_core:duct_tape",
             "sa_core:glue",
             "sa_core:can_opener",
             "sa_core:pliers",
+            "sa_combat:black_tactical_vest",
             "sa_core:matchbox",
-            "sa_core:scissor",
-            "sa_core:saw",
-            "sa_core:mortar_and_pestle",
+            "sa_combat:firefighter_boots",
+            "sa_combat:firefighter_helmet",
+            "sa_combat:firefighter_pants",
+            "sa_combat:flashlight",
             "sa_combat:repair_kit_i",
             "minecraft:flint_and_steel",
             "minecraft:shears"

@@ -128,7 +128,22 @@
     "zombie_extreme:fireaxe": "weapon",
     "survival_instinct:hunt_knife": "weapon",
     "survival_instinct:fire_axe": "weapon",
-    "survival_instinct:tactical_knife": "weapon"
+    "survival_instinct:tactical_knife": "weapon",
+    "sa_combat:knuckle_punch": "weapon",
+    "sa_combat:scrap_knife": "weapon",
+    "sa_combat:kitchen_knife": "weapon",
+    "sa_combat:baseball_bat": "weapon",
+    "sa_combat:nailed_plank": "weapon",
+    "sa_combat:iron_machete": "weapon",
+    "sa_combat:police_baton": "weapon",
+    "sa_combat:pipe": "weapon",
+    "sa_combat:pipe_wrench": "weapon",
+    "sa_combat:hunting_knife": "weapon",
+    "sa_combat:combat_knife": "weapon",
+    "sa_combat:ice_axe": "weapon",
+    "sa_combat:fire_axe": "weapon",
+    "sa_combat:police_shield": "weapon",
+    "sa_combat:stop_sign": "weapon"
   },
   "rareItems": [
     "divine_weaponry:amaterasu_shuriken",
@@ -209,7 +224,10 @@
     "survival_instinct:fire_axe",
     "survival_instinct:hunt_knife",
     "survival_instinct:survival_medkit",
-    "survival_instinct:tactical_knife"
+    "survival_instinct:tactical_knife",
+    "sa_combat:fire_axe",
+    "sa_combat:hunting_knife",
+    "sa_combat:combat_knife"
   ],
   "l1WeaponChance": 0.004,
   "l1StoneShare": 0.75

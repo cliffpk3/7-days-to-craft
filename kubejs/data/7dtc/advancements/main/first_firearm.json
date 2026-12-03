@@ -59,6 +59,18 @@
           }
         ]
       }
+    },
+    "longarm": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:longarm"
+            ]
+          }
+        ]
+      }
     }
   },
   "requirements": [
@@ -67,7 +79,8 @@
       "improvised_crossbow",
       "saketini",
       "scrapper",
-      "winnie"
+      "winnie",
+      "longarm"
     ]
   ]
 }

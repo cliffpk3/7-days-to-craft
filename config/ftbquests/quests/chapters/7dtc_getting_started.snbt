@@ -20,12 +20,6 @@
 			id: "7D7C110000000003"
 			rewards: [
 				{
-					auto: "enabled"
-					id: "7D7C1A0000000030"
-					item: "seven_days_workbenches:basic_supply_bundle"
-					type: "item"
-				}
-				{
 					count: 2
 					auto: "enabled"
 					id: "7D7C1A0000000034"

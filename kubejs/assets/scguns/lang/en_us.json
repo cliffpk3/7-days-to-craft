@@ -7,5 +7,8 @@
   "scguns.desc.homemaker": "Lever Action Conversion of the Killer 23. Chambered in advanced rounds with a fitted splitter barrel for increased pellet count.",
   "scguns.desc.trotters": "Long barrel bolt action rifle firing heavy shells with handling not seen in most Piglin design.",
   "scguns.desc.nervepinch": "Railgun firing shattering blaze fuel charges before conscious thought completes. Each impact erupts in flames that burn through steel and soul alike.",
-  "item.scguns.heavy_gun_parts": "Advanced Component"
+  "item.scguns.heavy_gun_parts": "Advanced Component",
+  "item.scguns.standard_copper_round": "Standard Copper Round",
+  "item.scguns.unfinished_standard_copper_round": "Unfinished Standard Copper Round",
+  "entity.scguns.standard_copper_round_projectile": "Standard Copper Round"
 }

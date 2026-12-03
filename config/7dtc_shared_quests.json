@@ -1,0 +1,8 @@
+{
+  "_doc": "03/12/2026: quests in these chapters (filename prefix) are shared by all players on the server. excludeQuests: quest ids (hex) that stay individual.",
+  "chapters": [
+    "7dtc_getting_started",
+    "7dtc_main_"
+  ],
+  "excludeQuests": []
+}

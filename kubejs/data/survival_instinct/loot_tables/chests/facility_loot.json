@@ -743,7 +743,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:swat_shield",
+          "name": "sa_combat:police_shield",
           "weight": 22,
           "functions": [
             {
@@ -935,7 +935,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:pipe_wrench_mace",
+          "name": "sa_combat:pipe",
           "weight": 1,
           "functions": [
             {
@@ -982,7 +982,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:wrench_mace",
+          "name": "sa_combat:pipe_wrench",
           "weight": 1,
           "functions": [
             {
@@ -1029,7 +1029,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:screwdriver_rapier",
+          "name": "sa_combat:scrap_knife",
           "weight": 1,
           "functions": [
             {

@@ -205,7 +205,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:american_fist",
+          "name": "sa_combat:knuckle_punch",
           "weight": 20,
           "functions": [
             {
@@ -632,7 +632,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:kitchen_knife",
+          "name": "sa_combat:kitchen_knife",
           "weight": 1,
           "functions": [
             {
@@ -679,7 +679,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:baseball_bat_sword",
+          "name": "sa_combat:baseball_bat",
           "weight": 1,
           "functions": [
             {

@@ -11,36 +11,6 @@
 		{
 			dependencies: ["7D7C900000000011"]
 			description: [
-				"{7dtc:text key:7dtc.quest.main_radio.3.desc}"
-				""
-				"{7dtc:text key:7dtc.quest.main_radio.3.rules}"
-			]
-			icon: "seven_days_radio:7dtc_field_radio"
-			id: "7D7C900000000003"
-			hide_until_deps_complete: true
-			tasks: [
-				{
-					id: "7D7C910000000002"
-					item: {
-						Count: 1b
-						id: "seven_days_radio:7dtc_field_radio"
-						tag: {
-							7dtcCoreEstablished: 1b
-						}
-					}
-					match_nbt: true
-					title: "{7dtc.quest.main_radio.1.task_place}"
-					type: "item"
-				}
-			]
-			subtitle: "{7dtc:text key:7dtc.quest.main_radio.3.summary}"
-			title: "{7dtc.quest.main_radio.3.title}"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7D7C900000000003"]
-			description: [
 				"{7dtc:text key:7dtc.quest.main_radio.locate.desc}"
 				"{7dtc:antenna}"
 			]
@@ -57,7 +27,7 @@
 				type: "advancement"
 			}]
 			title: "{7dtc.quest.main_radio.locate.title}"
-			x: 2.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -92,7 +62,7 @@
 				type: "advancement"
 			}]
 			title: "{7dtc.quest.main_radio.2.title}"
-			x: 4.0d
+			x: 2.0d
 			y: 0.0d
 		}
 	]

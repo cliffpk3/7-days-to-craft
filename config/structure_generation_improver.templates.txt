@@ -1,5 +1,6 @@
 # Structure template files (.nbt) known to this server. Informational only, regenerated at every start.
 # Use these ids in the 'Foundation blacklist' of structure_generation_improver.json.
+7dtc:starter_camp
 abandoned_mcp:kpp
 abandoned_urban:apartments_three
 abandoned_urban:bigrig

@@ -1,0 +1,17 @@
+sa_core:camera
+minecraft:hay_block
+seven_days_workbenches:basic_supply_bundle
+sa_core:cellphone
+minecraft:wheat_seeds
+minecraft:filled_map
+minecraft:copper_ingot
+survival_instinct:electronic_scrap
+sa_core:screws
+minecraft:stripped_acacia_log
+seven_days_locks:training_cache
+minecraft:bread
+sa_core:battery
+wrd:keystrongholdchest_iron
+seven_days_workbenches:7dtc_central_forge
+fracturepoint:polymer_compound
+seven_days_radio:7dtc_field_radio

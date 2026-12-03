@@ -76,7 +76,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:police_baton_mace",
+          "name": "sa_combat:police_baton",
           "weight": 3
         }
       ]

@@ -4,6 +4,31 @@
       "type": "other",
       "name": "unknown:SparkOutput"
     },
+    "time": 1796304623215,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/zqYZBXLAIw"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mazengg7dtc",
+      "uniqueId": "ad8ac6b0-9eaf-3f8d-9666-49280f488382"
+    },
+    "time": 1796266314963,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/ccSHDPmP8J"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
     "time": 1796259736938,
     "type": "Profiler",
     "data": {

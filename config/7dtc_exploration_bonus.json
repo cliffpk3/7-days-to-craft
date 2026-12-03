@@ -76,7 +76,8 @@
   ],
   "excludeTables": [
     "seven_days_darkzone:",
-    "7dtc:chests/corpse"
+    "7dtc:chests/corpse",
+    "7dtc:chests/starter_"
   ],
   "_doc_ammo": "30/11/2026 (usuario): municao por distancia, moderada. Alem de ammoDistanceStart blocos do spawn, pilhas de municao (tag scguns:ammo) crescem ate +ammoMaxBonus (0.5 = +50%) em ammoDistanceFull. Perto do spawn nada muda.",
   "ammoDistanceStart": 1000,

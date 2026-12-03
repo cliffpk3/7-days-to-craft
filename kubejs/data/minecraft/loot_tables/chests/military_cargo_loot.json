@@ -737,7 +737,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:hand_axe",
+          "name": "sa_combat:ice_axe",
           "weight": 1,
           "functions": [
             {
@@ -784,7 +784,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:police_baton_mace",
+          "name": "sa_combat:police_baton",
           "weight": 1,
           "functions": [
             {
@@ -831,7 +831,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:pipe_wrench_mace",
+          "name": "sa_combat:pipe",
           "weight": 1,
           "functions": [
             {

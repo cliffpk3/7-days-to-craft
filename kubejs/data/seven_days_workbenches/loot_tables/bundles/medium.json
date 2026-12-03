@@ -325,6 +325,10 @@
                 "min": 2,
                 "max": 3
               }
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{7dtc_opened:1b}"
             }
           ]
         },

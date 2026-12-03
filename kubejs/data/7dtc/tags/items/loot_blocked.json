@@ -2,6 +2,10 @@
   "replace": false,
   "values": [
     {
+      "id": "cgm:workbench",
+      "required": false
+    },
+    {
       "id": "iron_repair_kits:copper_repair_kit",
       "required": false
     },
@@ -11,6 +15,10 @@
     },
     {
       "id": "iron_repair_kits:iron_repair_kit",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:workbench",
       "required": false
     },
     {
@@ -63,10 +71,6 @@
     },
     {
       "id": "sa_combat:barbell",
-      "required": false
-    },
-    {
-      "id": "sa_combat:baseball_bat",
       "required": false
     },
     {
@@ -154,10 +158,6 @@
       "required": false
     },
     {
-      "id": "sa_combat:combat_knife",
-      "required": false
-    },
-    {
       "id": "sa_combat:compound_bow_blueprint",
       "required": false
     },
@@ -211,10 +211,6 @@
     },
     {
       "id": "sa_combat:electric_guitar",
-      "required": false
-    },
-    {
-      "id": "sa_combat:fire_axe",
       "required": false
     },
     {
@@ -310,15 +306,7 @@
       "required": false
     },
     {
-      "id": "sa_combat:hunting_knife",
-      "required": false
-    },
-    {
       "id": "sa_combat:hunting_knife_blueprint",
-      "required": false
-    },
-    {
-      "id": "sa_combat:ice_axe",
       "required": false
     },
     {
@@ -346,10 +334,6 @@
       "required": false
     },
     {
-      "id": "sa_combat:iron_machete",
-      "required": false
-    },
-    {
       "id": "sa_combat:katana",
       "required": false
     },
@@ -362,15 +346,7 @@
       "required": false
     },
     {
-      "id": "sa_combat:kitchen_knife",
-      "required": false
-    },
-    {
       "id": "sa_combat:kitchen_knife_spear",
-      "required": false
-    },
-    {
-      "id": "sa_combat:knuckle_punch",
       "required": false
     },
     {
@@ -470,10 +446,6 @@
       "required": false
     },
     {
-      "id": "sa_combat:nailed_plank",
-      "required": false
-    },
-    {
       "id": "sa_combat:painkiller",
       "required": false
     },
@@ -482,23 +454,11 @@
       "required": false
     },
     {
-      "id": "sa_combat:pipe",
-      "required": false
-    },
-    {
-      "id": "sa_combat:pipe_wrench",
-      "required": false
-    },
-    {
       "id": "sa_combat:plank",
       "required": false
     },
     {
       "id": "sa_combat:plaster",
-      "required": false
-    },
-    {
-      "id": "sa_combat:police_baton",
       "required": false
     },
     {
@@ -515,10 +475,6 @@
     },
     {
       "id": "sa_combat:police_leggings",
-      "required": false
-    },
-    {
-      "id": "sa_combat:police_shield",
       "required": false
     },
     {
@@ -602,10 +558,6 @@
       "required": false
     },
     {
-      "id": "sa_combat:scrap_knife",
-      "required": false
-    },
-    {
       "id": "sa_combat:scrap_knife_spear",
       "required": false
     },
@@ -659,10 +611,6 @@
     },
     {
       "id": "sa_combat:stim_shot",
-      "required": false
-    },
-    {
-      "id": "sa_combat:stop_sign",
       "required": false
     },
     {
@@ -763,6 +711,130 @@
     },
     {
       "id": "sa_combat:yellow_herb",
+      "required": false
+    },
+    {
+      "id": "sa_core:bolt_cutter",
+      "required": false
+    },
+    {
+      "id": "sa_core:claw_hammer",
+      "required": false
+    },
+    {
+      "id": "sa_core:crowbar",
+      "required": false
+    },
+    {
+      "id": "sa_core:metal_saw",
+      "required": false
+    },
+    {
+      "id": "sa_core:mortar_and_pestle",
+      "required": false
+    },
+    {
+      "id": "sa_core:saw",
+      "required": false
+    },
+    {
+      "id": "sa_core:scissor",
+      "required": false
+    },
+    {
+      "id": "sa_core:screwdrive",
+      "required": false
+    },
+    {
+      "id": "sa_core:wrench",
+      "required": false
+    },
+    {
+      "id": "sa_decor:decor_workbench",
+      "required": false
+    },
+    {
+      "id": "scguns:bomb_lance",
+      "required": false
+    },
+    {
+      "id": "scguns:winnie_millend",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:american_fist",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:b_aseball_bat_with_nails_sword",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:baseball_bat_sword",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:fire_axe",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:greataxe_stop_sign",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:hand_axe",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:hunt_knife",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:kitchen_knife",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:machete",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:pipe_wrench_mace",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:police_baton_mace",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:screwdriver_rapier",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:sickle",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:swat_shield",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:tactical_knife",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:wrench_mace",
+      "required": false
+    },
+    {
+      "id": "tacz:workbench_a",
+      "required": false
+    },
+    {
+      "id": "tacz:workbench_b",
+      "required": false
+    },
+    {
+      "id": "tacz:workbench_c",
       "required": false
     },
     {
@@ -1059,35 +1131,6 @@
     },
     {
       "id": "zombie_extreme:wooden_chair",
-      "required": false
-    },
-    "scguns:bomb_lance",
-    {
-      "id": "cgm:workbench",
-      "required": false
-    },
-    {
-      "id": "refurbished_furniture:workbench",
-      "required": false
-    },
-    {
-      "id": "sa_decor:decor_workbench",
-      "required": false
-    },
-    {
-      "id": "tacz:workbench_a",
-      "required": false
-    },
-    {
-      "id": "tacz:workbench_b",
-      "required": false
-    },
-    {
-      "id": "tacz:workbench_c",
-      "required": false
-    },
-    {
-      "id": "scguns:winnie_millend",
       "required": false
     }
   ]

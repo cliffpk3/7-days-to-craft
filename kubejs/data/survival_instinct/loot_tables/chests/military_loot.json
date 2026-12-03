@@ -984,7 +984,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:machete",
+          "name": "sa_combat:iron_machete",
           "weight": 1,
           "functions": [
             {
@@ -1031,7 +1031,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tactical_knife",
+          "name": "sa_combat:combat_knife",
           "weight": 1,
           "functions": [
             {

@@ -875,7 +875,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:hand_axe",
+          "name": "sa_combat:ice_axe",
           "weight": 1,
           "functions": [
             {
@@ -922,7 +922,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:pipe_wrench_mace",
+          "name": "sa_combat:pipe",
           "weight": 1,
           "functions": [
             {
@@ -968,51 +968,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:claw_hammer",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 0,
-                "max": 1
-              }
-            },
-            {
-              "function": "minecraft:set_damage",
-              "damage": 0.9,
-              "add": false,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.5
-                }
-              ]
-            },
-            {
-              "function": "minecraft:set_damage",
-              "damage": 0.8,
-              "add": false,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.33333
-                }
-              ]
-            },
-            {
-              "function": "minecraft:set_damage",
-              "damage": 0.7,
-              "add": false,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.25
-                }
-              ]
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
@@ -1063,7 +1020,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:screwdriver_rapier",
+          "name": "sa_combat:scrap_knife",
           "weight": 1,
           "functions": [
             {
@@ -1110,7 +1067,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:wrench_mace",
+          "name": "sa_combat:pipe_wrench",
           "weight": 1,
           "functions": [
             {
@@ -1156,51 +1113,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:claw_hammer",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 0,
-                "max": 1
-              }
-            },
-            {
-              "function": "minecraft:set_damage",
-              "damage": 0.9,
-              "add": false,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.5
-                }
-              ]
-            },
-            {
-              "function": "minecraft:set_damage",
-              "damage": 0.8,
-              "add": false,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.33333
-                }
-              ]
-            },
-            {
-              "function": "minecraft:set_damage",
-              "damage": 0.7,
-              "add": false,
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.25
-                }
-              ]
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 1
         }
       ]
     },

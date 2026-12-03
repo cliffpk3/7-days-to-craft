@@ -330,20 +330,35 @@
       "entries": [
         {
           "matches": [
-            "#sa_decor:melee_weapons",
-            "zombie_extreme:baseball_bat",
-            "sa_core:crowbar",
-            "survival_instinct:kitchen_knife",
-            "survival_instinct:tactical_knife",
-            "zombie_extreme:cleaver",
-            "sa_core:screwdrive",
-            "sa_core:claw_hammer",
-            "sa_core:wrench",
-            "sa_core:saw",
-            "sa_core:metal_saw",
-            "sa_core:bolt_cutter",
+            "sa_combat:black_tactical_vest",
+            "sa_combat:aluminum_baseball_bat",
+            "sa_combat:firefighter_boots",
+            "sa_combat:firefighter_helmet",
+            "sa_combat:firefighter_pants",
+            "sa_combat:hazmat_boots",
+            "sa_combat:hazmat_chestplate",
+            "sa_combat:cleaver",
+            "sa_combat:hazmat_helmet",
+            "sa_combat:hazmat_leggings",
+            "sa_combat:improvised_hazmat_boots",
+            "sa_combat:improvised_hazmat_helmet",
+            "sa_combat:improvised_hazmat_pants",
+            "sa_combat:police_boots",
+            "sa_combat:police_chestplate",
+            "sa_combat:golf_stick",
+            "sa_combat:police_helmet",
+            "sa_combat:rake",
+            "sa_combat:rolling_pin",
+            "sa_combat:plank",
+            "sa_combat:police_leggings",
+            "sa_combat:wooden_spear",
             "minecraft:iron_axe",
-            "minecraft:iron_sword"
+            "minecraft:iron_sword",
+            "zombie_extreme:baseball_bat",
+            "sa_combat:kitchen_knife",
+            "sa_combat:combat_knife",
+            "zombie_extreme:cleaver",
+            "sa_combat:police_vest"
           ],
           "weight": 4,
           "chance": 0.14,
@@ -364,14 +379,16 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "survival_instinct:kitchen_knife",
           "weight": 3,
           "chance": 0.1,
           "count": {
             "min": 1,
             "max": 1
           },
-          "nbt": "{Damage:0}"
+          "nbt": "{Damage:0}",
+          "matches": [
+            "sa_combat:kitchen_knife"
+          ]
         }
       ]
     }

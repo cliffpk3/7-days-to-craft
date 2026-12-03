@@ -1,0 +1,8 @@
+minecraft:hay_block
+minecraft:bread
+minecraft:wheat
+minecraft:chest
+minecraft:wheat_seeds
+minecraft:dirt
+minecraft:allium
+minecraft:red_wool

@@ -75,6 +75,22 @@
           ]
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:powder_and_ball",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 16
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo."
 }

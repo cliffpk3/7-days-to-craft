@@ -3139,7 +3139,7 @@
       "item": "sa_combat:improvised_crossbow",
       "unlock": "individual_blueprint",
       "blueprint": "item/sa_combat:improvised_crossbow",
-      "source": "blueprint_group:firearms_l2",
+      "source": "blueprint_group:firearms_l1",
       "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
     },
     {

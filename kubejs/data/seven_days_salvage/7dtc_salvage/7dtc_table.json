@@ -3099,6 +3099,101 @@
       "outputs": {
         "seven_days_salvage:7dtc_chemical": 1
       }
+    },
+    {
+      "item": "sa_combat:baseball_bat",
+      "outputs": {
+        "minecraft:oak_planks": 1
+      }
+    },
+    {
+      "item": "sa_combat:combat_knife",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:fire_axe",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:hunting_knife",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:ice_axe",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:iron_machete",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:kitchen_knife",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:knuckle_punch",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
+    },
+    {
+      "item": "sa_combat:nailed_plank",
+      "outputs": {
+        "sa_core:screws": 2
+      }
+    },
+    {
+      "item": "sa_combat:pipe",
+      "outputs": {
+        "sa_core:metal_scrap": 2,
+        "seven_days_salvage:7dtc_mechanical_component": 1
+      }
+    },
+    {
+      "item": "sa_combat:pipe_wrench",
+      "outputs": {
+        "sa_core:metal_scrap": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1
+      }
+    },
+    {
+      "item": "sa_combat:police_baton",
+      "outputs": {
+        "fracturepoint:polymer_compound": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "sa_combat:police_shield",
+      "outputs": {
+        "sa_core:metal_scrap": 2,
+        "fracturepoint:polymer_compound": 2
+      }
+    },
+    {
+      "item": "sa_combat:scrap_knife",
+      "outputs": {
+        "sa_core:metal_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "sa_combat:stop_sign",
+      "outputs": {
+        "sa_core:metal_scrap": 2
+      }
     }
   ]
 }

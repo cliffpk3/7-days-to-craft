@@ -1,8 +1,2 @@
-ServerEvents.recipes(event => {
-  [
-    'quark:ancient_chest',
-    'quark:acacia_chest',
-    'quark:prismarine_chest',
-    'quark:nether_brick_chest'
-  ].forEach(item => event.remove({ output: item }))
-})
+// 02/12/2026 (user): Quark variant chest recipes restored (ancient, acacia, prismarine, nether brick).
+// A crafted and placed tier chest is a normal storage chest: SevenDaysLocks.onReservedChestPlaced marks it opened/rolled.

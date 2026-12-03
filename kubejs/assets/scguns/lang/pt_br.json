@@ -1,3 +1,6 @@
 {
-  "item.scguns.heavy_gun_parts": "Advanced Component"
+  "item.scguns.heavy_gun_parts": "Advanced Component",
+  "item.scguns.standard_copper_round": "Standard Copper Round",
+  "item.scguns.unfinished_standard_copper_round": "Unfinished Standard Copper Round",
+  "entity.scguns.standard_copper_round_projectile": "Standard Copper Round"
 }

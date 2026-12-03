@@ -75,6 +75,22 @@
           ]
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:improvised_bolt",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 16
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo."
 }

@@ -90,6 +90,22 @@
           ]
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:compact_copper_round",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo."
 }

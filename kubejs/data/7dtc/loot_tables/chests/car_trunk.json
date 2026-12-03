@@ -210,23 +210,22 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "sa_core:claw_hammer",
+          "type": "minecraft:empty",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:kitchen_knife",
+          "name": "sa_combat:kitchen_knife",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:hunt_knife",
+          "name": "sa_combat:hunting_knife",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:hand_axe",
+          "name": "sa_combat:ice_axe",
           "weight": 1
         },
         {
@@ -277,13 +276,11 @@
       ],
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "sa_core:crowbar",
+          "type": "minecraft:empty",
           "weight": 6
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:wrench",
+          "type": "minecraft:empty",
           "weight": 8
         },
         {
@@ -292,8 +289,7 @@
           "weight": 8
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:screwdrive",
+          "type": "minecraft:empty",
           "weight": 8
         },
         {
