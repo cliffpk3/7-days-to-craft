@@ -1,0 +1,84 @@
+{
+  "_doc": "Oferta especial do mercador (30/11/2026). Por visita: specialChance de 1 oferta especial; exceptionalChance (por faixa de distancia do spawn: <1000, 1000-3000, >3000) de 1 oferta excepcional no lugar dela. Cada oferta: name, item OU table (tabela de loot sorteada na visita), count, cost (polvora), minDistance. Vende 1 vez.",
+  "currency": "minecraft:gunpowder",
+  "specialChance": 0.33,
+  "exceptionalChance": [
+    0.05,
+    0.08,
+    0.12
+  ],
+  "special": [
+    {
+      "name": "Firearm",
+      "table": "7dtc:chests/bonus_firearm",
+      "count": 1,
+      "cost": 28,
+      "minDistance": 0
+    },
+    {
+      "name": "Blueprint",
+      "table": "7dtc:chests/lock_blueprint_mid",
+      "count": 1,
+      "cost": 22,
+      "minDistance": 0
+    },
+    {
+      "name": "Rare artifact",
+      "table": "7dtc:chests/starter_artifact",
+      "count": 1,
+      "cost": 30,
+      "minDistance": 0
+    },
+    {
+      "name": "Mimic's Treasure",
+      "item": "seven_days_locks:mimic_cache_2",
+      "count": 1,
+      "cost": 16,
+      "minDistance": 0
+    },
+    {
+      "name": "Blood Syringe",
+      "item": "survival_instinct:blood_syringe",
+      "count": 1,
+      "cost": 30,
+      "minDistance": 1000
+    }
+  ],
+  "exceptional": [
+    {
+      "name": "Advanced blueprint",
+      "table": "7dtc:chests/lock_blueprint_high",
+      "count": 1,
+      "cost": 40,
+      "minDistance": 0
+    },
+    {
+      "name": "Diamond key",
+      "item": "wrd:keystrongholdchest_diamond",
+      "count": 1,
+      "cost": 40,
+      "minDistance": 0
+    },
+    {
+      "name": "Mimic's Treasure",
+      "item": "seven_days_locks:mimic_cache_3",
+      "count": 1,
+      "cost": 36,
+      "minDistance": 1000
+    },
+    {
+      "name": "Survival Medkit",
+      "item": "survival_instinct:survival_medkit",
+      "count": 1,
+      "cost": 45,
+      "minDistance": 1000
+    },
+    {
+      "name": "Crystal Heart",
+      "item": "artifacts:crystal_heart",
+      "count": 1,
+      "cost": 55,
+      "minDistance": 3000
+    }
+  ]
+}

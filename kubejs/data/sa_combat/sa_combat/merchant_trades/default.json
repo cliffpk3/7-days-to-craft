@@ -1,5 +1,5 @@
 {
-  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged. 30/11/2026: water bottle removed; cans, bottles, screws, mechanical component and gun parts added; special offer per visit in skill-bridge (config/7dtc_merchant_specials.json).",
+  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged. 30/11/2026: water bottle removed; cans, bottles, screws, mechanical component and gun parts added; special offer per visit in skill-bridge (config/7dtc_merchant_specials.json). 03/12/2026 (user): Level 1-4 keys for sale (6/14/24/40 GP; 3 and 4 gated by Central level).",
   "buy": [
     {
       "display_name": "Repair Kit I",
@@ -273,6 +273,50 @@
       },
       "result": {
         "item": "scguns:gun_parts",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Iron Level 1 Key",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 6
+      },
+      "result": {
+        "item": "wrd:keystrongholdchest_iron",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Golden Level 2 Key",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 14
+      },
+      "result": {
+        "item": "wrd:keystrongholdchest_gold",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Diamond Level 3 Key (Central N2)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 24
+      },
+      "result": {
+        "item": "wrd:keystrongholdchest_diamond",
+        "count": 1
+      }
+    },
+    {
+      "display_name": "Treasure Level 4 Key (Central N3)",
+      "cost": {
+        "item": "minecraft:gunpowder",
+        "count": 40
+      },
+      "result": {
+        "item": "wrd:keystrongholdchest_treasure",
         "count": 1
       }
     }
