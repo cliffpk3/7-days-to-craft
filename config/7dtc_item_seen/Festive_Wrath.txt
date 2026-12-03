@@ -1,0 +1,5 @@
+sa_core:camera
+seven_days_workbenches:7dtc_central_forge
+seven_days_workbenches:basic_supply_bundle
+sa_core:cellphone
+minecraft:copper_ingot

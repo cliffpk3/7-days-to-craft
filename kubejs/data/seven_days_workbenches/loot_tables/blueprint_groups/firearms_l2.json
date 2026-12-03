@@ -473,17 +473,6 @@
           "functions": [
             {
               "function": "minecraft:set_nbt",
-              "tag": "{\"UnlockId\": \"item/scguns:saketini\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "seven_days_workbenches:blueprint",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
               "tag": "{\"UnlockId\": \"item/scguns:saketini_ironport\"}"
             }
           ]
@@ -628,39 +617,6 @@
             {
               "function": "minecraft:set_nbt",
               "tag": "{\"UnlockId\": \"item/scguns:whistler\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "seven_days_workbenches:blueprint",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{\"UnlockId\": \"item/scguns:winnie\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "seven_days_workbenches:blueprint",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{\"UnlockId\": \"item/scguns:winnie_millend\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "seven_days_workbenches:blueprint",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{\"UnlockId\": \"item/sa_combat:improvised_crossbow\"}"
             }
           ]
         },

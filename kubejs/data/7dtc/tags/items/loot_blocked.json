@@ -1061,6 +1061,34 @@
       "id": "zombie_extreme:wooden_chair",
       "required": false
     },
-    "scguns:bomb_lance"
+    "scguns:bomb_lance",
+    {
+      "id": "cgm:workbench",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:workbench",
+      "required": false
+    },
+    {
+      "id": "sa_decor:decor_workbench",
+      "required": false
+    },
+    {
+      "id": "tacz:workbench_a",
+      "required": false
+    },
+    {
+      "id": "tacz:workbench_b",
+      "required": false
+    },
+    {
+      "id": "tacz:workbench_c",
+      "required": false
+    },
+    {
+      "id": "scguns:winnie_millend",
+      "required": false
+    }
   ]
 }

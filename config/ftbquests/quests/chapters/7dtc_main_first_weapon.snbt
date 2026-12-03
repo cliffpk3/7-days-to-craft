@@ -9,24 +9,44 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["7D7C900000000011"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_first_weapon.install.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_first_weapon.install.desc}"]
+			icon: "seven_days_workbenches:blueprint"
+			id: "7D7CA11000000010"
+			tasks: [
+				{
+					icon: "seven_days_workbenches:blueprint"
+					id: "7D7CA12000000010"
+					advancement: "7dtc:main/blueprint_learned"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_first_weapon.install.task}"
+				}
+			]
+			title: "{7dtc.quest.main_first_weapon.install.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
 			hide_until_deps_complete: true
-			dependencies: ["7D7C900000000003"]
+			dependencies: ["7D7CA11000000010"]
 			subtitle: "{7dtc:text key:7dtc.quest.main_first_weapon.1.summary}"
 			description: ["{7dtc:text key:7dtc.quest.main_first_weapon.1.description.1}"]
 			icon: "minecraft:iron_sword"
 			id: "7D7CA11000000001"
 			tasks: [
 				{
-					icon: "minecraft:iron_sword"
+					icon: "scguns:longarm"
 					id: "7D7CA12000000001"
-					advancement: "7dtc:main/craft_weapons"
-					criterion: "completed"
+					advancement: "7dtc:main/first_firearm"
+					criterion: ""
 					type: "advancement"
 					title: "{7dtc.quest.main_first_weapon.1.task_title.1}"
 				}
 			]
 			title: "{7dtc.quest.main_first_weapon.1.title}"
-			x: 0.0d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -47,7 +67,7 @@
 				}
 			]
 			title: "{7dtc.quest.main_first_weapon.2.title}"
-			x: 2.0d
+			x: 4.0d
 			y: 0.0d
 		}
 		{
@@ -75,7 +95,7 @@
 				}
 			]
 			title: "{7dtc.quest.main_first_weapon.3.title}"
-			x: 4.0d
+			x: 6.0d
 			y: 0.0d
 		}
 	]

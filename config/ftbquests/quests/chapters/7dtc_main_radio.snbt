@@ -9,7 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["7D7C900000000001"]
+			dependencies: ["7D7C900000000011"]
 			description: [
 				"{7dtc:text key:7dtc.quest.main_radio.3.desc}"
 				""
@@ -41,8 +41,29 @@
 		{
 			dependencies: ["7D7C900000000003"]
 			description: [
-				"{7dtc:text key:7dtc.quest.main_radio.2.desc}"
+				"{7dtc:text key:7dtc.quest.main_radio.locate.desc}"
 				"{7dtc:antenna}"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:compass"
+			id: "7D7C900000000004"
+			subtitle: "{7dtc:text key:7dtc.quest.main_radio.locate.summary}"
+			tasks: [{
+				advancement: "seven_days_radio:locate_tower"
+				criterion: ""
+				icon: "minecraft:compass"
+				id: "7D7C910000000004"
+				title: "{7dtc.quest.main_radio.locate.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.main_radio.locate.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C900000000004"]
+			description: [
+				"{7dtc:text key:7dtc.quest.main_radio.2.desc}"
 				""
 				"{7dtc:text key:7dtc.quest.main_radio.2.lore}"
 			]
@@ -71,7 +92,7 @@
 				type: "advancement"
 			}]
 			title: "{7dtc.quest.main_radio.2.title}"
-			x: 2.0d
+			x: 4.0d
 			y: 0.0d
 		}
 	]

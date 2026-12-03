@@ -29,10 +29,10 @@
       "item": "seven_days_workbenches:elite_mechanism",
       "uses": {
         "pt_br": [
-          "Melhora a Central Workshop para o nível 2"
+          "Melhora a Workbench para o nível 2"
         ],
         "en_us": [
-          "Upgrades the Central Workshop to level 2"
+          "Upgrades the Workbench to level 2"
         ]
       }
     },
@@ -40,10 +40,10 @@
       "item": "seven_days_workbenches:boss_core",
       "uses": {
         "pt_br": [
-          "Melhora a Central Workshop para o nível 3"
+          "Melhora a Workbench para o nível 3"
         ],
         "en_us": [
-          "Upgrades the Central Workshop to level 3"
+          "Upgrades the Workbench to level 3"
         ]
       }
     },

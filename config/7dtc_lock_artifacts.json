@@ -10,8 +10,7 @@
     "2": {
       "chance": 0.65,
       "weights": {
-        "uncommon": 40,
-        "rare": 60
+        "rare": 1
       }
     },
     "3": {

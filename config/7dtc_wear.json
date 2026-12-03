@@ -1,5 +1,5 @@
 {
-  "_doc": "Desgaste 7DTC (29/11/2026; ferramentas fora em 30/11). deathLoss: fracao da durabilidade maxima perdida ao morrer. Armas brancas, armas de fogo, armaduras e escudos nunca somem: ficam quebrados ate o Repair Kit. Ferramentas (picareta, machado, pa, enxada) quebram como no vanilla; a morte deixa no minimo 1 ponto. artifactDeathLoss: pontos de integridade (0-100) que os artefatos perdem ao morrer; artifactMinutesPerPoint: minutos equipado para perder 1 ponto (0 = nunca). keepBrokenExtra: ids ou namespaces (\"mod:\") que tambem ficam quebrados em vez de sumir; exclude: ids fora da regra. backpacks: ids cujo conteudo tambem sofre o desgaste da morte. weaponNamespaces: mods de armas brancas cujas armas sao ferramentas (ex.: battleaxe). toolWarnUses: aviso quando restarem tantos usos (0 = desligado).",
+  "_doc": "Desgaste 7DTC (29/11/2026; ferramentas fora em 30/11). deathLoss: fracao da durabilidade maxima perdida ao morrer. Armas brancas, armas de fogo, armaduras e escudos nunca somem: ficam quebrados ate o Repair Kit. Ferramentas (picareta, machado, pa, enxada) quebram como no vanilla; a morte deixa no minimo 1 ponto. artifactDeathLoss: pontos de integridade (0-100) que os artefatos perdem ao morrer; artifactMinutesPerPoint: minutos equipado para perder 1 ponto (0 = nunca). keepBrokenExtra: ids ou namespaces (\"mod:\") que tambem ficam quebrados em vez de sumir; exclude: ids fora da regra. backpacks: ids cujo conteudo tambem sofre o desgaste da morte. weaponNamespaces: mods de armas brancas cujas armas sao ferramentas (ex.: battleaxe). toolWarnUses: aviso quando restarem tantos usos (0 = desligado). meleeDeathLoss (02/12/2026): fracao perdida ao morrer pelas armas brancas (0 = nenhuma; armas de fogo, armaduras e escudos seguem deathLoss). toolDeathLoss (02/12/2026): idem para ferramentas (0 = nenhuma).",
   "deathLoss": 0.25,
   "artifactDeathLoss": 25,
   "artifactMinutesPerPoint": 5,
@@ -16,5 +16,7 @@
   "weaponNamespaces": [
     "divine_weaponry"
   ],
-  "toolWarnUses": 5
+  "toolWarnUses": 5,
+  "meleeDeathLoss": 0.0,
+  "toolDeathLoss": 0.0
 }

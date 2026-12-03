@@ -1,0 +1,73 @@
+{
+  "criteria": {
+    "flintlock_pistol": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:flintlock_pistol"
+            ]
+          }
+        ]
+      }
+    },
+    "improvised_crossbow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "sa_combat:improvised_crossbow"
+            ]
+          }
+        ]
+      }
+    },
+    "saketini": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:saketini"
+            ]
+          }
+        ]
+      }
+    },
+    "scrapper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:scrapper"
+            ]
+          }
+        ]
+      }
+    },
+    "winnie": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:winnie"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "flintlock_pistol",
+      "improvised_crossbow",
+      "saketini",
+      "scrapper",
+      "winnie"
+    ]
+  ]
+}

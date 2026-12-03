@@ -104,6 +104,28 @@
 			]
 			icon: "seven_days_radio:7dtc_field_radio"
 			id: "7D7C900000000001"
+			tasks: [{
+				advancement: "seven_days_radio:field_radio"
+				criterion: ""
+				icon: "seven_days_radio:7dtc_field_radio"
+				id: "7D7C910000000001"
+				title: "{7dtc.quest.main_radio.1.task_build}"
+				type: "advancement"
+			}]
+			subtitle: "{7dtc:text key:7dtc.quest.main_radio.1.summary}"
+			title: "{7dtc.quest.main_radio.1.title}"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7C900000000001"]
+			description: [
+				"{7dtc:text key:7dtc.quest.getting_started.radio_on.desc}"
+				""
+				"{7dtc:text key:7dtc.quest.main_radio.1.interference}"
+			]
+			icon: "seven_days_radio:7dtc_field_radio"
+			id: "7D7C900000000011"
 			rewards: [
 				{
 					count: 1
@@ -128,16 +150,16 @@
 				}
 			]
 			tasks: [{
-				advancement: "seven_days_radio:field_radio"
+				advancement: "seven_days_radio:field_radio_on"
 				criterion: ""
 				icon: "seven_days_radio:7dtc_field_radio"
-				id: "7D7C910000000001"
-				title: "{7dtc.quest.main_radio.1.task_build}"
+				id: "7D7C910000000011"
+				title: "{7dtc.quest.getting_started.radio_on.task}"
 				type: "advancement"
 			}]
-			subtitle: "{7dtc:text key:7dtc.quest.main_radio.1.summary}"
-			title: "{7dtc.quest.main_radio.1.title}"
-			x: 8.0d
+			subtitle: "{7dtc:text key:7dtc.quest.getting_started.radio_on.summary}"
+			title: "{7dtc.quest.getting_started.radio_on.title}"
+			x: 10.0d
 			y: 0.0d
 		}
 	]

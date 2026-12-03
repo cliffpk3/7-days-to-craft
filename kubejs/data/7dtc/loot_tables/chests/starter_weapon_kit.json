@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_weapon_kit/flintlock_pistol",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_weapon_kit/improvised_crossbow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_weapon_kit/saketini",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_weapon_kit/scrapper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/starter_weapon_kit/winnie",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

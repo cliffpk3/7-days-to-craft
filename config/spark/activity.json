@@ -4,6 +4,42 @@
       "type": "other",
       "name": "unknown:SparkOutput"
     },
+    "time": 1796259736938,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/vHNZ6KHV6z"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
+    "time": 1796254151749,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/DGTaXVG82J"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
+    "time": 1796241550555,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/8aLcBzrWA2"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "unknown:SparkOutput"
+    },
     "time": 1796140720863,
     "type": "Profiler",
     "data": {

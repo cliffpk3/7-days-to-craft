@@ -1158,7 +1158,6 @@
       "item": "divine_weaponry:diamond_battleaxe",
       "outputs": {
         "minecraft:diamond": 2,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -1166,22 +1165,19 @@
       "item": "divine_weaponry:diamond_cutlass",
       "outputs": {
         "minecraft:diamond": 1,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
     {
       "item": "divine_weaponry:diamond_dagger",
       "outputs": {
-        "sa_core:duct_tape": 1,
-        "sa_core:screws": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
       "item": "divine_weaponry:diamond_glaive",
       "outputs": {
         "minecraft:diamond": 1,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -1189,7 +1185,6 @@
       "item": "divine_weaponry:diamond_hammer",
       "outputs": {
         "minecraft:diamond": 2,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -1197,7 +1192,6 @@
       "item": "divine_weaponry:diamond_katana",
       "outputs": {
         "minecraft:diamond": 1,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -1205,7 +1199,6 @@
       "item": "divine_weaponry:diamond_longsword",
       "outputs": {
         "minecraft:diamond": 2,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -1213,7 +1206,6 @@
       "item": "divine_weaponry:diamond_rapier",
       "outputs": {
         "minecraft:diamond": 1,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -1221,29 +1213,25 @@
       "item": "divine_weaponry:diamond_scythe",
       "outputs": {
         "minecraft:diamond": 2,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
     {
       "item": "divine_weaponry:diamond_shuriken",
       "outputs": {
-        "minecraft:diamond": 2,
-        "sa_core:screws": 1
+        "minecraft:diamond": 2
       }
     },
     {
       "item": "divine_weaponry:diamond_sickle",
       "outputs": {
-        "minecraft:diamond": 1,
-        "sa_core:screws": 1
+        "minecraft:diamond": 1
       }
     },
     {
       "item": "divine_weaponry:diamond_spear",
       "outputs": {
         "minecraft:diamond": 1,
-        "sa_core:duct_tape": 1,
         "sa_core:screws": 1
       }
     },
@@ -2898,16 +2886,6 @@
         "scguns:firing_unit": 1,
         "scguns:gun_parts": 1,
         "scguns:gun_barrel": 1,
-        "minecraft:oak_planks": 1,
-        "sa_core:screws": 1
-      }
-    },
-    {
-      "item": "scguns:winnie_millend",
-      "outputs": {
-        "scguns:gun_barrel": 1,
-        "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
         "minecraft:oak_planks": 1,
         "sa_core:screws": 1
       }

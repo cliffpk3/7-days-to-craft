@@ -66,7 +66,19 @@
     "scguns:light_stock": "uncommon",
     "scguns:light_grip": "rare",
     "scguns:plasma_core": "epic",
-    "seven_days_radio:7dtc_field_radio": "unique"
+    "seven_days_radio:7dtc_field_radio": "unique",
+    "divine_weaponry:stone_battleaxe": "common",
+    "divine_weaponry:stone_cutlass": "common",
+    "divine_weaponry:stone_dagger": "common",
+    "divine_weaponry:stone_glaive": "common",
+    "divine_weaponry:stone_hammer": "common",
+    "divine_weaponry:stone_katana": "common",
+    "divine_weaponry:stone_longsword": "common",
+    "divine_weaponry:stone_rapier": "common",
+    "divine_weaponry:stone_scythe": "common",
+    "divine_weaponry:stone_shuriken": "common",
+    "divine_weaponry:stone_sickle": "common",
+    "divine_weaponry:stone_spear": "common"
   },
   "_comment_salvage_20261115": "Salvage slice 2: loot-only items that salvage into components are at least as rare as the best component they give.",
   "_comment24": "24/11/2026: items used in recipes/loot that had no rarity (sa_core materials and tools, Central Forge, ...), found by a scan of workbench-recipes + SA Decor crate profiles against overrides/tags/bench outputs."

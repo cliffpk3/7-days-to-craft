@@ -125,7 +125,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_battleaxe",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_battleaxe",
@@ -135,7 +135,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_cutlass",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_cutlass",
@@ -145,7 +145,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_dagger",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_dagger",
@@ -155,7 +155,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_glaive",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_glaive",
@@ -165,7 +165,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_hammer",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_hammer",
@@ -175,7 +175,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_katana",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_katana",
@@ -185,7 +185,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_longsword",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_longsword",
@@ -195,7 +195,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_rapier",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_rapier",
@@ -205,7 +205,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_scythe",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_scythe",
@@ -215,7 +215,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_shuriken",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_shuriken",
@@ -225,7 +225,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_sickle",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_sickle",
@@ -235,7 +235,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 2,
+      "level": 1,
       "item": "divine_weaponry:iron_spear",
       "unlock": "individual_blueprint",
       "blueprint": "item/divine_weaponry:iron_spear",
@@ -245,7 +245,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_battleaxe",
       "unlock": "default",
       "blueprint": "",
@@ -255,7 +255,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_cutlass",
       "unlock": "default",
       "blueprint": "",
@@ -265,7 +265,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_dagger",
       "unlock": "default",
       "blueprint": "",
@@ -275,7 +275,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_glaive",
       "unlock": "default",
       "blueprint": "",
@@ -285,7 +285,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_hammer",
       "unlock": "default",
       "blueprint": "",
@@ -295,7 +295,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_katana",
       "unlock": "default",
       "blueprint": "",
@@ -305,7 +305,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_longsword",
       "unlock": "default",
       "blueprint": "",
@@ -315,7 +315,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_rapier",
       "unlock": "default",
       "blueprint": "",
@@ -325,7 +325,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_scythe",
       "unlock": "default",
       "blueprint": "",
@@ -335,7 +335,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_shuriken",
       "unlock": "default",
       "blueprint": "",
@@ -345,7 +345,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_sickle",
       "unlock": "default",
       "blueprint": "",
@@ -355,7 +355,7 @@
     {
       "bench": "weapons",
       "tab": "melee",
-      "level": 3,
+      "level": 2,
       "item": "divine_weaponry:diamond_spear",
       "unlock": "default",
       "blueprint": "",
@@ -487,20 +487,20 @@
       "tab": "firearms",
       "level": 1,
       "item": "scguns:flintlock_pistol",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "surface_or_city_t1",
-      "note": "Antique Blueprint firearms have no blueprint gate; level follows ammo and damage."
+      "unlock": "individual_blueprint",
+      "blueprint": "item/scguns:flintlock_pistol",
+      "source": "blueprint_group:firearms_l1",
+      "note": "02/12/2026 (user): uncommon, unlocked by blueprint."
     },
     {
       "bench": "weapons",
       "tab": "firearms",
       "level": 1,
       "item": "scguns:longarm",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "surface_or_city_t1",
-      "note": "Antique Blueprint firearms have no blueprint gate; level follows ammo and damage."
+      "unlock": "individual_blueprint",
+      "blueprint": "item/scguns:longarm",
+      "source": "blueprint_group:firearms_l1",
+      "note": "02/12/2026: blueprint N1 (plano unificado); antes sem bloqueio."
     },
     {
       "bench": "weapons",
@@ -509,18 +509,18 @@
       "item": "scguns:musket",
       "unlock": "default",
       "blueprint": "",
-      "source": "surface_or_city_t1",
-      "note": "Antique Blueprint firearms have no blueprint gate; level follows ammo and damage."
+      "source": "default",
+      "note": "02/12/2026 (user): standard level 1 firearm, no blueprint."
     },
     {
       "bench": "weapons",
       "tab": "firearms",
       "level": 1,
       "item": "scguns:scrapper",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "surface_or_city_t1",
-      "note": "Antique Blueprint firearms have no blueprint gate; level follows ammo and damage."
+      "unlock": "individual_blueprint",
+      "blueprint": "item/scguns:scrapper",
+      "source": "blueprint_group:firearms_l1",
+      "note": "02/12/2026: blueprint N1 (plano unificado); antes sem bloqueio."
     },
     {
       "bench": "weapons",
@@ -725,7 +725,7 @@
     {
       "bench": "weapons",
       "tab": "attachments",
-      "level": 2,
+      "level": 1,
       "item": "scguns:medium_scope",
       "unlock": "individual_blueprint",
       "blueprint": "attachment_medium_scope",
@@ -735,7 +735,7 @@
     {
       "bench": "weapons",
       "tab": "attachments",
-      "level": 2,
+      "level": 1,
       "item": "scguns:extended_barrel",
       "unlock": "individual_blueprint",
       "blueprint": "attachment_extended_barrel",
@@ -2475,7 +2475,7 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 2,
+      "level": 1,
       "item": "scguns:saketini",
       "unlock": "individual_blueprint",
       "blueprint": "item/scguns:saketini",
@@ -2795,20 +2795,10 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 2,
+      "level": 1,
       "item": "scguns:winnie",
       "unlock": "individual_blueprint",
       "blueprint": "item/scguns:winnie",
-      "source": "scorched_frontier",
-      "note": "8/11/2026: converted from the Scorched gun bench recipe."
-    },
-    {
-      "bench": "weapons",
-      "tab": "firearms",
-      "level": 2,
-      "item": "scguns:winnie_millend",
-      "unlock": "individual_blueprint",
-      "blueprint": "item/scguns:winnie_millend",
       "source": "scorched_frontier",
       "note": "8/11/2026: converted from the Scorched gun bench recipe."
     },
@@ -3205,7 +3195,7 @@
     {
       "bench": "ordnance",
       "tab": "explosives",
-      "level": 2,
+      "level": 1,
       "item": "sa_combat:pipe_bomb",
       "unlock": "individual_blueprint",
       "blueprint": "item/sa_combat:pipe_bomb",
@@ -3215,7 +3205,7 @@
     {
       "bench": "ordnance",
       "tab": "explosives",
-      "level": 2,
+      "level": 1,
       "item": "sa_combat:nail_bomb",
       "unlock": "individual_blueprint",
       "blueprint": "item/sa_combat:nail_bomb",

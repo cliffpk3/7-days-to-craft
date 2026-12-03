@@ -25,7 +25,13 @@
     "doomsday_decoration:remains_9": "seven_days_corpses:7dtc_corpse_back",
     "doomsday_decoration:remains_99": "seven_days_corpses:7dtc_corpse_back",
     "doomsday_decoration:remains_999": "seven_days_corpses:7dtc_corpse_back",
-    "survival_instinct:barricade": "sa_decor:barricade[stage=4]"
+    "survival_instinct:barricade": "sa_decor:barricade[stage=4]",
+    "cgm:workbench": "seven_days_workbenches:7dtc_central_forge",
+    "refurbished_furniture:workbench": "minecraft:air",
+    "sa_decor:decor_workbench": "minecraft:air",
+    "tacz:workbench_a": "minecraft:air",
+    "tacz:workbench_b": "minecraft:air",
+    "tacz:workbench_c": "minecraft:air"
   },
   "corpseLootTable": "7dtc:chests/corpse"
 }

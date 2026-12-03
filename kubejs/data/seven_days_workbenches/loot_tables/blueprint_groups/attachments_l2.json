@@ -5,28 +5,11 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "seven_days_workbenches:blueprint",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{\"UnlockId\": \"attachment_medium_scope\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "seven_days_workbenches:blueprint",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{\"UnlockId\": \"attachment_extended_barrel\"}"
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:blueprint_groups/attachments_l1"
         }
       ]
     }
-  ]
+  ],
+  "_comment": "02/12/2026: conteudo movido para o nivel 1 (plano unificado); mantido como apelido para os consumidores antigos."
 }

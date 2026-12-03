@@ -3,8 +3,8 @@
     "icon": {
       "item": "seven_days_workbenches:7dtc_central_forge"
     },
-    "title": "Central Forge",
-    "description": "Obtain the Central Forge.",
+    "title": "Workbench",
+    "description": "Obtain the Workbench.",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": true
