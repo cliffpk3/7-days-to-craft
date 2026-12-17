@@ -1,0 +1,7 @@
+{
+  "headExplosion": true,
+  "headMaxTier": 2,
+  "boltSevering": true,
+  "boltMaxTier": 1,
+  "boltTrauma": 0.8
+}

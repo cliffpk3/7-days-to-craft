@@ -1,0 +1,33 @@
+{
+  "enabled": true,
+  "hits": 2,
+  "windowTicks": 60,
+  "cooldownTicks": 900,
+  "durationTicks": 80,
+  "minTicks": 20,
+  "pressForce": 14.0,
+  "returnPerTick": 1.1,
+  "chance": 0.5,
+  "entities": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:zombie_villager",
+    "seven_days_zombies:7dtc_lingerer",
+    "zombie_extreme:infected",
+    "zombie_extreme:runner",
+    "zombie_extreme:revived"
+  ],
+  "tags": [],
+  "excludedTags": [
+    "7dtc_climber",
+    "7dtc_crawler",
+    "7dtc_breaker",
+    "7dtc_hollow",
+    "7dtc_screamer",
+    "7dtc_contagious",
+    "7dtc_toddler_crawler",
+    "7dtc_horde_boss",
+    "7dtc_elite",
+    "7dtc_boss"
+  ]
+}

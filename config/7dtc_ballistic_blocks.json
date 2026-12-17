@@ -1,0 +1,58 @@
+{
+  "_doc": "17/12/2026. Block life = 10 x hardness x factor (dirt 4, planks 12, stone 24, bricks 32, iron block 80). Glass falls to any bullet. Ammo not listed only breaks glass. maxHardness: stone 1.5, planks and bricks 2, deepslate 3, iron block 5. No drops. /reload applies.",
+  "enabled": true,
+  "healSeconds": 15,
+  "lifePerHardness": 10.0,
+  "woodFactor": 0.6,
+  "earthFactor": 0.8,
+  "stoneFactor": 1.6,
+  "ammo": {
+    "scguns:powder_and_ball": {
+      "force": 0.0,
+      "maxHardness": 0.0
+    },
+    "scguns:compact_copper_round": {
+      "force": 2.0,
+      "maxHardness": 2.0
+    },
+    "scguns:standard_copper_round": {
+      "force": 3.0,
+      "maxHardness": 2.0
+    },
+    "scguns:shotgun_shell": {
+      "force": 5.0,
+      "maxHardness": 2.0
+    },
+    "scguns:compact_advanced_round": {
+      "force": 4.5,
+      "maxHardness": 3.5
+    },
+    "scguns:energy_cell": {
+      "force": 5.0,
+      "maxHardness": 3.5
+    },
+    "scguns:advanced_round": {
+      "force": 7.0,
+      "maxHardness": 3.5
+    },
+    "scguns:krahg_round": {
+      "force": 12.0,
+      "maxHardness": 5.0
+    },
+    "scguns:osborne_slug": {
+      "force": 20.0,
+      "maxHardness": 5.0
+    }
+  },
+  "immuneNamespaces": [
+    "sa_decor",
+    "sa_core",
+    "sa_combat",
+    "doomsday_decoration",
+    "survivorsarsenal",
+    "seven_days_*",
+    "waystones",
+    "refurbished_furniture",
+    "ftbquests"
+  ]
+}
