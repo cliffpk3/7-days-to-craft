@@ -97,12 +97,12 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 6
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 1,
           "conditions": [
             {
@@ -123,13 +123,13 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.35
+          "chance": 0.2
         }
       ],
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 20,
           "functions": [
             {
@@ -199,7 +199,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 3,
           "functions": [
             {
@@ -289,7 +289,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 1,
           "conditions": [
             {

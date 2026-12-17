@@ -371,22 +371,11 @@
           "weight": 4
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 1,
-                "max": 4
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 10
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money_bundle",
+          "type": "minecraft:empty",
           "weight": 2
         },
         {

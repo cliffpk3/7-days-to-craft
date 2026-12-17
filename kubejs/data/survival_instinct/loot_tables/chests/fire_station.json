@@ -195,18 +195,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "survival_instinct:thread",
-          "weight": 60,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 0,
-                "max": 2
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 60
         },
         {
           "type": "minecraft:item",

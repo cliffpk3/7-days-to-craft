@@ -37,8 +37,7 @@
           "weight": 10
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money"
+          "type": "minecraft:empty"
         },
         {
           "type": "minecraft:item",

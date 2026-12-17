@@ -139,7 +139,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:sardine_can",
+          "name": "minecraft:cooked_beef",
           "weight": 100,
           "functions": [
             {
@@ -217,7 +217,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:mre",
+          "name": "sa_combat:energy_bar",
           "weight": 20,
           "functions": [
             {

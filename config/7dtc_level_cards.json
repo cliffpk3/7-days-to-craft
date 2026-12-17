@@ -1,0 +1,642 @@
+{
+ "_doc": "7DTC level cards (17/12/2026). Each survivor level = 1 choice of 3. kind: skill (Puffish skill of the survivor category), attribute (amount per rank), key_saver, value (read by code: seven-days-cards Effects, skill-bridge, locks), item (given at once, never refunded). luck: added to the exploration bonus. mark: the card needs this milestone, reached once and kept for ever; \"marks\" = how much each one takes (ranged hits, guns owned, repairs, salvages, animals, keys or locked chests, purchases, loot containers, blocks crouched, fall damage, good effects consumed, life under 30%, fights with an elite or boss, shields owned, corpses searched, car locks forced, barricades built, bottles or cans thrown). A card just unlocked weighs freshBoost times in the next freshOffers offers. when: must be true at the draw: gun (its ammo running low) | infected | damaged (under 25%) | armed (carries a gun) | bow (carries a bow or crossbow) | hurt (half health) | hungry (half food) | cooldown (has a card with one) | group (2+ players online). gap: an item waits this many choices after being offered. steps: total per rank when ranks are not equal. also: more attributes of the same card. tag: player tag other mods read. Items with \"when\" use itemChance, the others idleItemChance. wild: no branch condition, from choice wildChoice. finale: closes the line of \"requires\" (all its ranks), drawn only by finaleChance, in the 2nd card. style: at most styleLimit of these. family: worth only with a weapon of that family in the main hand, offered to who carries one and already hit something with it (mark of the same name), at most one per offer. families: weapons by item id, by default ammo, or otherGuns (every gun left). badge: symbol over the icon (more, fast, time, aim, quiet, heal; drawn by tools/7dtc_card_badges.py). /reload applies.",
+ "rules": {
+  "rarityWeight": {
+   "common": 46,
+   "uncommon": 26,
+   "rare": 22,
+   "epic": 6
+  },
+  "minChoice": {
+   "common": 1,
+   "uncommon": 1,
+   "rare": 3,
+   "epic": 8
+  },
+  "rareBoost": 1.6,
+  "itemChance": 0.5,
+  "epicBranches": 2,
+  "epicBranchCards": 2,
+  "epicPity": 14,
+  "styleLimit": 2,
+  "finaleChance": 0.2,
+  "wildChoice": 5,
+  "idleItemChance": 0.2,
+  "freshBoost": 3,
+  "freshOffers": 2
+ },
+ "marks": {
+  "ranged": 1,
+  "repair": 1,
+  "salvage": 1,
+  "hunt": 5,
+  "key": 1,
+  "trade": 1,
+  "containers": 10,
+  "crouch": 100,
+  "fall": 6,
+  "consume": 1,
+  "lowlife": 1,
+  "elite": 1,
+  "shield": 1,
+  "corpse": 1,
+  "trunk": 1,
+  "barricade": 1,
+  "decoy": 1,
+  "powder": 1,
+  "cartridge": 1,
+  "crossbow": 1
+ },
+ "families": {
+  "powder": {
+   "ammo": [
+    "scguns:powder_and_ball"
+   ]
+  },
+  "crossbow": {
+   "items": [
+    "sa_combat:improvised_crossbow",
+    "sa_combat:tactical_crossbow"
+   ]
+  },
+  "cartridge": {
+   "otherGuns": true
+  }
+ },
+ "cards": [
+  {
+   "id": "stronglegs",
+   "branch": "mobility",
+   "rarity": "common",
+   "icon": "minecraft:rabbit_foot",
+   "kind": "skill",
+   "skill": "7dtc_mobility_1_stronglegs",
+   "badge": "more"
+  },
+  {
+   "id": "silentstep",
+   "branch": "mobility",
+   "rarity": "uncommon",
+   "icon": "minecraft:leather_boots",
+   "kind": "skill",
+   "skill": "7dtc_mobility_1_silentstep",
+   "amount": 0.25,
+   "mark": "crouch",
+   "badge": "quiet"
+  },
+  {
+   "id": "efficientmetabolism",
+   "branch": "mobility",
+   "rarity": "uncommon",
+   "icon": "minecraft:cooked_beef",
+   "kind": "skill",
+   "skill": "7dtc_mobility_1_efficientmetabolism",
+   "badge": "time"
+  },
+  {
+   "id": "reservejump",
+   "branch": "mobility",
+   "rarity": "rare",
+   "icon": "minecraft:slime_ball",
+   "kind": "skill",
+   "skill": "7dtc_mobility_2_reservejump"
+  },
+  {
+   "id": "breakfallreflex",
+   "branch": "mobility",
+   "rarity": "rare",
+   "icon": "minecraft:hay_block",
+   "kind": "skill",
+   "skill": "7dtc_mobility_3_breakfallreflex",
+   "mark": "fall"
+  },
+  {
+   "id": "advancedparkour",
+   "branch": "mobility",
+   "rarity": "epic",
+   "icon": "minecraft:ladder",
+   "kind": "skill",
+   "skill": "7dtc_mobility_2_advancedparkour",
+   "style": true,
+   "wild": true
+  },
+  {
+   "id": "secondwind",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "minecraft:glistering_melon_slice",
+   "kind": "skill",
+   "skill": "7dtc_combat_3_secondwind",
+   "badge": "heal"
+  },
+  {
+   "id": "enduringvitality",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "minecraft:golden_carrot",
+   "kind": "skill",
+   "skill": "7dtc_combat_3_enduringvitality",
+   "badge": "heal"
+  },
+  {
+   "id": "threatsense",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:echo_shard",
+   "kind": "skill",
+   "skill": "7dtc_combat_2_threatsense",
+   "style": true,
+   "wild": true
+  },
+  {
+   "id": "repairefficiency",
+   "branch": "engineering",
+   "rarity": "common",
+   "icon": "minecraft:iron_ingot",
+   "kind": "skill",
+   "skill": "7dtc_engineering_1_repairefficiency",
+   "mark": "repair",
+   "badge": "more"
+  },
+  {
+   "id": "buildersreach",
+   "branch": "engineering",
+   "rarity": "uncommon",
+   "icon": "minecraft:scaffolding",
+   "kind": "skill",
+   "skill": "7dtc_engineering_1_buildersreach",
+   "badge": "more"
+  },
+  {
+   "id": "salvager",
+   "branch": "engineering",
+   "rarity": "rare",
+   "icon": "minecraft:blast_furnace",
+   "kind": "skill",
+   "skill": "7dtc_engineering_2_salvager",
+   "mark": "salvage",
+   "badge": "more"
+  },
+  {
+   "id": "mastersalvager",
+   "branch": "engineering",
+   "rarity": "epic",
+   "icon": "minecraft:smithing_table",
+   "kind": "skill",
+   "skill": "7dtc_engineering_3_mastersalvager",
+   "requires": "salvager",
+   "finale": true
+  },
+  {
+   "id": "scavenger",
+   "branch": "scavenging",
+   "rarity": "uncommon",
+   "icon": "minecraft:chest",
+   "kind": "value",
+   "amount": 0.25,
+   "luck": 0.25,
+   "mark": "containers",
+   "badge": "more"
+  },
+  {
+   "id": "fielddressing",
+   "branch": "scavenging",
+   "rarity": "common",
+   "icon": "minecraft:leather",
+   "kind": "skill",
+   "skill": "7dtc_scavenging_1_fielddressing",
+   "mark": "hunt",
+   "badge": "more"
+  },
+  {
+   "id": "vulturestomach",
+   "branch": "scavenging",
+   "rarity": "rare",
+   "icon": "minecraft:rotten_flesh",
+   "kind": "skill",
+   "skill": "7dtc_scavenging_1_vulturestomach"
+  },
+  {
+   "id": "keyhunter",
+   "branch": "scavenging",
+   "rarity": "rare",
+   "icon": "minecraft:tripwire_hook",
+   "kind": "skill",
+   "skill": "7dtc_scavenging_2_keyhunter",
+   "mark": "key",
+   "badge": "more"
+  },
+  {
+   "id": "oresense",
+   "branch": "scavenging",
+   "rarity": "epic",
+   "icon": "minecraft:amethyst_shard",
+   "kind": "skill",
+   "skill": "7dtc_scavenging_2_oresense",
+   "style": true,
+   "wild": true
+  },
+  {
+   "id": "quick_hands",
+   "branch": "engineering",
+   "rarity": "common",
+   "icon": "minecraft:iron_pickaxe",
+   "kind": "attribute",
+   "attribute": "puffish_attributes:breaking_speed",
+   "amount": 0.1,
+   "operation": "multiply_total",
+   "max": 3,
+   "badge": "fast"
+  },
+  {
+   "id": "heavy_hits",
+   "branch": "combat",
+   "rarity": "common",
+   "icon": "minecraft:stone_axe",
+   "kind": "attribute",
+   "attribute": "puffish_attributes:melee_damage",
+   "amount": 0.05,
+   "operation": "multiply_total",
+   "max": 3,
+   "badge": "more"
+  },
+  {
+   "id": "steady_aim",
+   "branch": "combat",
+   "rarity": "common",
+   "icon": "minecraft:arrow",
+   "kind": "attribute",
+   "attribute": "puffish_attributes:ranged_damage",
+   "amount": 0.04,
+   "operation": "multiply_total",
+   "max": 3,
+   "mark": "ranged",
+   "badge": "aim"
+  },
+  {
+   "id": "thick_skin",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "minecraft:leather_chestplate",
+   "kind": "attribute",
+   "attribute": "minecraft:generic.max_health",
+   "amount": 2,
+   "operation": "addition",
+   "max": 3,
+   "badge": "more"
+  },
+  {
+   "id": "light_feet",
+   "branch": "mobility",
+   "rarity": "common",
+   "icon": "minecraft:feather",
+   "kind": "attribute",
+   "attribute": "puffish_attributes:sprinting_speed",
+   "amount": 0.08,
+   "operation": "multiply_total",
+   "badge": "fast"
+  },
+  {
+   "id": "key_saver",
+   "branch": "scavenging",
+   "rarity": "uncommon",
+   "icon": "minecraft:gold_nugget",
+   "kind": "key_saver",
+   "amount": 0.12,
+   "mark": "key",
+   "max": 2,
+   "badge": "more"
+  },
+  {
+   "id": "reload",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "scguns:light_stock",
+   "kind": "attribute",
+   "amount": 0.15,
+   "attribute": "scguns:reload_speed",
+   "operation": "multiply_total",
+   "mark": "cartridge",
+   "max": 2,
+   "family": "cartridge",
+   "badge": "fast"
+  },
+  {
+   "id": "powderreload",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "scguns:powder_and_ball",
+   "kind": "attribute",
+   "amount": 0.15,
+   "attribute": "scguns:reload_speed",
+   "operation": "multiply_total",
+   "mark": "powder",
+   "max": 2,
+   "family": "powder",
+   "badge": "fast"
+  },
+  {
+   "id": "crossbowreload",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "sa_combat:improvised_crossbow",
+   "kind": "value",
+   "amount": 0.15,
+   "max": 2,
+   "mark": "crossbow",
+   "family": "crossbow",
+   "badge": "fast"
+  },
+  {
+   "id": "clinicaleye",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "minecraft:ender_eye",
+   "kind": "value"
+  },
+  {
+   "id": "barbedheads",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "sa_combat:improvised_bolt",
+   "kind": "value",
+   "steps": [
+    0.1,
+    0.15,
+    0.25
+   ],
+   "max": 3,
+   "when": "bow",
+   "badge": "more"
+  },
+  {
+   "id": "frenzy",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:blaze_powder",
+   "kind": "value",
+   "amount": 0.5,
+   "operation": "addition",
+   "requires": "heavy_hits",
+   "finale": true,
+   "badge": "fast"
+  },
+  {
+   "id": "holster",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:clock",
+   "kind": "value",
+   "requires": "reload",
+   "finale": true
+  },
+  {
+   "id": "cooldown",
+   "branch": "mobility",
+   "rarity": "uncommon",
+   "icon": "minecraft:sugar",
+   "kind": "value",
+   "amount": 0.25,
+   "when": "cooldown",
+   "badge": "fast"
+  },
+  {
+   "id": "nopause",
+   "branch": "mobility",
+   "rarity": "epic",
+   "icon": "minecraft:nether_star",
+   "kind": "value",
+   "requires": "cooldown",
+   "finale": true,
+   "badge": "time"
+  },
+  {
+   "id": "longeffects",
+   "branch": "mobility",
+   "rarity": "uncommon",
+   "icon": "minecraft:honey_bottle",
+   "kind": "value",
+   "amount": 0.3,
+   "mark": "consume",
+   "badge": "time"
+  },
+  {
+   "id": "ironhead",
+   "branch": "mobility",
+   "rarity": "epic",
+   "icon": "minecraft:iron_helmet",
+   "kind": "value",
+   "requires": "longeffects",
+   "finale": true
+  },
+  {
+   "id": "ghost",
+   "branch": "mobility",
+   "rarity": "epic",
+   "icon": "minecraft:white_wool",
+   "kind": "value",
+   "requires": "silentstep",
+   "finale": true,
+   "badge": "quiet"
+  },
+  {
+   "id": "haggler",
+   "branch": "scavenging",
+   "rarity": "uncommon",
+   "icon": "minecraft:emerald",
+   "kind": "value",
+   "amount": 0.2,
+   "mark": "trade"
+  },
+  {
+   "id": "regular",
+   "branch": "scavenging",
+   "rarity": "epic",
+   "icon": "minecraft:writable_book",
+   "kind": "value",
+   "requires": "haggler",
+   "finale": true
+  },
+  {
+   "id": "nose",
+   "branch": "scavenging",
+   "rarity": "epic",
+   "icon": "minecraft:spyglass",
+   "kind": "value",
+   "requires": "scavenger",
+   "finale": true
+  },
+  {
+   "id": "lastbreath",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "minecraft:ghast_tear",
+   "kind": "value",
+   "tag": "7dtc_adrenaline_rush",
+   "mark": "lowlife",
+   "badge": "fast"
+  },
+  {
+   "id": "eliteslayer",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "minecraft:skeleton_skull",
+   "kind": "value",
+   "amount": 0.25,
+   "mark": "elite",
+   "badge": "aim"
+  },
+  {
+   "id": "glass",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "minecraft:tnt",
+   "kind": "attribute",
+   "attribute": "minecraft:generic.max_health",
+   "amount": -4,
+   "operation": "addition",
+   "also": [
+    {
+     "attribute": "puffish_attributes:melee_damage",
+     "amount": 0.2
+    },
+    {
+     "attribute": "puffish_attributes:ranged_damage",
+     "amount": 0.2
+    }
+   ]
+  },
+  {
+   "id": "impactblock",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "minecraft:shield",
+   "kind": "value",
+   "mark": "shield"
+  },
+  {
+   "id": "wellfed",
+   "branch": "mobility",
+   "rarity": "uncommon",
+   "icon": "minecraft:cake",
+   "kind": "value",
+   "amount": 0.1,
+   "badge": "more"
+  },
+  {
+   "id": "heartymeals",
+   "branch": "mobility",
+   "rarity": "uncommon",
+   "icon": "minecraft:cooked_beef",
+   "kind": "value",
+   "amount": 0.1,
+   "badge": "heal"
+  },
+  {
+   "id": "camouflage",
+   "branch": "mobility",
+   "rarity": "rare",
+   "icon": "minecraft:zombie_head",
+   "kind": "value",
+   "tag": "7dtc_camouflage",
+   "mark": "corpse"
+  },
+  {
+   "id": "breakin",
+   "branch": "engineering",
+   "rarity": "uncommon",
+   "icon": "minecraft:chest_minecart",
+   "kind": "value",
+   "amount": 0.5,
+   "mark": "trunk"
+  },
+  {
+   "id": "barricade",
+   "branch": "engineering",
+   "rarity": "uncommon",
+   "icon": "sa_decor:barricade",
+   "kind": "value",
+   "amount": 0.5,
+   "mark": "barricade",
+   "badge": "more"
+  },
+  {
+   "id": "lure",
+   "branch": "scavenging",
+   "rarity": "rare",
+   "icon": "sa_core:empty_glass_bottle",
+   "kind": "value",
+   "mark": "decoy"
+  },
+  {
+   "id": "medic",
+   "branch": "scavenging",
+   "rarity": "rare",
+   "icon": "survival_instinct:bandage",
+   "kind": "value",
+   "when": "group",
+   "badge": "heal"
+  },
+  {
+   "id": "gunpowder",
+   "branch": "item",
+   "rarity": "common",
+   "icon": "minecraft:gunpowder",
+   "kind": "item",
+   "item": "minecraft:gunpowder",
+   "count": 16,
+   "when": "armed"
+  },
+  {
+   "id": "ammo",
+   "branch": "item",
+   "rarity": "common",
+   "icon": "scguns:standard_copper_round",
+   "kind": "item",
+   "item": "scguns:standard_copper_round",
+   "count": 16,
+   "when": "gun"
+  },
+  {
+   "id": "bandages",
+   "branch": "item",
+   "rarity": "common",
+   "icon": "survival_instinct:homemade_bandage",
+   "kind": "item",
+   "item": "survival_instinct:homemade_bandage",
+   "count": 2,
+   "when": "hurt"
+  },
+  {
+   "id": "antibiotics",
+   "branch": "item",
+   "rarity": "uncommon",
+   "icon": "survival_instinct:antibiotics",
+   "kind": "item",
+   "item": "survival_instinct:antibiotics",
+   "count": 1,
+   "when": "infected"
+  },
+  {
+   "id": "repair_kit",
+   "branch": "item",
+   "rarity": "uncommon",
+   "icon": "sa_combat:repair_kit_i",
+   "kind": "item",
+   "item": "sa_combat:repair_kit_i",
+   "count": 1,
+   "when": "damaged",
+   "gap": 6
+  },
+  {
+   "id": "food",
+   "branch": "item",
+   "rarity": "common",
+   "icon": "minecraft:cooked_beef",
+   "kind": "item",
+   "item": "minecraft:cooked_beef",
+   "count": 6,
+   "when": "hungry"
+  }
+ ]
+}

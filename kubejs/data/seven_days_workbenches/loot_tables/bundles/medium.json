@@ -222,7 +222,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -295,7 +295,7 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "survival_instinct:mre",
+              "name": "sa_combat:energy_bar",
               "functions": [
                 {
                   "function": "minecraft:set_count",
@@ -315,7 +315,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:military_can",
+          "name": "minecraft:bread",
           "weight": 150,
           "functions": [
             {

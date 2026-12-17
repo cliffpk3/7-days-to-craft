@@ -1,5 +1,7 @@
 {
   "reinfestation_days": 7,
   "poi_limit": 6,
-  "lore_fragments": 6
+  "lore_fragments": 6,
+  "poi_road_avoid_blocks": 48,
+  "poi_extra_regions": 0
 }

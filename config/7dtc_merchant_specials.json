@@ -12,35 +12,35 @@
       "name": "Firearm",
       "table": "7dtc:chests/bonus_firearm",
       "count": 1,
-      "cost": 28,
+      "cost": 18,
       "minDistance": 0
     },
     {
       "name": "Blueprint",
       "table": "7dtc:chests/lock_blueprint_mid",
       "count": 1,
-      "cost": 22,
+      "cost": 14,
       "minDistance": 0
     },
     {
       "name": "Rare artifact",
       "table": "7dtc:chests/starter_artifact",
       "count": 1,
-      "cost": 30,
+      "cost": 20,
       "minDistance": 0
     },
     {
-      "name": "Mimic's Treasure",
+      "name": "Locked Level 2 Treasure",
       "item": "seven_days_locks:mimic_cache_2",
       "count": 1,
-      "cost": 16,
+      "cost": 11,
       "minDistance": 0
     },
     {
       "name": "Blood Syringe",
       "item": "survival_instinct:blood_syringe",
       "count": 1,
-      "cost": 30,
+      "cost": 16,
       "minDistance": 1000
     }
   ],
@@ -49,35 +49,28 @@
       "name": "Advanced blueprint",
       "table": "7dtc:chests/lock_blueprint_high",
       "count": 1,
-      "cost": 40,
+      "cost": 26,
       "minDistance": 0
     },
     {
       "name": "Diamond key",
       "item": "wrd:keystrongholdchest_diamond",
       "count": 1,
-      "cost": 40,
+      "cost": 14,
       "minDistance": 0
     },
     {
-      "name": "Mimic's Treasure",
+      "name": "Locked Level 3 Treasure",
       "item": "seven_days_locks:mimic_cache_3",
       "count": 1,
-      "cost": 36,
-      "minDistance": 1000
-    },
-    {
-      "name": "Survival Medkit",
-      "item": "survival_instinct:survival_medkit",
-      "count": 1,
-      "cost": 45,
+      "cost": 22,
       "minDistance": 1000
     },
     {
       "name": "Crystal Heart",
       "item": "artifacts:crystal_heart",
       "count": 1,
-      "cost": 55,
+      "cost": 32,
       "minDistance": 3000
     }
   ]

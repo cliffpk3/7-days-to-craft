@@ -1,0 +1,31 @@
+{
+ "_doc": "7DTC roadside structures: relative weight of each one in the draw (16/12/2026). Read when the game starts; only new chunks change. 0 = never. Large ones weigh more because they fit in fewer places; gas stations weigh less because there are five of them.",
+ "weights": {
+  "doomsday_structures:fire_station": 1.0,
+  "doomsday_structures:gas_station": 0.6,
+  "doomsday_structures:shops": 1.6,
+  "survival_instinct:fire_staton": 1.3,
+  "survival_instinct:gas_station": 0.8,
+  "survival_instinct:hardware_store": 1.0,
+  "survival_instinct:military_camp": 2.0,
+  "survival_instinct:mini_market": 1.0,
+  "survival_instinct:pharmacy": 1.0,
+  "survival_instinct:suburban_house": 1.0,
+  "survival_instinct:survivor_camp": 1.0,
+  "survival_instinct:survivor_house": 1.0,
+  "survival_instinct:the_farm": 1.0,
+  "chaoszpack_structures:watch_tower_1": 1.0,
+  "zombie_extreme:build_1": 1.0,
+  "zombie_extreme:caffe": 1.0,
+  "zombie_extreme:gas_station_1": 0.6,
+  "zombie_extreme:modern_house_1": 1.0,
+  "modstructureabandoned:casa_1": 1.0,
+  "modstructureabandoned:casa_2": 1.0,
+  "modstructureabandoned:casadesierto": 1.0,
+  "modstructureabandoned:gasolinera": 3.0,
+  "abandoned_urban:observatory": 1.6,
+  "abandoned_urban:gas_station": 0.6,
+  "abandoned_urban:fire_tower": 1.0,
+  "abandoned_urban:motel": 1.6
+ }
+}

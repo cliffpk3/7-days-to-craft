@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 20,
           "functions": [
             {
@@ -20,7 +20,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cheese_chips",
+          "name": "sa_combat:chips",
           "weight": 20,
           "functions": [
             {
@@ -164,33 +164,12 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money",
-          "weight": 60,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 0,
-                "max": 4
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 60
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 20
         }
       ],
       "conditions": [
@@ -244,7 +223,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:beer",
+          "name": "survival_instinct:wine",
           "weight": 20,
           "functions": [
             {
@@ -283,7 +262,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 20,
           "functions": [
             {
@@ -297,7 +276,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:fruit_can",
+          "name": "minecraft:apple",
           "weight": 20,
           "functions": [
             {
@@ -311,7 +290,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tomato_soup",
+          "name": "minecraft:bread",
           "weight": 20,
           "functions": [
             {
@@ -363,18 +342,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "survival_instinct:thread",
-          "weight": 20,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 0,
-                "max": 4
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 20
         }
       ],
       "conditions": [

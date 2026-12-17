@@ -1,12 +1,12 @@
 {
   "_doc": "Zumbis de estrada (14/11/2026, pedido do usuario: mais pressao nas estradas). Valem a ate 20 blocos de uma estrada de terra/asfalto, fora das cidades. A cada intervalTicks (siteIntervalTicks perto de estruturas de beira de estrada) surge um grupo de groupMin a groupMax zumbis, entre minRadius e maxRadius blocos do jogador, perto da estrada. Limites de zumbis da estrada a ate 64 blocos: dayCap de dia, nightCap a noite, siteCap perto de estruturas. Nada surge se ja houver totalMonsterCap monstros perto. rareChanceDay/Night = chance de cada um ser uma das variantes de rareTypes.",
-  "intervalTicks": 800,
-  "siteIntervalTicks": 500,
+  "intervalTicks": 1140,
+  "siteIntervalTicks": 710,
   "groupMin": 1,
   "groupMax": 2,
-  "dayCap": 4,
-  "nightCap": 6,
-  "siteCap": 6,
+  "dayCap": 3,
+  "nightCap": 4,
+  "siteCap": 4,
   "totalMonsterCap": 18,
   "minRadius": 25,
   "maxRadius": 45,
@@ -19,5 +19,6 @@
   ],
   "_doc_20261114b": "14/11/2026 (usuario: spawn muito recorrente): intervalo de volta a 40 s (25 s perto de estruturas); limites 4 de dia, 6 a noite e 6 perto de estruturas. Grupos de 1 a 2 mantidos.",
   "_doc_20261129": "29/11/2026 (usuario: Swarmer aparecendo perto do spawn): Swarmer fora das variantes da estrada, como ja estava fora do spawn natural (sorteio 8:1).",
-  "_doc_20261114c": "14/11/2026 (usuario): de dia prevalece o zumbi comum; variantes 10% de dia e 25% a noite."
+  "_doc_20261114c": "14/11/2026 (usuario): de dia prevalece o zumbi comum; variantes 10% de dia e 25% a noite.",
+  "_doc_20261203": "03/12/2026 (usuario: zumbis demais na estrada, -30%): intervalo 40 s -> 57 s (25 -> 35,5 s perto de estruturas); limites 4/6/6 -> 3/4/4."
 }

@@ -1,0 +1,210 @@
+{
+  "type": "minecraft:gift",
+  "_comment": "12/12/2026 (user): Quest Bundle (level 1 quests). Pool 1: one guaranteed main reward (uncommon melee, simple attachment, L1 firearm with ammo, uncommon blueprint). Pool 2: 0-2 extras (healing, repair kit, small backpack, or another main). Opened = 1 to 3 items, lottery style. Jackpot (12/12, user): ~10% of the main roll is a rare item (Fire Axe, Stop Sign, Silencer, Reflex Sight, rare blueprint).",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:baseball_bat",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:combat_knife",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:hunting_knife",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:ice_axe",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:iron_machete",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:kitchen_knife",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:knuckle_punch",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:nailed_plank",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:pipe",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:pipe_wrench",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:police_baton",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:scrap_knife",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:medium_scope",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:extended_barrel",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:wooden_stock",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:light_stock",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_flintlock_pistol",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_musket",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_scrapper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_saketini",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/blueprint_l1",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:fire_axe",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:stop_sign",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:silencer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:reflex_sight",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/blueprint_l2",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:bandage",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:antibiotics",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:adrenaline_syringe",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:morphine_syringe",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:medkit_bag",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:repair_kit_i",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:7dtc_small_backpack",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:medium_scope",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:extended_barrel",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/blueprint_l1",
+          "weight": 12
+        }
+      ]
+    }
+  ]
+}

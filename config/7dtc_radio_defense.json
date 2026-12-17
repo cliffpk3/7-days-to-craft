@@ -1,0 +1,28 @@
+{
+  "_doc": "Defesa compartilhada por base; distâncias em blocos e tempos em segundos simulados. Releitura automática a cada segundo. Sem tickets de chunk. Calendário instalado: horda a cada 5 dias; bloqueio conservador de toda a noite. Só zumbis comuns auditados.",
+  "enabled": true,
+  "discoveryChunkRadius": 2,
+  "discoveryChunksPerSecond": 25,
+  "baseMergeRadius": 48,
+  "nearbyRadius": 24,
+  "awayMin": 96,
+  "awayMax": 192,
+  "awaySeconds": 30,
+  "tutorialPrepareSeconds": 15,
+  "returnSeconds": 75,
+  "tutorialSmall": 3,
+  "tutorialLarge": 5,
+  "laterCount": 6,
+  "maxActive": 8,
+  "cooldownDays": 3,
+  "spawnMin": 14,
+  "spawnMax": 19,
+  "spawnAttemptsPerSecond": 24,
+  "hordeEveryDays": 5,
+  "hordeFirstDay": 5,
+  "hordeNightStart": 12000,
+  "hordeNightEnd": 24000,
+  "commonZombies": [
+    "minecraft:zombie"
+  ]
+}

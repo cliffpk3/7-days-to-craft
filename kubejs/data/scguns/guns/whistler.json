@@ -44,10 +44,10 @@
     }
   },
   "projectile": {
-    "alwaysSpread": false,
+    "alwaysSpread": true,
     "recoilAngle": 12.5,
     "recoilKick": 1.5,
-    "spread": 1.0,
+    "spread": 1.25,
     "criticalChance": 0.15,
     "advantage": "scguns:none",
     "damageFalloffStart": 35.0,

@@ -5,7 +5,6 @@
     "sa_core:cellphone",
     "sa_core:camera",
     "sa_core:generator_manual",
-    "sa_core:kevlar",
-    "zombie_extreme:ruby"
+    "sa_core:kevlar"
   ]
 }

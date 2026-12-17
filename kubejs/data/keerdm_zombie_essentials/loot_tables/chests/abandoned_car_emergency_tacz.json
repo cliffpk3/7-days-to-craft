@@ -158,7 +158,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 10,
           "functions": [
             {
@@ -203,7 +203,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 60,
           "functions": [
             {
@@ -375,6 +375,12 @@
             }
           ]
         }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
       ]
     },
     {
@@ -473,6 +479,12 @@
               "tag": "{UnlockId:\"armor_soldier\"}"
             }
           ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
         }
       ]
     },

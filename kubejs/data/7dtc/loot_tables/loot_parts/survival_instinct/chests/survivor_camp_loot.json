@@ -126,7 +126,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 20,
           "functions": [
             {
@@ -140,7 +140,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tomato_soup",
+          "name": "minecraft:bread",
           "weight": 20,
           "functions": [
             {
@@ -179,7 +179,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:sardine_can",
+          "name": "minecraft:cooked_beef",
           "weight": 20,
           "functions": [
             {
@@ -193,7 +193,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cod_can",
+          "name": "minecraft:cooked_beef",
           "weight": 20,
           "functions": [
             {

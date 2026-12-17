@@ -49,7 +49,7 @@
   "projectile": {
     "recoilAngle": 4.7,
     "recoilKick": 2.22,
-    "spread": 1.0,
+    "spread": 3.0,
     "criticalChance": 0.05,
     "knockbackStrength": 0.5,
     "damageFalloffStart": 45.0,
@@ -66,7 +66,8 @@
     "life": 60,
     "size": 0.1,
     "speed": 10.0,
-    "trailLengthMultiplier": 2.0
+    "trailLengthMultiplier": 2.0,
+    "alwaysSpread": true
   },
   "reloads": {
     "emptyMagTimer": 20,

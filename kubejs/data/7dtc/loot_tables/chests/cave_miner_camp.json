@@ -130,7 +130,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 2,
           "functions": [
             {

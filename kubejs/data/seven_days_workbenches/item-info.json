@@ -224,18 +224,11 @@
     {
       "item": "sa_core:nails",
       "uses": {
-        "pt_br": [],
-        "en_us": []
-      }
-    },
-    {
-      "item": "scguns:needle",
-      "uses": {
         "pt_br": [
-          "Munição de armas pneumáticas"
+          "Munição de armas de agulha e ingrediente de seringas; fabricação na Workbench, Ordnance nível 1 (3 Iron Nuggets rendem 6 Nails)."
         ],
         "en_us": [
-          "Air-gun ammunition"
+          "Needle-gun ammunition and syringe ingredient; crafted at Workbench, Ordnance level 1 (3 Iron Nuggets give 6 Nails)."
         ]
       }
     },
@@ -341,8 +334,16 @@
     {
       "item": "minecraft:copper_ingot",
       "uses": {
-        "pt_br": [],
-        "en_us": []
+        "pt_br": [
+          "Munição de cobre: 2 a 3 lingotes rendem 16 balas (aba Munição, N1)",
+          "Repair Kit I: 2 lingotes (aba Utilidades, N1)",
+          "Fonte principal: minério de cobre nas cavernas"
+        ],
+        "en_us": [
+          "Copper ammo: 2 to 3 ingots make 16 rounds (Ordnance tab, L1)",
+          "Repair Kit I: 2 ingots (Utility tab, L1)",
+          "Main source: copper ore in caves"
+        ]
       }
     },
     {
@@ -827,138 +828,6 @@
       }
     },
     {
-      "item": "survival_instinct:bean_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:fruit_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:meat_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:military_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:sardine_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:tuna_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:cod_can",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:tomato_soup",
-      "uses": {
-        "pt_br": [
-          "Refeição pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat meal"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:rice_cookie",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:potato_chips",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:cheese_chips",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
-      "item": "survival_instinct:chocolate_bar",
-      "uses": {
-        "pt_br": [
-          "Lanche pronto para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat snack"
-        ]
-      }
-    },
-    {
       "item": "survival_instinct:bottle_of_water",
       "uses": {
         "pt_br": [
@@ -1066,12 +935,10 @@
       "item": "sa_core:empty_can",
       "uses": {
         "pt_br": [
-          "Arremesso: atrai zumbis a até 20 blocos de onde cair",
-          "Repara Can Alarms"
+          "Arremesso: atrai zumbis a até 20 blocos de onde cair"
         ],
         "en_us": [
-          "Throw: draws zombies within 20 blocks of where it lands",
-          "Repairs Can Alarms"
+          "Throw: draws zombies within 20 blocks of where it lands"
         ]
       }
     },
@@ -1110,8 +977,12 @@
     {
       "item": "fracturepoint:polymer_compound",
       "uses": {
-        "pt_br": [],
-        "en_us": []
+        "pt_br": [
+          "Ingrediente polimero; substitui Plastic Plate."
+        ],
+        "en_us": [
+          "Polymer ingredient; replaces Plastic Plate."
+        ]
       }
     },
     {
@@ -1161,18 +1032,24 @@
     {
       "item": "seven_days_salvage:7dtc_chemical",
       "uses": {
-        "pt_br": [],
-        "en_us": []
+        "pt_br": [
+          "Ingrediente quimico; substitui Glue."
+        ],
+        "en_us": [
+          "Chemical ingredient; replaces Glue."
+        ]
       }
     },
     {
       "item": "seven_days_salvage:7dtc_mechanical_component",
       "uses": {
         "pt_br": [
-          "Repara Bear Traps"
+          "Repara Bear Traps",
+          "Pecas de armas, equipamentos e reparos de Bear Traps. Refine nivel 1: 2 Metal Scrap + 1 Screws."
         ],
         "en_us": [
-          "Repairs Bear Traps"
+          "Repairs Bear Traps",
+          "Weapon parts, equipment and Bear Trap repairs. Refine level 1: 2 Metal Scrap + 1 Screws."
         ]
       }
     },
@@ -1221,39 +1098,6 @@
     },
     {
       "item": "sa_combat:apple_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:barbecue_chips_bag",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:beer",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:berry_juice_box",
       "uses": {
         "pt_br": [
           "Bebida"
@@ -1374,435 +1218,6 @@
       }
     },
     {
-      "item": "sa_combat:candy_package",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:candys",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_beans",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_beans_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_carrots",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_carrots_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_chilli",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_chilli_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corn",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corn_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corned_beef",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_corned_beef_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_dog_food",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_dog_food_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_evaporated_milk",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_evaporated_milk_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_beverage",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_beverage_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_cocktail",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_fruit_cocktail_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_mushroom_soup",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_mushroom_soup_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peaches",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peaches_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peas",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_peas_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_pineapple",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_pineapple_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_potato",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_potato_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_sardines",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_spaghetti_bolognese",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_spaghetti_bolognese_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_tuna",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_vegetable_soup",
-      "uses": {
-        "pt_br": [
-          "Abra com o Can Opener"
-        ],
-        "en_us": [
-          "Open with a Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:canned_vegetable_soup_open",
-      "uses": {
-        "pt_br": [
-          "Pronto para comer"
-        ],
-        "en_us": [
-          "Ready to eat"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal_fruit_loops",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:cereal_fruit_loops_flakes",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
       "item": "sa_combat:cereal_kelloggys",
       "uses": {
         "pt_br": [
@@ -1891,17 +1306,6 @@
       }
     },
     {
-      "item": "sa_combat:coffee",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
       "item": "sa_combat:cola",
       "uses": {
         "pt_br": [
@@ -1953,17 +1357,6 @@
       }
     },
     {
-      "item": "sa_combat:duff_beer",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
       "item": "sa_combat:energy_bar",
       "uses": {
         "pt_br": [
@@ -1971,83 +1364,6 @@
         ],
         "en_us": [
           "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:energy_drink",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:fanta_grape_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:fanta_orange_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:fruit_jam",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:granola_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:grape_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:guarana_soda",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
         ]
       }
     },
@@ -2107,39 +1423,6 @@
       }
     },
     {
-      "item": "sa_combat:monster",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:orange_juice_box",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pacoquita",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
       "item": "sa_combat:pastel_dough",
       "uses": {
         "pt_br": [],
@@ -2165,17 +1448,6 @@
         ],
         "en_us": [
           "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:pepsi",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
         ]
       }
     },
@@ -2263,51 +1535,7 @@
       }
     },
     {
-      "item": "sa_combat:salt_vinegar_chips_bag",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
       "item": "sa_combat:saltine_cracker",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:smirkers_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:sniksnak_bar",
-      "uses": {
-        "pt_br": [
-          "Comida pronta para comer"
-        ],
-        "en_us": [
-          "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:sour_cream_onion_chips_bag",
       "uses": {
         "pt_br": [
           "Comida pronta para comer"
@@ -2395,17 +1623,6 @@
       }
     },
     {
-      "item": "sa_combat:whiskey",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
-        ]
-      }
-    },
-    {
       "item": "sa_combat:wind_pastel",
       "uses": {
         "pt_br": [
@@ -2413,17 +1630,6 @@
         ],
         "en_us": [
           "Ready-to-eat food"
-        ]
-      }
-    },
-    {
-      "item": "sa_combat:wine",
-      "uses": {
-        "pt_br": [
-          "Bebida"
-        ],
-        "en_us": [
-          "Drink"
         ]
       }
     },
@@ -2567,94 +1773,6 @@
         ],
         "en_us": [
           "Repairs 50% per use"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_beans",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_food",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_fruit",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_soup",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_stew",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:canned_apples",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:cat_food",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
-        ]
-      }
-    },
-    {
-      "item": "zombie_extreme:dog_food",
-      "uses": {
-        "en_us": [
-          "Open with a Can Opener"
-        ],
-        "pt_br": [
-          "Abra com o Can Opener"
         ]
       }
     },
@@ -2811,6 +1929,83 @@
         "pt_br": [
           "Item chave para obter quests e pontos de interesse",
           "Unique: só um por mundo, compartilhado pelo grupo"
+        ]
+      }
+    },
+    {
+      "item": "seven_days_salvage:7dtc_filtered_plasma",
+      "uses": {
+        "pt_br": [
+          "Plasma de zumbi filtrado na Refinery (8 Rotten Flesh + 1 Chemical + 1 Cloth). Base do Antibiotic (2 por dose, Utility N2)."
+        ],
+        "en_us": [
+          "Zombie plasma filtered at the Refinery (8 Rotten Flesh + 1 Chemical + 1 Cloth). Base of Antibiotics (2 per dose, Utility N2)."
+        ]
+      }
+    },
+    {
+      "item": "minecraft:raw_copper",
+      "uses": {
+        "pt_br": [
+          "Derreta na Furnace: vira Copper Ingot para munição e reparo"
+        ],
+        "en_us": [
+          "Smelt in a Furnace: becomes Copper Ingot for ammo and repairs"
+        ]
+      }
+    },
+    {
+      "item": "scguns:advanced_round",
+      "uses": {
+        "pt_br": [
+          "Munição para rifles e armas como a Turnpike"
+        ],
+        "en_us": [
+          "Ammunition for rifles and guns such as the Turnpike"
+        ]
+      }
+    },
+    {
+      "item": "scguns:shotgun_shell",
+      "uses": {
+        "pt_br": [
+          "Munição para escopetas como a Combat Shotgun"
+        ],
+        "en_us": [
+          "Ammunition for shotguns such as the Combat Shotgun"
+        ]
+      }
+    },
+    {
+      "item": "scguns:energy_cell",
+      "uses": {
+        "pt_br": [
+          "Munição para armas de energia"
+        ],
+        "en_us": [
+          "Ammunition for energy weapons"
+        ]
+      }
+    },
+    {
+      "item": "sa_decor:barricade",
+      "uses": {
+        "pt_br": [
+          "Fecha portas e janelas: cada zumbi leva uns 10 s para derrubar"
+        ],
+        "en_us": [
+          "Blocks doors and windows: each zombie takes about 10 s to tear it down"
+        ]
+      }
+    },
+    {
+      "item": "sa_decor:big_barricade",
+      "uses": {
+        "pt_br": [
+          "Fecha portas e janelas: cada zumbi leva uns 10 s para derrubar"
+        ],
+        "en_us": [
+          "Blocks doors and windows: each zombie takes about 10 s to tear it down"
         ]
       }
     }

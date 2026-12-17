@@ -83,8 +83,7 @@
           "weight": 4
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money"
+          "type": "minecraft:empty"
         }
       ],
       "rolls": {

@@ -1,6 +1,6 @@
 {
   "type": "minecraft:chest",
-  "_doc": "29/11/2026 bonus de exploracao (perfil 2): arma de fogo inicial, ja gasta (35-75% de durabilidade), com 4-16 balas dela no mesmo conteiner (pedido do usuario). Nivel 1 das bancadas peso 3, inicio do nivel 2 peso 1. Cada arma tem a sua tabela em bonus_firearm/.",
+  "_doc": "04/12/2026 (usuario): arma inteira ate 2000 blocos do spawn: basicas peso 165, melhores peso 1 (~0,9%). Gasta 35-75% e 4-16 balas (subtabelas).",
   "pools": [
     {
       "rolls": 1,
@@ -8,22 +8,22 @@
         {
           "type": "minecraft:loot_table",
           "name": "7dtc:chests/bonus_firearm/flintlock_pistol",
-          "weight": 3
+          "weight": 200
         },
         {
           "type": "minecraft:loot_table",
           "name": "7dtc:chests/bonus_firearm/longarm",
-          "weight": 3
+          "weight": 200
         },
         {
           "type": "minecraft:loot_table",
           "name": "7dtc:chests/bonus_firearm/musket",
-          "weight": 3
+          "weight": 200
         },
         {
           "type": "minecraft:loot_table",
           "name": "7dtc:chests/bonus_firearm/scrapper",
-          "weight": 3
+          "weight": 60
         },
         {
           "type": "minecraft:loot_table",

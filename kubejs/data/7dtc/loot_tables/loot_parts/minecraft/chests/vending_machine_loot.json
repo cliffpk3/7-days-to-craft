@@ -51,7 +51,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 100,
           "functions": [
             {
@@ -101,7 +101,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:military_can",
+          "name": "minecraft:bread",
           "weight": 160,
           "functions": [
             {
@@ -115,7 +115,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 160,
           "functions": [
             {
@@ -129,7 +129,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:meat_can",
+          "name": "minecraft:cooked_beef",
           "weight": 160,
           "functions": [
             {

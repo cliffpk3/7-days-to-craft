@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_fever.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_fever.0.lore}"]
 			icon: "minecraft:red_bed"
 			id: "7D7C740000000031"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/fever_accepted_s3"
@@ -31,7 +32,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_fever.1.description.1}"]
 			disable_toast: true
 			hide_until_deps_complete: true
-			icon: "born_in_chaos_v1:river_mint"
+			icon: "seven_days_salvage:7dtc_filtered_plasma"
 			id: "7D7C740000000032"
 			tasks: [{
 				advancement: "7dtc:side/fever_made_s3"

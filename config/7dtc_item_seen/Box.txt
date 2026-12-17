@@ -1,0 +1,7 @@
+sa_core:camera
+minecraft:oak_log
+seven_days_workbenches:7dtc_central_forge
+sa_core:cellphone
+minecraft:coal
+minecraft:cobblestone
+minecraft:copper_ingot

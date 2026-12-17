@@ -236,7 +236,7 @@
         }
       ],
       "signature": {
-        "item": "zombie_extreme:raw_titan",
+        "item": "minecraft:raw_iron",
         "chance": 0.3,
         "min": 1,
         "max": 2,

@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_humvee.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_humvee.0.lore}"]
 			icon: "sa_core:wrench"
 			id: "7D7C820000000021"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/humvee_accepted_s2"

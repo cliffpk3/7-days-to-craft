@@ -1,0 +1,192 @@
+{
+  "mobCooldownTicks": 400,
+  "playerCooldownTicks": 60,
+  "playerBurst": 3,
+  "rules": {
+    "seven_days_zombies:7dtc_toddler_crawler": {
+      "sound": "7dtc:aggro.toddler",
+      "volume": 1,
+      "pitch": 1.0
+    },
+    "tag:7dtc_aggro_ambusher": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "tag:7dtc_dormant": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "tag:7dtc_climber": {
+      "sound": "7dtc:aggro.crawler",
+      "volume": 1,
+      "pitch": 1
+    },
+    "seven_days_darkzone:hollow_zombie": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "born_in_chaos_v1:nightmare_stalker": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:faceless": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "tag:7dtc_contagious": {
+      "sound": "7dtc:aggro.contagious",
+      "volume": 1,
+      "pitch": 1
+    },
+    "tag:7dtc_screamer": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "tag:7dtc_lingerer": {
+      "sound": "minecraft:entity.zombie.ambient",
+      "volume": 0.7,
+      "pitch": 0.8
+    },
+    "tag:7dtc_breaker": {
+      "sound": "7dtc:aggro.zombie",
+      "volume": 1,
+      "pitch": 1
+    },
+    "minecraft:zombie": {
+      "sound": "7dtc:aggro.zombie",
+      "volume": 1,
+      "pitch": 1
+    },
+    "minecraft:zombie_villager": {
+      "sound": "minecraft:entity.zombie_villager.ambient",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "minecraft:husk": {
+      "sound": "minecraft:entity.husk.ambient",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "minecraft:drowned": {
+      "sound": "minecraft:entity.drowned.ambient",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "zombie_extreme:infected": {
+      "sound": "7dtc:aggro.recent_infected",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:runner": {
+      "sound": "7dtc:aggro.runner",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:boomer": {
+      "sound": "zombie_extreme:bomber_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:inflated": {
+      "sound": "zombie_extreme:inflated_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:clicker": {
+      "sound": "zombie_extreme:clicker_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:infected_hazmat": {
+      "sound": "zombie_extreme:infected_hazmat_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:explosive_infected": {
+      "sound": "zombie_extreme:bomber_idle",
+      "volume": 1,
+      "pitch": 1.3
+    },
+    "zombie_extreme:infected_juggernaut": {
+      "sound": "zombie_extreme:goon_idle",
+      "volume": 1,
+      "pitch": 0.8
+    },
+    "zombie_extreme:demolisher": {
+      "sound": "zombie_extreme:demolisher_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:night_hunter": {
+      "sound": "zombie_extreme:night_hunter_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "zombie_extreme:fetus": {
+      "sound": "zombie_extreme:fetus_idle",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "born_in_chaos_v1:decaying_zombie": {
+      "sound": "minecraft:entity.zombie_villager.ambient",
+      "volume": 1,
+      "pitch": 0.75
+    },
+    "born_in_chaos_v1:swarmer": {
+      "sound": "born_in_chaos_v1:swarmer_idle",
+      "volume": 1,
+      "pitch": 1
+    },
+    "born_in_chaos_v1:zombie_bruiser": {
+      "sound": "born_in_chaos_v1:brute_zombie_attack",
+      "volume": 1,
+      "pitch": 1
+    },
+    "born_in_chaos_v1:barrel_zombie": {
+      "sound": "minecraft:entity.husk.ambient",
+      "volume": 1,
+      "pitch": 0.8
+    },
+    "born_in_chaos_v1:zombie_fisherman": {
+      "sound": "minecraft:entity.drowned.ambient",
+      "volume": 1,
+      "pitch": 0.8
+    },
+    "born_in_chaos_v1:zombie_lumberjack": {
+      "sound": "minecraft:entity.zombie.ambient",
+      "volume": 1,
+      "pitch": 0.7
+    },
+    "minecraft:skeleton": {
+      "sound": "minecraft:entity.skeleton.ambient",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "minecraft:stray": {
+      "sound": "minecraft:entity.stray.ambient",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "minecraft:spider": {
+      "sound": "minecraft:entity.spider.ambient",
+      "volume": 0.8,
+      "pitch": 1
+    },
+    "minecraft:cave_spider": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    },
+    "minecraft:creeper": {
+      "sound": "none",
+      "volume": 1,
+      "pitch": 1
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "aggro.zombie": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.zombie",
+    "sounds": [
+      "7dtc:aggro/zombie02"
+    ]
+  },
+  "aggro.recent_infected": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.recent_infected",
+    "sounds": [
+      "7dtc:aggro/recent_infected02"
+    ]
+  },
+  "aggro.screamer": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.screamer",
+    "sounds": [
+      "7dtc:aggro/screamer02"
+    ]
+  },
+  "aggro.contagious": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.contagious",
+    "sounds": [
+      "7dtc:aggro/contagious_zombie"
+    ]
+  },
+  "aggro.crawler": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.crawler",
+    "sounds": [
+      "7dtc:aggro/crawler03"
+    ]
+  },
+  "aggro.runner": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.runner",
+    "sounds": [
+      "7dtc:aggro/runner01"
+    ]
+  },
+  "aggro.toddler": {
+    "replace": true,
+    "subtitle": "subtitles.7dtc.aggro.crawler",
+    "sounds": [
+      "7dtc:aggro/toddler01"
+    ]
+  }
+}

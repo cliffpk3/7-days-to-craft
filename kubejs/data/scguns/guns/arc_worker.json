@@ -36,11 +36,11 @@
     }
   },
   "projectile": {
-    "alwaysSpread": false,
+    "alwaysSpread": true,
     "projectileAmount": 1,
     "recoilAngle": 3.0,
     "recoilKick": 1.5,
-    "spread": 1.0,
+    "spread": 2.25,
     "criticalChance": 0.05,
     "advantage": "scguns:water",
     "damageFalloffStart": 12.0,

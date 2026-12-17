@@ -1,6 +1,14 @@
 {
   "schema": 1,
   "notes": "One weighted outcome per ordinary mob death; iron nuggets (no raw ore since 12/11/2026: cave minerals stay in caves) and damaged iron gear are uncommon. Player zombies and summoned/horde mobs remain exempt. The source mod determines boss-specific loot.",
+  "aliases": {
+    "seven_days_zombies:7dtc_lingerer": "minecraft:zombie",
+    "seven_days_zombies:7dtc_crawler": "minecraft:zombie",
+    "seven_days_zombies:7dtc_contagious": "minecraft:zombie",
+    "seven_days_zombies:7dtc_screamer": "minecraft:zombie",
+    "seven_days_zombies:7dtc_breaker": "minecraft:zombie",
+    "seven_days_zombies:7dtc_toddler_crawler": "minecraft:zombie"
+  },
   "sources": [
     {
       "mob": "minecraft:zombie",
@@ -128,7 +136,7 @@
       "mob": "scguns:cog_minion",
       "drops": [
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "chance": 0.15,
           "min": 1,
           "max": 1
@@ -198,7 +206,7 @@
       "mob": "scguns:supply_scamp",
       "drops": [
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "chance": 0.4,
           "min": 1,
           "max": 1
@@ -949,13 +957,13 @@
           "max": 1
         },
         {
-          "item": "survival_instinct:mre",
+          "item": "sa_combat:energy_bar",
           "chance": 0.08,
           "min": 1,
           "max": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "chance": 0.08,
           "min": 1,
           "max": 1
@@ -978,7 +986,7 @@
           "max": 4
         },
         {
-          "item": "survival_instinct:military_can",
+          "item": "minecraft:bread",
           "chance": 0.08,
           "min": 1,
           "max": 1
@@ -990,7 +998,7 @@
           "max": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "chance": 0.05,
           "min": 1,
           "max": 1

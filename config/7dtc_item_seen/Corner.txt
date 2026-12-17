@@ -1,0 +1,16 @@
+sa_core:camera
+minecraft:oak_log
+sa_core:cellphone
+minecraft:wheat_seeds
+minecraft:bone
+minecraft:copper_ingot
+survival_instinct:electronic_scrap
+sa_core:screws
+wrd:keystrongholdchest_iron
+sa_core:battery
+seven_days_workbenches:7dtc_central_forge
+minecraft:azure_bluet
+fracturepoint:polymer_compound
+seven_days_radio:7dtc_field_radio
+minecraft:dandelion
+minecraft:oxeye_daisy

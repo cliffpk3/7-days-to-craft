@@ -1,0 +1,9 @@
+sa_core:camera
+survival_instinct:electronic_scrap
+sa_core:screws
+sa_core:battery
+seven_days_workbenches:7dtc_central_forge
+sa_core:cellphone
+fracturepoint:polymer_compound
+seven_days_radio:7dtc_field_radio
+minecraft:copper_ingot

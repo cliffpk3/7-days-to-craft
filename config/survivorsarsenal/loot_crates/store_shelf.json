@@ -104,7 +104,7 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "sa_core:glue",
+          "item": "seven_days_salvage:7dtc_chemical",
           "weight": 6,
           "chance": 0.34,
           "count": {
@@ -204,7 +204,7 @@
           }
         },
         {
-          "item": "sa_core:money",
+          "item": "zombie_extreme:ignotlead",
           "weight": 3,
           "chance": 0.16,
           "count": {

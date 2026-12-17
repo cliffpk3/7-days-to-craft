@@ -1446,10 +1446,6 @@
       "required": false
     },
     {
-      "id": "sa_core:money",
-      "required": false
-    },
-    {
       "id": "scguns:ancient_brass",
       "required": false
     },
@@ -1582,10 +1578,6 @@
       "required": false
     },
     {
-      "id": "seven_days_traps:can_alarm",
-      "required": false
-    },
-    {
       "id": "seven_days_traps:wire_trap",
       "required": false
     },
@@ -1603,14 +1595,6 @@
     },
     {
       "id": "survival_instinct:automobile_magazine",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:bean_can",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:beer",
       "required": false
     },
     {
@@ -1634,19 +1618,7 @@
       "required": false
     },
     {
-      "id": "survival_instinct:cheese_chips",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:chocolate_bar",
-      "required": false
-    },
-    {
       "id": "survival_instinct:cloth",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:cod_can",
       "required": false
     },
     {
@@ -1678,10 +1650,6 @@
       "required": false
     },
     {
-      "id": "survival_instinct:fruit_can",
-      "required": false
-    },
-    {
       "id": "survival_instinct:gallon_of_milk",
       "required": false
     },
@@ -1710,15 +1678,7 @@
       "required": false
     },
     {
-      "id": "survival_instinct:meat_can",
-      "required": false
-    },
-    {
       "id": "survival_instinct:melon_seeds_package",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:military_can",
       "required": false
     },
     {
@@ -1727,10 +1687,6 @@
     },
     {
       "id": "survival_instinct:molotov_cocktail",
-      "required": false
-    },
-    {
-      "id": "sa_core:money",
       "required": false
     },
     {
@@ -1758,19 +1714,11 @@
       "required": false
     },
     {
-      "id": "survival_instinct:potato_chips",
-      "required": false
-    },
-    {
       "id": "survival_instinct:potato_package",
       "required": false
     },
     {
       "id": "survival_instinct:red_soda",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:rice_cookie",
       "required": false
     },
     {
@@ -1783,10 +1731,6 @@
     },
     {
       "id": "survival_instinct:rotten_orange",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:sardine_can",
       "required": false
     },
     {
@@ -1807,14 +1751,6 @@
     },
     {
       "id": "survival_instinct:tier_i_kevlar",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:tomato_soup",
-      "required": false
-    },
-    {
-      "id": "survival_instinct:tuna_can",
       "required": false
     },
     {
@@ -1855,30 +1791,6 @@
     },
     {
       "id": "zombie_extreme:bronze_nugget",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:canned_beans",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:canned_food",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:canned_fruit",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:canned_soup",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:canned_stew",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:chips",
       "required": false
     },
     {
@@ -1943,10 +1855,6 @@
     },
     {
       "id": "zombie_extreme:titan_nugget",
-      "required": false
-    },
-    {
-      "id": "zombie_extreme:vodka",
       "required": false
     },
     {

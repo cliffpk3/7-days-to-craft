@@ -1,0 +1,4 @@
+{
+  "_doc": "Portable Radio (P.03.26). false = not handed out, relays nothing, using one only says it is switched off. Change to true to turn it back on (no restart needed).",
+  "enabled": false
+}

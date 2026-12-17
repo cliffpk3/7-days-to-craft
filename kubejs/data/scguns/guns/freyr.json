@@ -49,7 +49,7 @@
   "projectile": {
     "recoilAngle": 3.0,
     "recoilKick": 0.5,
-    "spread": 3.0,
+    "spread": 3.3,
     "criticalChance": 0.05,
     "alwaysSpread": true,
     "advantage": "scguns:wither",

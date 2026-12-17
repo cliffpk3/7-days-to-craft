@@ -1,0 +1,6 @@
+minecraft:poppy
+minecraft:coarse_dirt
+minecraft:cornflower
+minecraft:wheat_seeds
+minecraft:dandelion
+minecraft:spruce_stairs

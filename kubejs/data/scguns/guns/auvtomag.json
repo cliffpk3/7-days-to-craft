@@ -39,10 +39,10 @@
     }
   },
   "projectile": {
-    "alwaysSpread": false,
+    "alwaysSpread": true,
     "recoilAngle": 6.8,
     "recoilKick": 2.0,
-    "spread": 1.0,
+    "spread": 3.0,
     "criticalChance": 0.05,
     "damageFalloffStart": 18.0,
     "damageFalloffEnd": 40.0,

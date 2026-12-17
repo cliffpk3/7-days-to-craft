@@ -4,6 +4,30 @@
     "chance": 0.0667
   },
   {
+    "entity": "seven_days_zombies:7dtc_lingerer",
+    "chance": 0.0667
+  },
+  {
+    "entity": "seven_days_zombies:7dtc_crawler",
+    "chance": 0.0667
+  },
+  {
+    "entity": "seven_days_zombies:7dtc_contagious",
+    "chance": 0.0667
+  },
+  {
+    "entity": "seven_days_zombies:7dtc_screamer",
+    "chance": 0.0667
+  },
+  {
+    "entity": "seven_days_zombies:7dtc_breaker",
+    "chance": 0.0667
+  },
+  {
+    "entity": "seven_days_zombies:7dtc_toddler_crawler",
+    "chance": 0.0667
+  },
+  {
     "entity": "minecraft:zombie_villager",
     "chance": 0.0667
   },

@@ -710,10 +710,6 @@
       "required": false
     },
     {
-      "id": "scguns:gun_parts",
-      "required": false
-    },
-    {
       "id": "scguns:gun_parts_mold",
       "required": false
     },
@@ -771,10 +767,6 @@
     },
     {
       "id": "scguns:musket",
-      "required": false
-    },
-    {
-      "id": "scguns:needle",
       "required": false
     },
     {
@@ -1058,7 +1050,7 @@
       "required": false
     },
     {
-      "id": "survival_instinct:mre",
+      "id": "sa_combat:energy_bar",
       "required": false
     },
     {

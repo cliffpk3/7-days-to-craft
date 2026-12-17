@@ -93,7 +93,7 @@
           }
         },
         {
-          "item": "survival_instinct:beer",
+          "item": "survival_instinct:wine",
           "weight": 5,
           "chance": 0.45,
           "count": {

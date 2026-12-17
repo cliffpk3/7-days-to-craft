@@ -31,12 +31,12 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         }
       ]

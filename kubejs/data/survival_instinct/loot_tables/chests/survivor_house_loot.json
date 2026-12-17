@@ -266,7 +266,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cod_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -280,7 +280,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -294,7 +294,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:sardine_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -351,7 +351,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tomato_soup",
+          "name": "minecraft:bread",
           "weight": 1,
           "functions": [
             {
@@ -365,7 +365,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 1,
           "functions": [
             {
@@ -407,7 +407,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:meat_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -432,7 +432,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -446,7 +446,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cheese_chips",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -499,7 +499,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:rice_cookie",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -1273,18 +1273,8 @@
           "weight": 6
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 8
         },
         {
           "type": "minecraft:item",

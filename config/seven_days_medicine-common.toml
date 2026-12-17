@@ -12,10 +12,10 @@ traumaItems = ["survival_instinct:adrenaline_injector", "survival_instinct:morph
 #Range: 1 ~ 40
 traumaHeal = 12
 #21/11/2026: Regeneration given by a bandage instead of the mod's own: "item=level:seconds" (level 2 = Regeneration II).
-bandageRegeneration = ["survival_instinct:homemade_bandage=2:10", "survival_instinct:bandage=3:10"]
+bandageRegeneration = ["survival_instinct:homemade_bandage=2:10", "survival_instinct:bandage=3:20"]
 adrenalineItems = ["survival_instinct:adrenaline_syringe"]
 #Range: 20 ~ 72000
 adrenalineTicks = 2400
 #Range: 1 ~ 1200
-traumaUseTicks = 100
+traumaUseTicks = 200
 

@@ -1,0 +1,6 @@
+{
+  "tooltip.sa_decor.barricade_construction.line1": "Closes a doorway or window.",
+  "tooltip.sa_decor.barricade_construction.line2": "Each zombie takes about 10 s to tear it down; a group is faster.",
+  "tooltip.sa_decor.barricade_construction.line3": "Break it yourself to take it back.",
+  "tooltip.sa_decor.barricade_construction.line4": "Crafted in the Utility tab of the Workbench."
+}

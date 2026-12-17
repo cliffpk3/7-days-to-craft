@@ -1,0 +1,13 @@
+sa_core:camera
+sa_core:cellphone
+minecraft:wheat_seeds
+sa_core:copper_wire
+minecraft:copper_ingot
+survival_instinct:electronic_scrap
+sa_core:screws
+survival_instinct:cloth
+sa_core:battery
+minecraft:bread
+seven_days_workbenches:7dtc_central_forge
+fracturepoint:polymer_compound
+survival_instinct:alcohol_wipes

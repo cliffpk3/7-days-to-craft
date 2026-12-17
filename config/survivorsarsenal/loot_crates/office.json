@@ -171,7 +171,7 @@
       "allow_duplicates": false,
       "entries": [
         {
-          "item": "sa_core:money",
+          "item": "zombie_extreme:ignotlead",
           "weight": 6,
           "chance": 0.3,
           "count": {

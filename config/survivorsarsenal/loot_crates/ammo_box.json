@@ -97,7 +97,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -117,7 +117,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -181,7 +181,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -241,7 +241,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {

@@ -32,7 +32,7 @@
   "projectile": {
     "recoilAngle": 8.0,
     "recoilKick": 3.0,
-    "spread": 5.0,
+    "spread": 6.0,
     "criticalChance": 0.05,
     "playerKnockBack": true,
     "playerKnockBackStrength": 0.5,
@@ -50,7 +50,8 @@
     "trailLengthMultiplier": 0.5,
     "casingType": "scguns:small_copper_casing",
     "casingParticle": "scguns:shell",
-    "ejectsCasing": true
+    "ejectsCasing": true,
+    "alwaysSpread": true
   },
   "projectile_1": {
     "alwaysSpread": false,

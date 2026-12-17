@@ -7205,6 +7205,156 @@
         "category": "common hostile"
       }
     },
+    "seven_days_zombies:7dtc_lingerer": {
+      "name": "Lingerer",
+      "source": "7 Days to Craft",
+      "attributes": {
+        "maxHealth": null,
+        "attackDamage": null,
+        "armor": null,
+        "armorToughness": null,
+        "movementSpeed": null,
+        "followRange": null,
+        "knockbackResistance": null
+      },
+      "spawn": {
+        "allow": true,
+        "minY": null,
+        "maxY": null,
+        "dimensions": [],
+        "biomes": [],
+        "chance": 1.0
+      },
+      "threat": {
+        "tier": 1,
+        "category": "common hostile"
+      }
+    },
+    "seven_days_zombies:7dtc_crawler": {
+      "name": "Crawler Zombie",
+      "source": "7 Days to Craft",
+      "attributes": {
+        "maxHealth": null,
+        "attackDamage": null,
+        "armor": null,
+        "armorToughness": null,
+        "movementSpeed": null,
+        "followRange": null,
+        "knockbackResistance": null
+      },
+      "spawn": {
+        "allow": true,
+        "minY": null,
+        "maxY": null,
+        "dimensions": [],
+        "biomes": [],
+        "chance": 1.0
+      },
+      "threat": {
+        "tier": 1,
+        "category": "common hostile"
+      }
+    },
+    "seven_days_zombies:7dtc_contagious": {
+      "name": "Contagious Zombie",
+      "source": "7 Days to Craft",
+      "attributes": {
+        "maxHealth": null,
+        "attackDamage": null,
+        "armor": null,
+        "armorToughness": null,
+        "movementSpeed": null,
+        "followRange": null,
+        "knockbackResistance": null
+      },
+      "spawn": {
+        "allow": true,
+        "minY": null,
+        "maxY": null,
+        "dimensions": [],
+        "biomes": [],
+        "chance": 1.0
+      },
+      "threat": {
+        "tier": 1,
+        "category": "common hostile"
+      }
+    },
+    "seven_days_zombies:7dtc_screamer": {
+      "name": "Screamer Zombie",
+      "source": "7 Days to Craft",
+      "attributes": {
+        "maxHealth": null,
+        "attackDamage": null,
+        "armor": null,
+        "armorToughness": null,
+        "movementSpeed": null,
+        "followRange": null,
+        "knockbackResistance": null
+      },
+      "spawn": {
+        "allow": true,
+        "minY": null,
+        "maxY": null,
+        "dimensions": [],
+        "biomes": [],
+        "chance": 1.0
+      },
+      "threat": {
+        "tier": 1,
+        "category": "common hostile"
+      }
+    },
+    "seven_days_zombies:7dtc_breaker": {
+      "name": "Breaker Zombie",
+      "source": "7 Days to Craft",
+      "attributes": {
+        "maxHealth": null,
+        "attackDamage": null,
+        "armor": null,
+        "armorToughness": null,
+        "movementSpeed": null,
+        "followRange": null,
+        "knockbackResistance": null
+      },
+      "spawn": {
+        "allow": true,
+        "minY": null,
+        "maxY": null,
+        "dimensions": [],
+        "biomes": [],
+        "chance": 1.0
+      },
+      "threat": {
+        "tier": 1,
+        "category": "common hostile"
+      }
+    },
+    "seven_days_zombies:7dtc_toddler_crawler": {
+      "name": "Toddler Crawler",
+      "source": "7 Days to Craft",
+      "attributes": {
+        "maxHealth": null,
+        "attackDamage": null,
+        "armor": null,
+        "armorToughness": null,
+        "movementSpeed": null,
+        "followRange": null,
+        "knockbackResistance": null
+      },
+      "spawn": {
+        "allow": true,
+        "minY": null,
+        "maxY": null,
+        "dimensions": [],
+        "biomes": [],
+        "chance": 1.0
+      },
+      "threat": {
+        "tier": 1,
+        "category": "common hostile"
+      }
+    },
     "minecraft:zombie_horse": {
       "name": "Zombie Horse",
       "source": "Minecraft",

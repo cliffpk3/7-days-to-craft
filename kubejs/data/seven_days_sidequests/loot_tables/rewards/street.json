@@ -70,7 +70,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "sa_core:glue",
+          "name": "seven_days_salvage:7dtc_chemical",
           "weight": 2,
           "functions": [
             {
@@ -120,17 +120,17 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 3
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:meat_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         }
       ]
@@ -140,7 +140,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "zombie_extreme:fireaxe",
+          "name": "divine_weaponry:iron_battleaxe",
           "weight": 15
         },
         {

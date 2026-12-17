@@ -35,7 +35,7 @@
     "damageFalloffMinMultiplier": 0.4,
     "ejectsCasing": false,
     "gravity": true,
-    "item": "scguns:needle",
+    "item": "sa_core:nails",
     "life": 50,
     "size": 1.0,
     "speed": 6.0,
@@ -49,7 +49,7 @@
   "reloads": {
     "emptyMagTimer": 10,
     "maxAmmo": 24,
-    "reloadItem": "scguns:needle",
+    "reloadItem": "sa_core:nails",
     "reloadTimer": 30,
     "reloadType": "scguns:mag_fed"
   },

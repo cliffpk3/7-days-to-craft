@@ -128,7 +128,7 @@
       "display": "7dtc_market_display_fresh*2|7dtc_market_display_spoiled*1",
       "luck": [
         "7dtc_luck_civil",
-        0.01,
+        0.0035,
         0.12
       ],
       "drawer": "7dtc_market_zone_drawer",
@@ -140,7 +140,7 @@
       "display": "7dtc_pharmacy_display",
       "luck": [
         "7dtc_luck_pharmacy",
-        0.02,
+        0.007,
         0.18
       ],
       "drawer": "7dtc_pharmacy_zone_drawer",
@@ -152,7 +152,7 @@
       "display": "7dtc_hardware_display",
       "luck": [
         "7dtc_luck_hardware",
-        0.02,
+        0.007,
         0.18
       ],
       "drawer": "7dtc_hardware_zone_drawer",
@@ -164,7 +164,7 @@
       "display": "7dtc_gas_display",
       "luck": [
         "7dtc_luck_gas",
-        0.01,
+        0.0035,
         0.12
       ],
       "drawer": "7dtc_gas_zone_drawer",
@@ -179,7 +179,7 @@
       "food": "7dtc_house_kitchen",
       "luck": [
         "7dtc_luck_civil",
-        0.01,
+        0.0035,
         0.12
       ]
     }

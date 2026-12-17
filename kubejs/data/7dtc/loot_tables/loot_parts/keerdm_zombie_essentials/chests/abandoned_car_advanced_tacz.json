@@ -156,7 +156,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 10,
           "functions": [
             {
@@ -293,7 +293,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.87116
+          "chance": 0.304906
         }
       ]
     },
@@ -363,7 +363,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.87116
+          "chance": 0.304906
         }
       ]
     },
@@ -372,7 +372,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.084
+          "chance": 0.0294
         }
       ],
       "entries": [

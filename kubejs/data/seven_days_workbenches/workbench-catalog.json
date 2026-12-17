@@ -3,6 +3,16 @@
   "status": "first_playable_pass; 7dtc_intro_radio_20261128",
   "items": [
     {
+      "bench": "utility_potion",
+      "tab": "potions",
+      "level": 2,
+      "item": "sa_combat:stamina_boost_pills",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "7dtc_pills_20261203",
+      "note": "03/12/2026 (user)."
+    },
+    {
       "bench": "weapons",
       "tab": "melee",
       "level": 1,
@@ -665,7 +675,7 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 3,
+      "level": 1,
       "item": "scguns:combat_shotgun",
       "unlock": "individual_blueprint",
       "blueprint": "gun_combat_shotgun",
@@ -2255,7 +2265,7 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 3,
+      "level": 1,
       "item": "scguns:marlin",
       "unlock": "individual_blueprint",
       "blueprint": "item/scguns:marlin",
@@ -2305,7 +2315,7 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 2,
+      "level": 1,
       "item": "scguns:mokova",
       "unlock": "individual_blueprint",
       "blueprint": "item/scguns:mokova",
@@ -2675,7 +2685,7 @@
     {
       "bench": "weapons",
       "tab": "firearms",
-      "level": 2,
+      "level": 1,
       "item": "scguns:turnpike",
       "unlock": "individual_blueprint",
       "blueprint": "item/scguns:turnpike",
@@ -2826,16 +2836,6 @@
       "bench": "ordnance",
       "tab": "ammo",
       "level": 1,
-      "item": "scguns:needle",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "surface",
-      "note": ""
-    },
-    {
-      "bench": "ordnance",
-      "tab": "ammo",
-      "level": 1,
       "item": "scguns:air_canister",
       "unlock": "default",
       "blueprint": "",
@@ -2906,11 +2906,21 @@
       "bench": "utility_potion",
       "tab": "utilities",
       "level": 1,
-      "item": "seven_days_traps:can_alarm",
+      "item": "sa_decor:barricade",
       "unlock": "default",
       "blueprint": "",
-      "source": "7dtc_traps",
-      "note": "11/11/2026 trap batch; repairable, wear kept on pickup."
+      "source": "7dtc_barricades_20261217",
+      "note": "17/12/2026 (user): barricades crafted at the Workbench; Can Alarm retired."
+    },
+    {
+      "bench": "utility_potion",
+      "tab": "utilities",
+      "level": 1,
+      "item": "sa_decor:big_barricade",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "7dtc_barricades_20261217",
+      "note": "17/12/2026 (user): barricades crafted at the Workbench; Can Alarm retired."
     },
     {
       "bench": "utility_potion",
@@ -2963,8 +2973,8 @@
       "note": "13/11/2026 Dark Zone: needs phosphor, a mineral found only below the bedrock."
     },
     {
-      "bench": "utility_potion",
-      "tab": "utilities",
+      "bench": "ordnance",
+      "tab": "ammo",
       "level": 2,
       "item": "seven_days_darkzone:7dtc_phosphor_flare",
       "unlock": "default",
@@ -3121,16 +3131,6 @@
       "blueprint": "",
       "source": "7dtc_centralize_20261116",
       "note": "16/11/2026: moved from the plain crafting table to the bench."
-    },
-    {
-      "bench": "utility_potion",
-      "tab": "potions",
-      "level": 1,
-      "item": "survival_instinct:alcohol_wipes",
-      "unlock": "default",
-      "blueprint": "",
-      "source": "medical_loot_and_utility_craft",
-      "note": "Medical batch 1; original SI effects retained."
     },
     {
       "bench": "weapons",

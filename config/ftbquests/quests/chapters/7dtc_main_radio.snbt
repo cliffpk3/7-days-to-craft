@@ -17,6 +17,7 @@
 			hide_until_deps_complete: true
 			icon: "minecraft:compass"
 			id: "7D7C900000000004"
+			disable_toast: true
 			subtitle: "{7dtc:text key:7dtc.quest.main_radio.locate.summary}"
 			tasks: [{
 				advancement: "seven_days_radio:locate_tower"
@@ -34,21 +35,35 @@
 			dependencies: ["7D7C900000000004"]
 			description: [
 				"{7dtc:text key:7dtc.quest.main_radio.2.desc}"
+				"{7dtc:text key:7dtc.quest.main_radio.2.unlocks}"
 				""
 				"{7dtc:text key:7dtc.quest.main_radio.2.lore}"
 			]
 			icon: "minecraft:lightning_rod"
 			id: "7D7C900000000002"
+			disable_toast: true
 			rewards: [
 				{
+					auto: "enabled"
 					id: "7D7C1A0000000301"
 					item: "seven_days_workbenches:medium_supply_bundle"
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					id: "7D7C1A0000000302"
 					item: "seven_days_locks:mimic_cache_2"
 					type: "item"
+				}
+				{
+					auto: "disabled"
+					command: "/7dtcradio atlas"
+					elevate_perms: true
+					icon: "map_atlases:atlas"
+					id: "7D7C1A0000000303"
+					silent: true
+					title: "Atlas"
+					type: "command"
 				}
 			]
 			hide_until_deps_complete: true
@@ -63,6 +78,38 @@
 			}]
 			title: "{7dtc.quest.main_radio.2.title}"
 			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"{7dtc:text key:7dtc.quest.main_radio.module.desc}"
+			]
+			icon: "seven_days_radio:7dtc_radio_module_structures"
+			id: "7D7C900000000021"
+			optional: true
+			invisible: true
+			invisible_until_tasks: 1
+			subtitle: "{7dtc:text key:7dtc.quest.main_radio.module.summary}"
+			tasks: [
+				{
+					advancement: "seven_days_radio:module_received"
+					criterion: ""
+					icon: "seven_days_radio:7dtc_radio_module_structures"
+					id: "7D7C910000000021"
+					title: "{7dtc.quest.main_radio.module.task1}"
+					type: "advancement"
+				}
+				{
+					advancement: "seven_days_radio:module_installed"
+					criterion: ""
+					icon: "seven_days_radio:7dtc_field_radio"
+					id: "7D7C910000000022"
+					title: "{7dtc.quest.main_radio.module.task2}"
+					type: "advancement"
+				}
+			]
+			title: "{7dtc.quest.main_radio.module.title}"
+			x: 4.0d
 			y: 0.0d
 		}
 	]

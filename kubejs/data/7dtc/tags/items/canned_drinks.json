@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "sa_combat:cola",
+      "required": false
+    },
+    {
+      "id": "sa_combat:pepsi",
+      "required": false
+    },
+    {
+      "id": "sa_combat:fanta_grape_soda",
+      "required": false
+    },
+    {
+      "id": "sa_combat:fanta_orange_soda",
+      "required": false
+    },
+    {
+      "id": "sa_combat:guarana_soda",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:blue_soda",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:lemon_soda",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:red_soda",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:soda",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:energy_can",
+      "required": false
+    }
+  ]
+}

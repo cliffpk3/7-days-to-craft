@@ -60,7 +60,7 @@
           ]
         },
         {
-          "item": "sa_core:rope",
+          "item": "minecraft:string",
           "weight": 5,
           "chance": 0.36,
           "count": {

@@ -25,7 +25,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": 3
+              "count": 11
             }
           ]
         }
@@ -81,16 +81,46 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "sa_combat:improvised_bolt",
+          "name": "minecraft:flint",
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": 16
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:feather",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_core:nails",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
             }
           ]
         }
       ]
     }
   ],
-  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo."
+  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo. 04/12/2026 (user): the ammo comes as ingredients for 2 craft(s) of sa_combat:improvised_bolt at the Ordnance bench (First Weapon quest crafts it)."
 }

@@ -1,0 +1,99 @@
+{
+  "id": "7dtc_police",
+  "display_name": "Police Supplies",
+  "description": "Small police supply cache.",
+  "rolls": {
+    "min": 0,
+    "max": 0
+  },
+  "search": {
+    "enabled": true
+  },
+  "lock": {
+    "enabled": true,
+    "spawn_chance": 0.3,
+    "lockpick": true
+  },
+  "empty": {
+    "enabled": true,
+    "spawn_chance": 0.15
+  },
+  "open_pass": {
+    "enabled": false
+  },
+  "respawn": {
+    "enabled": false
+  },
+  "per_player": false,
+  "allow_duplicates": false,
+  "clear_before_generate": false,
+  "loot_tables": [],
+  "entries": [],
+  "pools": [
+    {
+      "id": "7dtc_supplies",
+      "rolls": {
+        "min": 1,
+        "max": 2
+      },
+      "allow_duplicates": false,
+      "entries": [
+        {
+          "item": "sa_core:duct_tape",
+          "weight": 3,
+          "chance": 1,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "sa_core:metal_scrap",
+          "weight": 5,
+          "chance": 1,
+          "count": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        {
+          "item": "seven_days_salvage:7dtc_mechanical_component",
+          "weight": 1,
+          "chance": 1,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "7dtc_armory",
+      "rolls": {
+        "min": 0,
+        "max": 1
+      },
+      "allow_duplicates": false,
+      "entries": [
+        {
+          "item": "scguns:compact_advanced_round",
+          "weight": 19,
+          "chance": 1,
+          "count": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        {
+          "item": "scguns:defender_pistol",
+          "weight": 1,
+          "chance": 1,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -10,11 +10,33 @@
 	quests: [
 		{
 			hide_until_deps_complete: true
-			dependencies: ["7D7CA31000000002"]
+			dependencies: ["7D7CA11000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.main_defend.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.main_defend.0.description.1}", "{7dtc:text key:7dtc.quest.main_defend.0.description.2}"]
+			icon: "minecraft:lightning_rod"
+			id: "7D7CA41000000010"
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CA42000000010"
+					advancement: "7dtc:main/radio_defended"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.main_defend.0.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.main_defend.0.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CA41000000010"]
 			subtitle: "{7dtc:text key:7dtc.quest.main_defend.1.summary}"
 			description: ["{7dtc:text key:7dtc.quest.main_defend.1.description.1}", "{7dtc:text key:7dtc.quest.main_defend.1.description.2}"]
 			icon: "seven_days_traps:barbed_wire"
 			id: "7D7CA41000000001"
+			disable_toast: true
 			tasks: [
 				{
 					id: "7D7CA42000000001"
@@ -25,38 +47,20 @@
 				}
 			]
 			title: "{7dtc.quest.main_defend.1.title}"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			hide_until_deps_visible: true
-			dependencies: ["7D7CA41000000001"]
-			subtitle: "{7dtc:text key:7dtc.quest.main_defend.2.summary}"
-			description: ["{7dtc:text key:7dtc.quest.main_defend.2.description.1}", "{7dtc:text key:7dtc.quest.main_defend.2.description.2}"]
-			icon: "seven_days_traps:can_alarm"
-			id: "7D7CA41000000002"
-			tasks: [
-				{
-					id: "7D7CA42000000002"
-					item: "seven_days_traps:can_alarm"
-					type: "item"
-					consume_items: false
-					title: "{7dtc.quest.main_defend.2.task_title.1}"
-				}
-			]
-			title: "{7dtc.quest.main_defend.2.title}"
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			hide_until_deps_visible: true
-			dependencies: ["7D7CA41000000002"]
+			dependencies: ["7D7CA41000000001"]
 			subtitle: "{7dtc:text key:7dtc.quest.main_defend.3.summary}"
-			description: ["{7dtc:text key:7dtc.quest.main_defend.3.description.1}", "", "{7dtc:text key:7dtc.quest.main_defend.3.lore}"]
+			description: ["{7dtc:text key:7dtc.quest.main_defend.3.description.1}", "{7dtc:text key:7dtc.quest.main_defend.3.unlocks}", "", "{7dtc:text key:7dtc.quest.main_defend.3.lore}"]
 			icon: "minecraft:red_banner"
 			id: "7D7CA41000000003"
+			disable_toast: true
 			rewards: [
 				{
+					auto: "enabled"
 					count: 1
 					id: "7D7CA43000000030"
 					item: "seven_days_workbenches:medium_supply_bundle"

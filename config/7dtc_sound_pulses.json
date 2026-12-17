@@ -1,0 +1,9 @@
+{
+  "on": true,
+  "tone": "invert",
+  "dangerColourOnly": false,
+  "oneRingWhenWeak": true,
+  "inWorld": true,
+  "intensity": 100,
+  "size": 1
+}

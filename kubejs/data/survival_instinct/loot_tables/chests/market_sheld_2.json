@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 1,
           "functions": [
             {
@@ -20,7 +20,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:fruit_can",
+          "name": "minecraft:apple",
           "weight": 1,
           "functions": [
             {
@@ -34,7 +34,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tomato_soup",
+          "name": "minecraft:bread",
           "weight": 1,
           "functions": [
             {
@@ -76,7 +76,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:meat_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -95,7 +95,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cod_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -109,7 +109,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:sardine_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -123,7 +123,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1,
           "functions": [
             {
@@ -358,7 +358,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -372,7 +372,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cheese_chips",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -405,7 +405,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:chocolate_bar",
+          "name": "sa_combat:chocolate_bar",
           "weight": 1,
           "functions": [
             {
@@ -492,27 +492,27 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:sardine_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:fruit_can",
+          "name": "minecraft:apple",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:meat_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1
         },
         {

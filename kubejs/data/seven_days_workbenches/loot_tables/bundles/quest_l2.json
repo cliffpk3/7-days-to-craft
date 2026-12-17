@@ -1,0 +1,195 @@
+{
+  "type": "minecraft:gift",
+  "_comment": "12/12/2026 (user): Rare Quest Bundle (level 2 quests). Pool 1: one guaranteed rare main reward (rare melee, L2 attachment, L2 firearm with ammo, rare blueprint). Pool 2: 1-2 extras (better healing, repair kit II, medium backpack, grappling hook, or an uncommon main). Jackpot (12/12, user): ~7% of the main roll is epic (epic blueprint, Survival Medkit, Repair Kit III).",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:fire_axe",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:stop_sign",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:police_shield",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:silencer",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:gun_magazine",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:vertical_grip",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:extended_mag",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:muzzle_brake",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:laser_sight",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:reflex_sight",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:light_grip",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_pax",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_defender_pistol",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_makeshift_rifle",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_repeating_musket",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/blueprint_l2",
+          "weight": 14
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/blueprint_l3",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:survival_medkit",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:repair_kit_iii",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:medkit_bag",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:antibiotics",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_instinct:adrenaline_injector",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:enchanted_bandage",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:repair_kit_ii",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "seven_days_workbenches:7dtc_medium_backpack",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "grapplemod:grapplinghook",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:medium_scope",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:extended_barrel",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:wooden_stock",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:light_stock",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_flintlock_pistol",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:bundles/7dtc_pairs/scguns_musket",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/blueprint_l1",
+          "weight": 12
+        }
+      ]
+    }
+  ]
+}

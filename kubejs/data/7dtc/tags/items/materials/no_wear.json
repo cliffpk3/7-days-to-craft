@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "scguns:armor_plate",
+    "scguns:heavy_armor_plate",
+    "scguns:wooden_stock",
+    "scguns:vertical_grip",
+    "scguns:advanced_silencer",
+    "scguns:iron_bayonet",
+    "scguns:diamond_bayonet"
+  ]
+}

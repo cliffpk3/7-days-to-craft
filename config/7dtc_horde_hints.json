@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "hints": [
+    {
+      "minHorde": 1,
+      "maxHorde": 0,
+      "key": "7dtc.radio.hint.breaker"
+    },
+    {
+      "minHorde": 2,
+      "maxHorde": 0,
+      "key": "7dtc.radio.hint.bruiser"
+    },
+    {
+      "minHorde": 4,
+      "maxHorde": 0,
+      "key": "7dtc.radio.hint.screamer"
+    },
+    {
+      "minHorde": 5,
+      "maxHorde": 0,
+      "key": "7dtc.radio.hint.boss"
+    }
+  ]
+}

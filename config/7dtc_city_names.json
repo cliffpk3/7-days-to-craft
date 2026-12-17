@@ -1,0 +1,26 @@
+{
+  "_doc": "Server titles. Reload with /reload. Keep names order and spelling to preserve names in existing worlds. Fallback cell is used only when no influencing Lost Cities center is found.",
+  "debounceTicks": 40,
+  "cityCooldownTicks": 1200,
+  "biomeCooldownTicks": 200,
+  "fallbackCellBlocks": 1024,
+  "biomeBlacklist": ["minecraft:the_end", "minecraft:river", "minecraft:frozen_river"],
+  "dimensionBlacklist": [],
+  "names": [
+    "Ashford Junction", "Briar Glen", "Cinder Hollow", "Dunwell",
+    "Ember Creek", "Flintwater", "Gallows Ridge", "Harrow Falls",
+    "Ironvale", "Juniper Crossing", "Kestrel Bend", "Larchwood",
+    "Morrow Creek", "Northreach", "Oakmere", "Palehaven",
+    "Quarry Bend", "Ravenmill", "Stillwater Junction", "Thornfield",
+    "Umber Ridge", "Vesper Grove", "Wickham Flats", "Yarrow Springs",
+    "Blackfen", "Copper Hollow", "Dryhaven", "Eastbarrow",
+    "Foxwell", "Griston", "Hollowmere", "Irongate Crossing",
+    "Kettle Ridge", "Lowbrook", "Millscar", "Nettleford",
+    "Oxbriar", "Pinebarrow", "Rookfield", "Slatehaven",
+    "Timberwell", "Westhollow", "Alderwatch", "Bracken Falls",
+    "Coldmill", "Duskford", "Elkbarrow", "Fallow Creek",
+    "Gravelmere", "Hawthorn Junction", "Ivory Bend", "Lockhaven Ridge",
+    "Marlowe Crossing", "Needlepoint", "Orchard Hollow", "Redwillow",
+    "Sable Creek", "Tallow Ridge", "Whitebriar", "Wrenford"
+  ]
+}

@@ -264,7 +264,7 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 4,
           "chance": 0.18,
           "count": {
@@ -273,7 +273,7 @@
           }
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 3,
           "chance": 0.14,
           "count": {

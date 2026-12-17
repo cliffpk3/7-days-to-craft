@@ -140,7 +140,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 20,
           "functions": [
             {

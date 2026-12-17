@@ -1,0 +1,28 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "7dtc_hidden_gates"
+	icon: "minecraft:barrier"
+	id: "7D7CF00000000000"
+	order_index: 99
+	always_invisible: true
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7D7CA11000000011"
+			invisible: true
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CA12000000011"
+					item: "seven_days_workbenches:blueprint"
+					consume_items: false
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "7DTC hidden gates"
+}

@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:flintlock_pistol",
+          "weight": 280
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:longarm",
+          "weight": 280
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:improvised_crossbow",
+          "weight": 140
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:scrapper",
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:mokova",
+          "weight": 75
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:turnpike",
+          "weight": 75
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:combat_shotgun",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:marlin",
+          "weight": 25
+        }
+      ]
+    }
+  ]
+}

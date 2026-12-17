@@ -1,0 +1,78 @@
+{
+  "_doc": "14/12/2026: Atlas tooltip of radio points (SevenDtcPoiInfo, seven-days-radio). structures: id or mod:* -> type, added to the templates of 7dtc_loot_distribution.json (this file wins). types: icons = probable resources (never a promise), minSkulls = floor of the 0-3 danger (the rest comes from 7dtc_difficulty_classes.json, same rule as area titles). Lang: 7dtc.poi.type.<type>. Changes apply to points marked after /reload.",
+  "structures": {
+    "modstructureabandoned:military": "military",
+    "survival_instinct:military_camp": "military",
+    "pmc_structures:camp": "military",
+    "modstructureabandoned:bunker": "military",
+    "modstructureabandoned:container": "treasure",
+    "survival_instinct:facility": "treasure",
+    "abandoned_urban:plane_crash": "treasure",
+    "abandoned_urban:train": "treasure",
+    "alexscaves:underground_cabin": "treasure",
+    "born_in_chaos_v1:firewell": "treasure",
+    "minecraft:buried_treasure": "treasure",
+    "scguns:*": "treasure",
+    "7dtc:dark_zone_cache": "dark_zone"
+  },
+  "types": {
+    "market": {
+      "icons": [
+        "minecraft:bread",
+        "survival_instinct:energy_can",
+        "sa_core:battery"
+      ]
+    },
+    "pharmacy": {
+      "icons": [
+        "survival_instinct:antibiotics",
+        "survival_instinct:bandage",
+        "survival_instinct:medkit_bag"
+      ]
+    },
+    "hardware": {
+      "icons": [
+        "seven_days_salvage:7dtc_mechanical_component",
+        "sa_core:screws",
+        "sa_core:duct_tape"
+      ]
+    },
+    "gas": {
+      "icons": [
+        "sa_core:jerry_can",
+        "sa_core:rubber",
+        "sa_core:plastic"
+      ]
+    },
+    "house": {
+      "icons": [
+        "sa_core:matchbox",
+        "survival_instinct:electronic_scrap",
+        "seven_days_salvage:7dtc_chemical"
+      ]
+    },
+    "military": {
+      "icons": [
+        "scguns:standard_copper_round",
+        "seven_days_workbenches:blueprint"
+      ],
+      "minSkulls": 2
+    },
+    "treasure": {
+      "icons": [
+        "seven_days_workbenches:blueprint"
+      ],
+      "minSkulls": 1
+    },
+    "dark_zone": {
+      "icons": [
+        "seven_days_workbenches:boss_core",
+        "scguns:raw_phosphor"
+      ],
+      "minSkulls": 3
+    },
+    "quest": {},
+    "city": {},
+    "unknown": {}
+  }
+}

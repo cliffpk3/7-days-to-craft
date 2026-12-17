@@ -1,0 +1,8 @@
+{
+  "tooltip.sa_decor.barricade_construction.line1": "Fecha uma porta ou janela.",
+  "tooltip.sa_decor.barricade_construction.line2": "Cada zumbi leva uns 10 s para derrubar; em grupo, menos.",
+  "tooltip.sa_decor.barricade_construction.line3": "Quebre você mesmo para pegar de volta.",
+  "tooltip.sa_decor.barricade_construction.line4": "Fabricada na aba Utility da Workbench.",
+  "block.sa_decor.barricade": "Barricade",
+  "block.sa_decor.big_barricade": "Big Barricade"
+}

@@ -285,7 +285,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:rice_cookie",
+          "name": "sa_combat:chips",
           "weight": 36,
           "functions": [
             {
@@ -299,7 +299,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:military_can",
+          "name": "minecraft:bread",
           "weight": 24,
           "functions": [
             {
@@ -313,7 +313,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:mre",
+          "name": "sa_combat:energy_bar",
           "weight": 20,
           "functions": [
             {
@@ -1225,7 +1225,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 2
         },
         {

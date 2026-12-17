@@ -48,7 +48,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:mre",
+          "name": "sa_combat:energy_bar",
           "weight": 40,
           "functions": [
             {

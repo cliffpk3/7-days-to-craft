@@ -146,7 +146,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 10,
           "functions": [
             {
@@ -277,6 +277,12 @@
             }
           ]
         }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
       ]
     },
     {
@@ -290,6 +296,12 @@
           "type": "minecraft:item",
           "name": "scguns:flintlock_pistol",
           "weight": 20
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
         }
       ]
     },
@@ -330,6 +342,12 @@
           "name": "seven_days_workbenches:blueprint_groups/explosives_l2",
           "weight": 200
         }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
       ]
     },
     {
@@ -337,7 +355,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.084
+          "chance": 0.0294
         }
       ],
       "entries": [

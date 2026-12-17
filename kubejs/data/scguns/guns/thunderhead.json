@@ -32,7 +32,7 @@
   "projectile": {
     "recoilAngle": 2.0,
     "recoilKick": 1.0,
-    "spread": 1.5,
+    "spread": 3.0,
     "criticalChance": 0.05,
     "advantage": "scguns:none",
     "damage": 13.0,
@@ -51,7 +51,8 @@
     "impactEffect": "scguns:lacerated",
     "impactEffectDuration": 300,
     "impactEffectChance": 0.3,
-    "impactEffectAmplifier": 0
+    "impactEffectAmplifier": 0,
+    "alwaysSpread": true
   },
   "projectile_1": {
     "alwaysSpread": true,

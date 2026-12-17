@@ -52,7 +52,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "scguns:needle",
+          "name": "sa_core:nails",
           "weight": 2,
           "functions": [
             {

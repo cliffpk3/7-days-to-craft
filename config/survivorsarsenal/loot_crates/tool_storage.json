@@ -167,7 +167,7 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "sa_core:glue",
+          "item": "seven_days_salvage:7dtc_chemical",
           "weight": 4,
           "chance": 0.26,
           "count": {

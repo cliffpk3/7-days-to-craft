@@ -1,0 +1,11 @@
+{
+  "_doc": "12/12/2026 (P.03.09): pickaxe effort per press; constant return force per tick (returnDelayTicks after the last press, 0 = always). ~4 presses/s: wood ~30 s, stone ~14 s, iron ~6 s, diamond/netherite ~3.5 s. Humvee box: 4 presses/s while aimed.",
+  "required": 100.0,
+  "wood": 4.5,
+  "stone": 5.5,
+  "iron": 8.0,
+  "diamond": 11.0,
+  "gold": 5.0,
+  "returnPerTick": 0.75,
+  "returnDelayTicks": 0
+}

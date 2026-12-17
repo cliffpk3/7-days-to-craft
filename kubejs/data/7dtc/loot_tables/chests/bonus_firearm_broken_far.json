@@ -1,0 +1,121 @@
+{
+  "type": "minecraft:chest",
+  "_doc": "04/12/2026 (usuario): arma quebrada a partir de 2000 blocos.",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:flintlock_pistol",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:longarm",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:musket",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:scrapper",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:pax",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:makeshift_rifle",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:defender_pistol",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:blunderbuss",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:doublet",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:handcannon",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_damage",
+              "damage": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "sa_core:can_opener",
+          "item": "sa_core:metal_scrap",
           "weight": 8,
           "chance": 0.44,
           "count": {
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "item": "zombie_extreme:cleaver",
+          "item": "zombie_extreme:ignotlead",
           "weight": 2,
           "chance": 0.08,
           "count": {

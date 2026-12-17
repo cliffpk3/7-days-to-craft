@@ -1,0 +1,639 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "tabs": {
+    "weapons/melee": [
+      {
+        "id": "7dtc_stone_weapons",
+        "label_key": "gui.7dtc.family.stone_weapons",
+        "item_patterns": [
+          "divine_weaponry:stone_*"
+        ]
+      },
+      {
+        "id": "7dtc_iron_weapons",
+        "label_key": "gui.7dtc.family.iron_weapons",
+        "item_patterns": [
+          "divine_weaponry:iron_*"
+        ]
+      },
+      {
+        "id": "7dtc_diamond_weapons",
+        "label_key": "gui.7dtc.family.diamond_weapons",
+        "item_patterns": [
+          "divine_weaponry:diamond_*"
+        ]
+      },
+      {
+        "id": "7dtc_netherite_weapons",
+        "label_key": "gui.7dtc.family.netherite_weapons",
+        "item_patterns": [
+          "divine_weaponry:netherite_*"
+        ]
+      }
+    ],
+    "weapons/firearms": [
+      {
+        "id": "7dtc_pistols_and_revolvers",
+        "label_key": "gui.7dtc.family.pistols_and_revolvers",
+        "items": [
+          "scguns:flintlock_pistol",
+          "scguns:longarm",
+          "scguns:scrapper",
+          "scguns:pax",
+          "scguns:defender_pistol",
+          "scguns:raygun",
+          "scguns:auvtomag",
+          "scguns:gyrojet_pistol",
+          "scguns:hyperbaria",
+          "scguns:krauser",
+          "scguns:mokova",
+          "scguns:osgood_50",
+          "scguns:prima_materia",
+          "scguns:railworker",
+          "scguns:trenchur",
+          "scguns:umax_pistol",
+          "scguns:whizzbanger",
+          "scguns:bruiser",
+          "scguns:m22_waltz",
+          "scguns:micina",
+          "scguns:sequoia",
+          "scguns:ultra_knight_hawk",
+          "scguns:uppercut"
+        ]
+      },
+      {
+        "id": "7dtc_rifles",
+        "label_key": "gui.7dtc.family.rifles",
+        "items": [
+          "scguns:musket",
+          "scguns:makeshift_rifle",
+          "scguns:fencer_carabine",
+          "scguns:teslock_rifle",
+          "scguns:iron_javelin",
+          "scguns:dark_matter",
+          "scguns:drill",
+          "scguns:gale",
+          "scguns:grandle",
+          "scguns:grandle_og",
+          "scguns:kalaskah",
+          "scguns:llr_director",
+          "scguns:lockewood",
+          "scguns:locust",
+          "scguns:m3_carabine",
+          "scguns:m3_marksman",
+          "scguns:marlin",
+          "scguns:nervepinch",
+          "scguns:red_raydar",
+          "scguns:rg_jigsaw",
+          "scguns:sculk_resonator",
+          "scguns:valora",
+          "scguns:vulcanic_repeater",
+          "scguns:winnie",
+          "scguns:zilk_45"
+        ]
+      },
+      {
+        "id": "7dtc_submachine_guns",
+        "label_key": "gui.7dtc.family.submachine_guns",
+        "items": [
+          "scguns:repeating_musket",
+          "scguns:greaser_smg",
+          "scguns:carapice",
+          "scguns:freyr",
+          "scguns:mak_mkii",
+          "scguns:nailer",
+          "scguns:prush_gun",
+          "scguns:rat_king_and_queen",
+          "scguns:rusty_gnat",
+          "scguns:soul_drummer",
+          "scguns:whispers"
+        ]
+      },
+      {
+        "id": "7dtc_shotguns",
+        "label_key": "gui.7dtc.family.shotguns",
+        "items": [
+          "scguns:blunderbuss",
+          "scguns:doublet",
+          "scguns:handcannon",
+          "scguns:fencer_thumper",
+          "scguns:callwell",
+          "scguns:combat_shotgun",
+          "scguns:jackhammer",
+          "scguns:boomstick",
+          "scguns:brawler",
+          "scguns:callwell_conversion",
+          "scguns:callwell_terminal",
+          "scguns:drill_conversion",
+          "scguns:echoes_2",
+          "scguns:floundergat",
+          "scguns:homemaker",
+          "scguns:inertial",
+          "scguns:jr_wristbreaker",
+          "scguns:killer_23",
+          "scguns:mangalitsa",
+          "scguns:newborn_cyst",
+          "scguns:shellurker",
+          "scguns:venturi"
+        ]
+      },
+      {
+        "id": "7dtc_precision_weapons",
+        "label_key": "gui.7dtc.family.precision_weapons",
+        "items": [
+          "scguns:astella",
+          "scguns:big_bore",
+          "scguns:forlorn_hope",
+          "scguns:howler",
+          "scguns:iron_spear",
+          "scguns:mas_55",
+          "scguns:mas_peddler",
+          "scguns:pyroclastic_flow",
+          "scguns:saketini",
+          "scguns:saketini_ironport",
+          "scguns:stiletto",
+          "scguns:trotters",
+          "scguns:turnpike",
+          "scguns:whistler"
+        ]
+      },
+      {
+        "id": "7dtc_machine_guns",
+        "label_key": "gui.7dtc.family.machine_guns",
+        "items": [
+          "scguns:cogloader",
+          "scguns:birdfeeder",
+          "scguns:earths_corpse",
+          "scguns:gattaler",
+          "scguns:howler_conversion",
+          "scguns:spirulida",
+          "scguns:stigg"
+        ]
+      },
+      {
+        "id": "7dtc_beam_and_energy_weapons",
+        "label_key": "gui.7dtc.family.beam_and_energy_weapons",
+        "items": [
+          "scguns:laser_musket",
+          "scguns:cr4k_mining_laser",
+          "scguns:flayed_god",
+          "scguns:minksy",
+          "scguns:shard_culler",
+          "scguns:waltz_conversion",
+          "scguns:plasmabuss",
+          "scguns:gauss_rifle",
+          "scguns:libertas",
+          "scguns:plasgun",
+          "scguns:sterilizer",
+          "scguns:tl_runner",
+          "scguns:arc_worker",
+          "scguns:lone_wonder",
+          "scguns:pulsar"
+        ]
+      },
+      {
+        "id": "7dtc_launchers",
+        "label_key": "gui.7dtc.family.launchers",
+        "items": [
+          "scguns:blooper",
+          "scguns:cyclone",
+          "scguns:dozier_rl",
+          "scguns:hammer_gl",
+          "scguns:rocket_rifle",
+          "scguns:scratches",
+          "scguns:terra_incognita",
+          "scguns:thunderhead",
+          "scguns:triquetra",
+          "scguns:truant",
+          "scguns:weevil"
+        ]
+      },
+      {
+        "id": "7dtc_special_weapons",
+        "label_key": "gui.7dtc.family.special_weapons",
+        "items": [
+          "scguns:basker",
+          "scguns:inquisitor",
+          "scguns:spitfire",
+          "scguns:crusader",
+          "scguns:hullbreaker",
+          "scguns:niami"
+        ]
+      },
+      {
+        "id": "7dtc_bows_and_crossbows",
+        "label_key": "gui.7dtc.family.bows_and_crossbows",
+        "items": [
+          "sa_combat:improvised_crossbow",
+          "sa_combat:compound_bow"
+        ]
+      }
+    ],
+    "weapons/attachments": [
+      {
+        "id": "7dtc_sights",
+        "label_key": "gui.7dtc.family.sights",
+        "items": [
+          "scguns:medium_scope",
+          "scguns:long_scope",
+          "scguns:laser_sight",
+          "scguns:reflex_sight"
+        ]
+      },
+      {
+        "id": "7dtc_barrel_attachments",
+        "label_key": "gui.7dtc.family.barrel_attachments",
+        "items": [
+          "scguns:extended_barrel",
+          "scguns:silencer",
+          "scguns:advanced_silencer",
+          "scguns:muzzle_brake"
+        ]
+      },
+      {
+        "id": "7dtc_handling",
+        "label_key": "gui.7dtc.family.handling",
+        "items": [
+          "scguns:weighted_stock",
+          "scguns:vertical_grip",
+          "scguns:bump_stock"
+        ]
+      },
+      {
+        "id": "7dtc_magazines",
+        "label_key": "gui.7dtc.family.magazines",
+        "items": [
+          "scguns:extended_mag",
+          "scguns:speed_mag"
+        ]
+      },
+      {
+        "id": "7dtc_bayonets",
+        "label_key": "gui.7dtc.family.bayonets",
+        "items": [
+          "scguns:iron_bayonet",
+          "scguns:diamond_bayonet",
+          "scguns:netherite_bayonet"
+        ]
+      }
+    ],
+    "weapons/weapon_parts": [
+      {
+        "id": "7dtc_barrels",
+        "label_key": "gui.7dtc.family.barrels",
+        "items": [
+          "scguns:stone_gun_barrel",
+          "scguns:gun_barrel",
+          "scguns:heavy_gun_barrel"
+        ]
+      },
+      {
+        "id": "7dtc_mechanisms",
+        "label_key": "gui.7dtc.family.mechanisms",
+        "items": [
+          "scguns:firing_unit",
+          "scguns:rapid_firing_unit",
+          "scguns:wooden_stock",
+          "scguns:gun_magazine"
+        ]
+      },
+      {
+        "id": "7dtc_frames_and_casings",
+        "label_key": "gui.7dtc.family.frames_and_casings",
+        "items": [
+          "scguns:treated_iron_gun_frame",
+          "scguns:diamond_steel_gun_frame",
+          "scguns:empty_tank",
+          "scguns:large_iron_casing"
+        ]
+      }
+    ],
+    "armor/equipment": [
+      {
+        "id": "7dtc_iron_armor",
+        "label_key": "gui.7dtc.family.iron_armor",
+        "item_patterns": [
+          "minecraft:iron_*"
+        ]
+      },
+      {
+        "id": "7dtc_scrap_armor",
+        "label_key": "gui.7dtc.family.scrap_armor",
+        "item_patterns": [
+          "scguns:scrap_*"
+        ]
+      },
+      {
+        "id": "7dtc_soldier_armor",
+        "label_key": "gui.7dtc.family.soldier_armor",
+        "items": [
+          "fracturepoint:fsb_soldier_helmet",
+          "fracturepoint:fsb_soldier_chestplate",
+          "fracturepoint:fsb_leggings",
+          "fracturepoint:fsb_boots"
+        ]
+      },
+      {
+        "id": "7dtc_diamond_armor",
+        "label_key": "gui.7dtc.family.diamond_armor",
+        "item_patterns": [
+          "minecraft:diamond_*"
+        ]
+      },
+      {
+        "id": "7dtc_commander_armor",
+        "label_key": "gui.7dtc.family.commander_armor",
+        "item_patterns": [
+          "fracturepoint:insurgency_commander_*"
+        ]
+      },
+      {
+        "id": "7dtc_squad_leader_armor",
+        "label_key": "gui.7dtc.family.squad_leader_armor",
+        "item_patterns": [
+          "fracturepoint:fsb_squad_leader_*"
+        ]
+      },
+      {
+        "id": "7dtc_beta_7_armor",
+        "label_key": "gui.7dtc.family.beta_7_armor",
+        "item_patterns": [
+          "fracturepoint:beta7_*"
+        ]
+      },
+      {
+        "id": "7dtc_exo_suit",
+        "label_key": "gui.7dtc.family.exo_suit",
+        "item_patterns": [
+          "scguns:exo_suit_*"
+        ]
+      },
+      {
+        "id": "7dtc_diamond_steel_armor",
+        "label_key": "gui.7dtc.family.diamond_steel_armor",
+        "item_patterns": [
+          "scguns:diamond_steel_*"
+        ]
+      }
+    ],
+    "utility/potions": [
+      {
+        "id": "7dtc_wound_care",
+        "label_key": "gui.7dtc.family.wound_care",
+        "items": [
+          "survival_instinct:homemade_bandage",
+          "survival_instinct:bandage",
+          "scguns:enchanted_bandage",
+          "survival_instinct:adrenaline_injector"
+        ]
+      },
+      {
+        "id": "7dtc_medication",
+        "label_key": "gui.7dtc.family.medication",
+        "items": [
+          "survival_instinct:antibiotics",
+          "survival_instinct:blood_syringe"
+        ]
+      },
+      {
+        "id": "7dtc_drugs",
+        "label_key": "gui.7dtc.family.drugs",
+        "items": [
+          "survival_instinct:adrenaline_syringe",
+          "survival_instinct:morphine_syringe",
+          "seven_days_skill_bridge:predator_eye_drops",
+          "sa_combat:stamina_boost_pills"
+        ]
+      },
+      {
+        "id": "7dtc_medical_kits",
+        "label_key": "gui.7dtc.family.medical_kits",
+        "items": [
+          "survival_instinct:medkit_bag",
+          "survival_instinct:survival_medkit"
+        ]
+      }
+    ],
+    "utility/utilities": [
+      {
+        "id": "7dtc_loose_field_radio",
+        "label_key": "gui.7dtc.family.field_equipment",
+        "items": [
+          "seven_days_radio:7dtc_field_radio"
+        ]
+      },
+      {
+        "id": "7dtc_repair_kits",
+        "label_key": "gui.7dtc.family.repair_kits",
+        "items": [
+          "sa_combat:repair_kit_i",
+          "sa_combat:repair_kit_ii",
+          "sa_combat:repair_kit_iii"
+        ]
+      },
+      {
+        "id": "7dtc_backpacks",
+        "label_key": "gui.7dtc.family.backpacks",
+        "items": [
+          "seven_days_workbenches:7dtc_small_backpack",
+          "seven_days_workbenches:7dtc_medium_backpack",
+          "quark:backpack"
+        ]
+      },
+      {
+        "id": "7dtc_traps_and_alarms",
+        "label_key": "gui.7dtc.family.traps_and_alarms",
+        "items": [
+          "seven_days_traps:wire_trap",
+          "seven_days_traps:barbed_wire",
+          "sa_decor:barricade",
+          "sa_decor:big_barricade",
+          "seven_days_traps:bear_trap"
+        ]
+      },
+      {
+        "id": "7dtc_multitools",
+        "label_key": "gui.7dtc.family.multitools",
+        "items": [
+          "sa_core:scrap_multitool",
+          "sa_core:ashen_steel_multitool",
+          "grapplemod:grapplinghook"
+        ]
+      }
+    ],
+    "utility/engineering": [
+      {
+        "id": "7dtc_materials",
+        "label_key": "gui.7dtc.family.materials",
+        "items": [
+          "create:andesite_alloy"
+        ]
+      },
+      {
+        "id": "7dtc_power_generation",
+        "label_key": "gui.7dtc.family.power_generation",
+        "items": [
+          "create:water_wheel",
+          "create:large_water_wheel"
+        ]
+      },
+      {
+        "id": "7dtc_transmission",
+        "label_key": "gui.7dtc.family.transmission",
+        "items": [
+          "create:shaft",
+          "create:cogwheel",
+          "create:large_cogwheel",
+          "create:gearbox",
+          "create:clutch",
+          "create:gearshift"
+        ]
+      },
+      {
+        "id": "7dtc_machines",
+        "label_key": "gui.7dtc.family.machines",
+        "items": [
+          "create:depot",
+          "create:encased_fan",
+          "create:mechanical_press",
+          "create:mechanical_mixer"
+        ]
+      }
+    ],
+    "ordnance/ammo": [
+      {
+        "id": "7dtc_cartridges_and_shells",
+        "label_key": "gui.7dtc.family.cartridges_and_shells",
+        "items": [
+          "scguns:powder_and_ball",
+          "scguns:compact_copper_round",
+          "scguns:standard_copper_round",
+          "scguns:shotgun_shell",
+          "scguns:compact_advanced_round",
+          "scguns:advanced_round"
+        ]
+      },
+      {
+        "id": "7dtc_arrows_and_bolts",
+        "label_key": "gui.7dtc.family.arrows_and_bolts",
+        "items": [
+          "minecraft:arrow",
+          "quark:torch_arrow",
+          "sa_combat:improvised_bolt",
+          "sa_combat:tactical_bolt",
+          "seven_days_darkzone:7dtc_phosphor_flare"
+        ]
+      },
+      {
+        "id": "7dtc_industrial_projectiles",
+        "label_key": "gui.7dtc.family.industrial_projectiles",
+        "items": [
+          "sa_core:nails",
+          "scguns:air_canister",
+          "scguns:reinforced_air_canister"
+        ]
+      },
+      {
+        "id": "7dtc_energy_and_explosive_ammo",
+        "label_key": "gui.7dtc.family.energy_and_explosive_ammo",
+        "items": [
+          "scguns:energy_cell",
+          "scguns:rocket",
+          "scguns:he_grenade_round"
+        ]
+      }
+    ],
+    "ordnance/explosives": [
+      {
+        "id": "7dtc_damage",
+        "label_key": "gui.7dtc.family.damage",
+        "items": [
+          "scguns:grenade",
+          "sa_combat:molotov",
+          "sa_combat:pipe_bomb",
+          "sa_combat:nail_bomb",
+          "sa_combat:frag_grenade",
+          "sa_combat:incendiary_grenade"
+        ]
+      },
+      {
+        "id": "7dtc_control",
+        "label_key": "gui.7dtc.family.control",
+        "items": [
+          "scguns:stun_grenade",
+          "scguns:gas_grenade",
+          "scguns:choke_bomb",
+          "sa_combat:smoke_grenade"
+        ]
+      }
+    ],
+    "ordnance/defense": [
+      {
+        "id": "7dtc_turrets",
+        "label_key": "gui.7dtc.family.turrets",
+        "items": [
+          "scguns:turret_platform",
+          "scguns:basic_turret",
+          "scguns:auto_turret",
+          "scguns:shotgun_turret",
+          "scguns:sniper_turret"
+        ]
+      },
+      {
+        "id": "7dtc_turret_modules",
+        "label_key": "gui.7dtc.family.turret_modules",
+        "items": [
+          "scguns:hostile_turret_targeting_module",
+          "scguns:damage_turret_module",
+          "scguns:fire_rate_turret_module",
+          "scguns:range_turret_module",
+          "scguns:ammo_turret_module",
+          "scguns:shell_catcher_turret_module"
+        ]
+      }
+    ],
+    "forge/refine": [
+      {
+        "id": "7dtc_mechanical_materials",
+        "label_key": "gui.7dtc.family.mechanical_materials",
+        "items": [
+          "seven_days_salvage:7dtc_mechanical_component",
+          "scguns:heavy_gun_parts",
+          "survival_instinct:exo_component"
+        ]
+      },
+      {
+        "id": "7dtc_electrical_materials",
+        "label_key": "gui.7dtc.family.electrical_materials",
+        "items": [
+          "sa_core:battery",
+          "sa_core:copper_wire",
+          "survival_instinct:energy_storage_battery",
+          "scguns:energy_core"
+        ]
+      },
+      {
+        "id": "7dtc_textiles_and_protection",
+        "label_key": "gui.7dtc.family.textiles_and_protection",
+        "items": [
+          "sa_core:fiber_fabric",
+          "sa_core:duct_tape",
+          "sa_core:kevlar",
+          "scguns:armor_plate",
+          "scguns:heavy_armor_plate"
+        ]
+      },
+      {
+        "id": "7dtc_chemical_materials",
+        "label_key": "gui.7dtc.family.chemical_materials",
+        "items": [
+          "minecraft:gunpowder",
+          "seven_days_salvage:7dtc_volatile_compound",
+          "scguns:vehement_coal",
+          "survival_instinct:alcohol_wipes"
+        ]
+      }
+    ]
+  }
+}

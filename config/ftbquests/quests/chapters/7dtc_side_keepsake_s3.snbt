@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_keepsake.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_keepsake.0.lore}"]
 			icon: "minecraft:paper"
 			id: "7D7C760000000031"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/keepsake_accepted_s3"

@@ -38,7 +38,7 @@
     "energyUse": 25.0,
     "recoilAngle": 1.0,
     "recoilKick": 1.2,
-    "spread": 4.0,
+    "spread": 4.4,
     "criticalChance": 0.05,
     "advantage": "scguns:none",
     "damage": 4.5,
@@ -47,7 +47,7 @@
     "damageFalloffMinMultiplier": 0.5,
     "armorPen": 0.0,
     "gravity": true,
-    "item": "scguns:needle",
+    "item": "sa_core:nails",
     "ejectsCasing": false,
     "life": 45,
     "size": 0.05,
@@ -61,7 +61,7 @@
   "reloads": {
     "emptyMagTimer": 10,
     "maxAmmo": 28,
-    "reloadItem": "scguns:needle",
+    "reloadItem": "sa_core:nails",
     "reloadTimer": 20,
     "reloadType": "scguns:mag_fed"
   },

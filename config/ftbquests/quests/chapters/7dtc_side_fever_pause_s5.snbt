@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_fever_pause.0.description.1}", "{7dtc:text key:7dtc.quest.side_fever_pause.0.description.2}"]
 			icon: "minecraft:red_bed"
 			id: "7D7C780000000051"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/fever_pause_accepted_s5"
@@ -31,7 +32,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_fever_pause.1.description.1}"]
 			disable_toast: true
 			hide_until_deps_complete: true
-			icon: "scguns:needle"
+			icon: "sa_core:nails"
 			id: "7D7C780000000052"
 			tasks: [{
 				advancement: "7dtc:side/fever_pause_made_s5"

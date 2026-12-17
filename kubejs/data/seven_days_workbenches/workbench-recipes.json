@@ -3,6 +3,23 @@
   "status": "first_playable_pass; sa_core_multitools_20261110: multiferramentas so na bancada de utilidades (N2 sucata, N3 aco cinzento); recipe_review_20261112; darkzone_balance_20261113; 7dtc_intro_radio_20261128",
   "recipes": [
     {
+      "bench": "utility_potion",
+      "level": 2,
+      "output": "sa_combat:stamina_boost_pills",
+      "count": 1,
+      "materials": [
+        {
+          "item": "survival_instinct:antibiotics",
+          "count": 1
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "count": 5
+        }
+      ],
+      "note": "03/12/2026 (user): Wolf Scent Pills, rare."
+    },
+    {
       "bench": "weapons",
       "level": 1,
       "output": "divine_weaponry:stone_battleaxe",
@@ -1082,7 +1099,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -1140,7 +1157,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -1176,7 +1193,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         }
       ]
@@ -1208,7 +1225,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         }
       ]
@@ -1224,7 +1241,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -1286,7 +1303,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -1310,7 +1327,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -1335,7 +1352,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -1376,7 +1393,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         }
       ]
@@ -1396,7 +1413,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -1515,7 +1532,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -1535,7 +1552,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -1558,7 +1575,7 @@
     },
     {
       "bench": "weapons",
-      "level": 3,
+      "level": 1,
       "output": "scguns:combat_shotgun",
       "count": 1,
       "materials": [
@@ -1567,7 +1584,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 5
         },
         {
@@ -1599,7 +1616,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 5
         },
         {
@@ -1667,7 +1684,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 6
         },
         {
@@ -2473,7 +2490,7 @@
           "count": 6
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -2790,7 +2807,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -2823,7 +2840,7 @@
         },
         {
           "item": "minecraft:string",
-          "count": 2
+          "count": 40
         },
         {
           "item": "born_in_chaos_v1:monster_skin",
@@ -2859,15 +2876,15 @@
           "count": 1
         },
         {
-          "item": "born_in_chaos_v1:river_mint",
-          "count": 5
+          "item": "seven_days_salvage:7dtc_filtered_plasma",
+          "count": 2
         },
         {
           "item": "seven_days_salvage:7dtc_chemical",
           "count": 1
         }
       ],
-      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Rare: 5 River Mint."
+      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Rare: 25 Rotten Flesh (03/12/2026 user, was 5 River Mint). 04/12/2026 (user): 2 Filtered Plasma (Refinery, 8 Rotten Flesh each) instead of 25 Rotten Flesh."
     },
     {
       "bench": "utility_potion",
@@ -2876,7 +2893,7 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:needle",
+          "item": "sa_core:nails",
           "count": 1
         },
         {
@@ -2901,7 +2918,7 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:needle",
+          "item": "sa_core:nails",
           "count": 1
         },
         {
@@ -2909,7 +2926,7 @@
           "count": 1
         },
         {
-          "item": "minecraft:poppy",
+          "item": "minecraft:sugar",
           "count": 2
         },
         {
@@ -3630,7 +3647,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -3722,7 +3739,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -3791,7 +3808,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 4
         }
       ]
@@ -3835,7 +3852,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -3929,7 +3946,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -3962,7 +3979,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4058,7 +4075,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -4143,7 +4160,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4176,7 +4193,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4300,7 +4317,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4396,7 +4413,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4484,7 +4501,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4512,7 +4529,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4600,7 +4617,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4812,7 +4829,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4864,7 +4881,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -4980,7 +4997,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5128,7 +5145,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -5156,7 +5173,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -5188,7 +5205,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 5
         },
         {
@@ -5235,7 +5252,7 @@
     },
     {
       "bench": "weapons",
-      "level": 3,
+      "level": 1,
       "output": "scguns:marlin",
       "count": 1,
       "materials": [
@@ -5252,7 +5269,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5336,7 +5353,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5383,7 +5400,7 @@
     },
     {
       "bench": "weapons",
-      "level": 2,
+      "level": 1,
       "output": "scguns:mokova",
       "count": 1,
       "materials": [
@@ -5392,7 +5409,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5424,7 +5441,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5520,7 +5537,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5608,7 +5625,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5664,7 +5681,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5729,7 +5746,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5793,7 +5810,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5822,7 +5839,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5850,7 +5867,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -5890,7 +5907,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 3
         }
       ]
@@ -5906,7 +5923,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -5935,7 +5952,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -6367,7 +6384,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -6404,7 +6421,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -6436,7 +6453,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -6515,7 +6532,7 @@
     },
     {
       "bench": "weapons",
-      "level": 2,
+      "level": 1,
       "output": "scguns:turnpike",
       "count": 1,
       "materials": [
@@ -6584,7 +6601,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -6680,7 +6697,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -6888,7 +6905,7 @@
           "count": 1
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         },
         {
@@ -6947,18 +6964,6 @@
         {
           "item": "minecraft:iron_nugget",
           "count": 3
-        }
-      ]
-    },
-    {
-      "bench": "ordnance",
-      "level": 1,
-      "output": "scguns:needle",
-      "count": 8,
-      "materials": [
-        {
-          "item": "sa_core:nails",
-          "count": 4
         }
       ]
     },
@@ -7094,18 +7099,38 @@
     {
       "bench": "utility_potion",
       "level": 1,
-      "output": "seven_days_traps:can_alarm",
+      "output": "sa_decor:barricade",
       "count": 1,
       "materials": [
         {
-          "item": "sa_core:empty_can",
-          "count": 4
+          "item": "minecraft:oak_planks",
+          "count": 4,
+          "tag": "minecraft:planks"
         },
         {
-          "item": "minecraft:string",
+          "item": "sa_core:nails",
           "count": 2
         }
-      ]
+      ],
+      "note": "17/12/2026 (user): barricades crafted at the Workbench; Can Alarm retired."
+    },
+    {
+      "bench": "utility_potion",
+      "level": 1,
+      "output": "sa_decor:big_barricade",
+      "count": 1,
+      "materials": [
+        {
+          "item": "minecraft:oak_planks",
+          "count": 8,
+          "tag": "minecraft:planks"
+        },
+        {
+          "item": "sa_core:nails",
+          "count": 4
+        }
+      ],
+      "note": "17/12/2026 (user): barricades crafted at the Workbench; Can Alarm retired."
     },
     {
       "bench": "utility_potion",
@@ -7139,7 +7164,7 @@
         },
         {
           "item": "minecraft:string",
-          "count": 2
+          "count": 5
         }
       ]
     },
@@ -7159,7 +7184,7 @@
         },
         {
           "item": "minecraft:string",
-          "count": 2
+          "count": 20
         },
         {
           "item": "sa_core:screws",
@@ -7252,7 +7277,7 @@
       ]
     },
     {
-      "bench": "utility_potion",
+      "bench": "ordnance",
       "level": 2,
       "output": "seven_days_darkzone:7dtc_phosphor_flare",
       "count": 2,
@@ -7278,7 +7303,7 @@
           "count": 2
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         }
       ]
@@ -7530,7 +7555,7 @@
       "count": 1,
       "materials": [
         {
-          "item": "scguns:needle",
+          "item": "sa_core:nails",
           "count": 1
         },
         {
@@ -7547,23 +7572,6 @@
         }
       ],
       "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Trauma Injector: heals 6 hearts at once (seven_days_medicine traumaItems)."
-    },
-    {
-      "bench": "utility_potion",
-      "level": 1,
-      "output": "survival_instinct:alcohol_wipes",
-      "count": 2,
-      "materials": [
-        {
-          "item": "seven_days_salvage:7dtc_chemical",
-          "count": 1
-        },
-        {
-          "item": "survival_instinct:cloth",
-          "count": 1
-        }
-      ],
-      "note": "21/11/2026 (user): medicine reform, docs/7DTC-MEDICINA-REFORMA-20261121.md. Alcohol Wipes had no recipe."
     },
     {
       "bench": "utility_potion",

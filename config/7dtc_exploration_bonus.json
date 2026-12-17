@@ -1,10 +1,11 @@
 {
+  "_doc_20261203": "03/12/2026 (usuario): corte de loot de armas/blueprints, arma 0.1667->0.06, blueprint 0.25->0.09 (docs/codex/relatorios/7dtc-loot-abundancia-20261203.md).",
   "_doc": "Bonus de exploracao (29/11/2026). Cada area 32x32 sorteia cada bonus uma unica vez, no primeiro conteiner com loot aberto nela (bau, barril, caixa; nao vale para blocos quebrados nem mobs). chance = probabilidade por area; table = tabela rolada uma vez. Sorte adaptativa (30/11/2026), por jogador que abre: needEffects+needMultiplier (infectado = chance x2), pityAreas (infectado, apos N areas sem acerto a proxima acerta), stockItems+stockLimit+stockMultiplier (carregando >= limite, inclusive na mochila, chance x0.5), cooldownAreas+cooldownMultiplier (logo apos um acerto a chance cai e volta ao normal em N areas). Perfil 1: so a cota medica.",
   "enabled": true,
   "rolls": [
     {
       "key": "firearm",
-      "chance": 0.1667,
+      "chance": 0.05,
       "table": "7dtc:chests/bonus_firearm",
       "needEffects": [],
       "needMultiplier": 1.0,
@@ -16,11 +17,31 @@
       "cooldownMultiplier": 0.5,
       "distanceStart": 1000,
       "distanceFull": 4000,
-      "distanceMaxBonus": 0.5
+      "distanceMaxBonus": 0.5,
+      "farTable": "7dtc:chests/bonus_firearm_far",
+      "farTableFrom": 2000
+    },
+    {
+      "key": "broken_firearm",
+      "chance": 0.1,
+      "table": "7dtc:chests/bonus_firearm_broken",
+      "needEffects": [],
+      "needMultiplier": 1.0,
+      "pityAreas": 0,
+      "stockItems": [],
+      "stockLimit": 0,
+      "stockMultiplier": 1.0,
+      "cooldownAreas": 6,
+      "cooldownMultiplier": 0.5,
+      "distanceStart": 1000,
+      "distanceFull": 4000,
+      "distanceMaxBonus": 0.5,
+      "farTable": "7dtc:chests/bonus_firearm_broken_far",
+      "farTableFrom": 2000
     },
     {
       "key": "blueprint",
-      "chance": 0.25,
+      "chance": 0.09,
       "table": "7dtc:chests/bonus_blueprint",
       "needEffects": [],
       "needMultiplier": 1.0,
@@ -83,5 +104,6 @@
   "ammoDistanceStart": 1000,
   "ammoDistanceFull": 4000,
   "ammoMaxBonus": 0.5,
-  "_doc_distance": "01/12/2026 (usuario): sorte por distancia na arma e na blueprint. distanceStart/distanceFull/distanceMaxBonus: a chance cresce ate x(1+bonus) longe do spawn; farTable/farTableFrom: a partir dessa distancia a tabela melhor (blueprint: L2 com um pouco de L3)."
+  "_doc_distance": "01/12/2026 (usuario): sorte por distancia na arma e na blueprint. distanceStart/distanceFull/distanceMaxBonus: a chance cresce ate x(1+bonus) longe do spawn; farTable/farTableFrom: a partir dessa distancia a tabela melhor (blueprint: L2 com um pouco de L3).",
+  "_doc_20261204": "04/12/2026 (usuario): arma inteira 0.06->0.05 (1 em 20 areas), tabela far a partir de 2000 blocos; broken_firearm 0.10 (arma 0%, desmontavel)."
 }

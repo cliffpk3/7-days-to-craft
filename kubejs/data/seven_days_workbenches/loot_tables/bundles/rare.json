@@ -234,7 +234,7 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "survival_instinct:mre",
+              "name": "sa_combat:energy_bar",
               "functions": [
                 {
                   "function": "minecraft:set_count",
@@ -282,7 +282,7 @@
             },
             {
               "type": "minecraft:item",
-              "name": "survival_instinct:chocolate_bar",
+              "name": "sa_combat:chocolate_bar",
               "functions": [
                 {
                   "function": "minecraft:set_count",

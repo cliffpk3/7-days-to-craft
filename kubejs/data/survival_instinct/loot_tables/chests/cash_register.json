@@ -5,18 +5,8 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "set_count",
-              "count": {
-                "min": 0,
-                "max": 6
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 1
         }
       ]
     },

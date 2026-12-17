@@ -11,47 +11,47 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:sardine_can",
+          "name": "minecraft:cooked_beef",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:fruit_can",
+          "name": "minecraft:apple",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tomato_soup",
+          "name": "minecraft:bread",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cheese_chips",
+          "name": "sa_combat:chips",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:chocolate_bar",
+          "name": "sa_combat:chocolate_bar",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:rice_cookie",
+          "name": "sa_combat:chips",
           "weight": 1
         },
         {
@@ -81,7 +81,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:beer",
+          "name": "survival_instinct:wine",
           "weight": 1
         },
         {
@@ -114,19 +114,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "survival_instinct:thread",
-          "weight": 9,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 9
         },
         {
           "type": "minecraft:item",
@@ -235,7 +224,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:mre",
+          "name": "sa_combat:energy_bar",
           "weight": 2
         },
         {
@@ -284,8 +273,7 @@
           "weight": 8
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:pliers",
+          "type": "minecraft:empty",
           "weight": 8
         },
         {
@@ -344,7 +332,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "scguns:gun_parts",
+          "name": "seven_days_salvage:7dtc_mechanical_component",
           "weight": 1,
           "conditions": [
             {

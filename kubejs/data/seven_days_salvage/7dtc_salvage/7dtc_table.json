@@ -312,6 +312,10 @@
       "outputs": {
         "sa_core:fiber_fabric": 1,
         "sa_core:kevlar": 1
+      },
+      "master": {
+        "item": "survival_instinct:cloth",
+        "per": 4
       }
     },
     {
@@ -331,6 +335,10 @@
       "item": "survival_instinct:empty_bag",
       "outputs": {
         "survival_instinct:cloth": 2
+      },
+      "master": {
+        "item": "minecraft:string",
+        "per": 4
       }
     },
     {
@@ -627,7 +635,6 @@
     {
       "item": "survival_instinct:alcohol_wipes",
       "outputs": {
-        "seven_days_salvage:7dtc_chemical": 1,
         "survival_instinct:cloth": 1
       }
     },
@@ -674,30 +681,50 @@
       "item": "scguns:small_copper_casing",
       "outputs": {
         "sa_core:metal_scrap": 1
+      },
+      "master": {
+        "item": "minecraft:gunpowder",
+        "per": 32
       }
     },
     {
       "item": "scguns:small_iron_casing",
       "outputs": {
         "minecraft:iron_nugget": 2
+      },
+      "master": {
+        "item": "minecraft:gunpowder",
+        "per": 32
       }
     },
     {
       "item": "scguns:small_brass_casing",
       "outputs": {
         "sa_core:metal_scrap": 1
+      },
+      "master": {
+        "item": "minecraft:gunpowder",
+        "per": 32
       }
     },
     {
       "item": "scguns:medium_copper_casing",
       "outputs": {
         "sa_core:metal_scrap": 1
+      },
+      "master": {
+        "item": "minecraft:gunpowder",
+        "per": 32
       }
     },
     {
       "item": "scguns:medium_brass_casing",
       "outputs": {
         "sa_core:metal_scrap": 1
+      },
+      "master": {
+        "item": "minecraft:gunpowder",
+        "per": 32
       }
     },
     {
@@ -729,18 +756,6 @@
       "item": "survival_instinct:dungeons_and_combat_magazine",
       "outputs": {
         "minecraft:paper": 3
-      }
-    },
-    {
-      "item": "sa_core:money",
-      "outputs": {
-        "minecraft:paper": 2
-      }
-    },
-    {
-      "item": "sa_core:money_bundle",
-      "outputs": {
-        "minecraft:paper": 6
       }
     },
     {
@@ -791,6 +806,10 @@
         "survival_instinct:electronic_scrap": 1,
         "sa_core:battery": 1,
         "fracturepoint:polymer_compound": 1
+      },
+      "master": {
+        "item": "sa_core:copper_wire",
+        "per": 8
       }
     },
     {
@@ -799,6 +818,10 @@
         "survival_instinct:electronic_scrap": 1,
         "fracturepoint:polymer_compound": 1,
         "sa_core:screws": 1
+      },
+      "master": {
+        "item": "sa_core:copper_wire",
+        "per": 8
       }
     },
     {
@@ -903,13 +926,6 @@
       }
     },
     {
-      "item": "scguns:gun_parts",
-      "outputs": {
-        "sa_core:metal_scrap": 1,
-        "sa_core:screws": 1
-      }
-    },
-    {
       "item": "sa_core:battery",
       "outputs": {
         "survival_instinct:electronic_scrap": 1,
@@ -926,8 +942,7 @@
     {
       "item": "scguns:heavy_gun_parts",
       "outputs": {
-        "scguns:gun_parts": 1,
-        "seven_days_salvage:7dtc_mechanical_component": 1
+        "seven_days_salvage:7dtc_mechanical_component": 2
       }
     },
     {
@@ -978,6 +993,10 @@
         "scguns:heavy_gun_parts": 1,
         "seven_days_salvage:7dtc_mechanical_component": 2,
         "sa_core:metal_scrap": 2
+      },
+      "master": {
+        "item": "sa_core:copper_wire",
+        "per": 2
       }
     },
     {
@@ -1319,7 +1338,7 @@
       "item": "scguns:longarm",
       "outputs": {
         "scguns:stone_gun_barrel": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:wooden_stock": 1
       }
     },
@@ -1333,7 +1352,7 @@
     {
       "item": "scguns:scrapper",
       "outputs": {
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:copper_ingot": 2,
         "sa_core:screws": 1,
         "scguns:gun_barrel": 1
@@ -1342,7 +1361,7 @@
     {
       "item": "scguns:pax",
       "outputs": {
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:copper_ingot": 2,
         "sa_core:screws": 1,
         "scguns:firing_unit": 1
@@ -1352,7 +1371,7 @@
       "item": "scguns:makeshift_rifle",
       "outputs": {
         "scguns:gun_barrel": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:copper_ingot": 2,
         "sa_core:screws": 1,
         "scguns:firing_unit": 1
@@ -1362,7 +1381,7 @@
       "item": "scguns:defender_pistol",
       "outputs": {
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:firing_unit": 1,
         "scguns:gun_barrel": 1
       }
@@ -1378,7 +1397,7 @@
       "item": "scguns:doublet",
       "outputs": {
         "scguns:stone_gun_barrel": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:iron_ingot": 1,
         "scguns:wooden_stock": 1
       }
@@ -1387,7 +1406,7 @@
       "item": "scguns:handcannon",
       "outputs": {
         "scguns:stone_gun_barrel": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:iron_ingot": 1
       }
     },
@@ -1396,14 +1415,14 @@
       "outputs": {
         "scguns:stone_gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
       "item": "scguns:repeating_musket",
       "outputs": {
         "scguns:stone_gun_barrel": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:firing_unit": 1,
         "scguns:gun_magazine": 1
       }
@@ -1414,7 +1433,7 @@
         "scguns:gun_magazine": 1,
         "scguns:firing_unit": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -1450,7 +1469,7 @@
       "item": "scguns:fencer_thumper",
       "outputs": {
         "scguns:stone_gun_barrel": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:firing_unit": 1
       }
     },
@@ -1460,14 +1479,14 @@
         "scguns:diamond_steel_ingot": 1,
         "minecraft:leather": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:firing_unit": 1
       }
     },
     {
       "item": "scguns:combat_shotgun",
       "outputs": {
-        "scguns:gun_parts": 3,
+        "seven_days_salvage:7dtc_mechanical_component": 3,
         "scguns:gun_barrel": 1,
         "minecraft:leather": 1,
         "minecraft:iron_ingot": 2
@@ -1476,7 +1495,7 @@
     {
       "item": "scguns:iron_javelin",
       "outputs": {
-        "scguns:gun_parts": 3,
+        "seven_days_salvage:7dtc_mechanical_component": 3,
         "minecraft:diamond": 1,
         "minecraft:iron_ingot": 2,
         "scguns:rapid_firing_unit": 1
@@ -1493,7 +1512,7 @@
     {
       "item": "scguns:jackhammer",
       "outputs": {
-        "scguns:gun_parts": 3,
+        "seven_days_salvage:7dtc_mechanical_component": 3,
         "scguns:rapid_firing_unit": 1,
         "scguns:heavy_gun_barrel": 1,
         "minecraft:diamond": 2,
@@ -1681,7 +1700,7 @@
       "item": "scguns:rocket",
       "outputs": {
         "minecraft:gunpowder": 2,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -1768,7 +1787,7 @@
       "item": "scguns:iron_gun_frame",
       "outputs": {
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -1796,19 +1815,20 @@
       "item": "scguns:heavy_gun_barrel",
       "outputs": {
         "scguns:gun_barrel": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
       "item": "scguns:diamond_steel_gun_frame",
       "outputs": {
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 2
+        "seven_days_salvage:7dtc_mechanical_component": 2
       }
     },
     {
       "item": "quark:backpack",
       "outputs": {
+        "minecraft:string": 16,
         "sa_core:kevlar": 1,
         "born_in_chaos_v1:monster_skin": 1,
         "minecraft:leather": 2
@@ -1948,7 +1968,7 @@
       "item": "scguns:arc_worker",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:treated_iron_gun_frame": 1
       }
     },
@@ -1973,7 +1993,7 @@
       "item": "scguns:basker",
       "outputs": {
         "scguns:rapid_firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:treated_iron_gun_frame": 1
       }
     },
@@ -1989,7 +2009,7 @@
     {
       "item": "scguns:birdfeeder",
       "outputs": {
-        "scguns:gun_parts": 2,
+        "seven_days_salvage:7dtc_mechanical_component": 2,
         "scguns:gun_magazine": 1,
         "minecraft:copper_ingot": 2,
         "sa_core:screws": 1
@@ -2009,7 +2029,7 @@
       "outputs": {
         "scguns:iron_bayonet": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1
       }
@@ -2020,7 +2040,7 @@
         "scguns:gun_barrel": 1,
         "minecraft:copper_ingot": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2045,7 +2065,7 @@
       "item": "scguns:callwell_conversion",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:heavy_gun_barrel": 1,
         "minecraft:oak_planks": 1,
         "sa_core:screws": 1
@@ -2055,7 +2075,7 @@
       "item": "scguns:callwell_terminal",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:heavy_gun_barrel": 1
       }
     },
@@ -2080,7 +2100,7 @@
     {
       "item": "scguns:crusader",
       "outputs": {
-        "scguns:gun_parts": 2,
+        "seven_days_salvage:7dtc_mechanical_component": 2,
         "minecraft:iron_ingot": 2,
         "minecraft:oak_planks": 1,
         "sa_core:screws": 1
@@ -2108,7 +2128,7 @@
       "outputs": {
         "scguns:gun_barrel": 2,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:diamond_steel_gun_frame": 1
       }
     },
@@ -2118,7 +2138,7 @@
         "scguns:gun_barrel": 1,
         "scguns:diamond_steel_ingot": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2153,7 +2173,7 @@
       "outputs": {
         "scguns:heavy_gun_barrel": 2,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:oak_planks": 1,
         "sa_core:screws": 1
       }
@@ -2173,7 +2193,7 @@
         "scguns:vehement_coal": 1,
         "scguns:rapid_firing_unit": 1,
         "scguns:gun_barrel": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2181,7 +2201,7 @@
       "outputs": {
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2205,7 +2225,7 @@
       "item": "scguns:grandle",
       "outputs": {
         "scguns:rapid_firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:treated_iron_gun_frame": 1
       }
     },
@@ -2214,7 +2234,7 @@
       "outputs": {
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2238,7 +2258,7 @@
       "item": "scguns:homemaker",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:treated_iron_gun_frame": 1
       }
     },
@@ -2296,7 +2316,7 @@
       "outputs": {
         "scguns:firing_unit": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2312,7 +2332,7 @@
       "item": "scguns:kalaskah",
       "outputs": {
         "scguns:rapid_firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:treated_iron_gun_frame": 1
       }
     },
@@ -2346,7 +2366,7 @@
       "outputs": {
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2387,7 +2407,7 @@
       "item": "scguns:m3_carabine",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 2,
+        "seven_days_salvage:7dtc_mechanical_component": 2,
         "minecraft:iron_ingot": 2
       }
     },
@@ -2395,14 +2415,14 @@
       "item": "scguns:m3_marksman",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 2,
+        "seven_days_salvage:7dtc_mechanical_component": 2,
         "minecraft:iron_ingot": 2
       }
     },
     {
       "item": "scguns:mak_mkii",
       "outputs": {
-        "scguns:gun_parts": 3,
+        "seven_days_salvage:7dtc_mechanical_component": 3,
         "scguns:gun_magazine": 1,
         "minecraft:iron_ingot": 2
       }
@@ -2422,7 +2442,7 @@
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2447,7 +2467,7 @@
         "scguns:diamond_steel_ingot": 1,
         "scguns:rapid_firing_unit": 1,
         "scguns:gun_magazine": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2462,7 +2482,7 @@
       "item": "scguns:mokova",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2471,7 +2491,7 @@
       "outputs": {
         "scguns:diamond_steel_ingot": 1,
         "scguns:rapid_firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:empty_tank": 1
       }
     },
@@ -2497,7 +2517,7 @@
       "item": "scguns:niami",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:treated_iron_gun_frame": 1
       }
     },
@@ -2522,7 +2542,7 @@
       "item": "scguns:prima_materia",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2538,7 +2558,7 @@
       "item": "scguns:pulsar",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2555,7 +2575,7 @@
       "outputs": {
         "scguns:treated_iron_ingot": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2572,7 +2592,7 @@
       "item": "scguns:red_raydar",
       "outputs": {
         "scguns:empty_tank": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2580,7 +2600,7 @@
       "item": "scguns:rg_jigsaw",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:diamond_steel_gun_frame": 1
       }
     },
@@ -2589,13 +2609,13 @@
       "outputs": {
         "scguns:heavy_gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
       "item": "scguns:rusty_gnat",
       "outputs": {
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_magazine": 1,
         "minecraft:copper_ingot": 2,
         "sa_core:screws": 1
@@ -2606,7 +2626,7 @@
       "outputs": {
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "minecraft:oak_planks": 1,
         "sa_core:screws": 1
       }
@@ -2616,7 +2636,7 @@
       "outputs": {
         "scguns:gun_barrel": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_magazine": 1
       }
     },
@@ -2680,7 +2700,7 @@
         "scguns:gun_barrel": 2,
         "sa_core:screws": 1,
         "scguns:gun_magazine": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2738,7 +2758,7 @@
       "item": "scguns:tl_runner",
       "outputs": {
         "survival_instinct:electronic_scrap": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2747,7 +2767,7 @@
       "outputs": {
         "scguns:firing_unit": 1,
         "scguns:gun_magazine": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2756,7 +2776,7 @@
         "scguns:heavy_gun_barrel": 1,
         "scguns:firing_unit": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2797,7 +2817,7 @@
       "outputs": {
         "minecraft:copper_ingot": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2823,7 +2843,7 @@
       "outputs": {
         "scguns:firing_unit": 1,
         "minecraft:iron_ingot": 2,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1
       }
     },
@@ -2833,7 +2853,7 @@
         "scguns:gun_barrel": 1,
         "scguns:vehement_coal": 1,
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2884,7 +2904,7 @@
       "item": "scguns:winnie",
       "outputs": {
         "scguns:firing_unit": 1,
-        "scguns:gun_parts": 1,
+        "seven_days_salvage:7dtc_mechanical_component": 1,
         "scguns:gun_barrel": 1,
         "minecraft:oak_planks": 1,
         "sa_core:screws": 1
@@ -2925,7 +2945,7 @@
       "item": "sa_core:ashen_steel_multitool",
       "outputs": {
         "sa_core:scrap_multitool": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -2936,9 +2956,16 @@
       }
     },
     {
-      "item": "seven_days_traps:can_alarm",
+      "item": "sa_decor:barricade",
       "outputs": {
-        "sa_core:empty_can": 2
+        "minecraft:oak_planks": 1
+      }
+    },
+    {
+      "item": "sa_decor:big_barricade",
+      "outputs": {
+        "minecraft:oak_planks": 3,
+        "sa_core:nails": 1
       }
     },
     {
@@ -2951,6 +2978,7 @@
     {
       "item": "seven_days_workbenches:7dtc_small_backpack",
       "outputs": {
+        "minecraft:string": 2,
         "survival_instinct:cloth": 2,
         "minecraft:leather": 1
       }
@@ -2958,6 +2986,7 @@
     {
       "item": "seven_days_workbenches:7dtc_medium_backpack",
       "outputs": {
+        "minecraft:string": 8,
         "sa_core:fiber_fabric": 1,
         "minecraft:leather": 2,
         "sa_core:screws": 1
@@ -2997,14 +3026,14 @@
       "item": "scguns:treated_iron_gun_frame",
       "outputs": {
         "scguns:treated_iron_ingot": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
       "item": "scguns:treated_brass_gun_frame",
       "outputs": {
         "minecraft:copper_ingot": 1,
-        "scguns:gun_parts": 1
+        "seven_days_salvage:7dtc_mechanical_component": 1
       }
     },
     {
@@ -3195,5 +3224,6 @@
         "sa_core:metal_scrap": 2
       }
     }
-  ]
+  ],
+  "_comment_master": "11/12/2026: 'master' = recurso diferente da Master Salvager, 1 item a cada 'per' unidades desmontadas, sem o bonus de 25% (docs/7DTC-REGRA-LOOT.md)."
 }

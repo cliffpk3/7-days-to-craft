@@ -1,0 +1,26 @@
+{
+  "_doc": "Diagnostic only. two/three are inclusive thresholds on existing JSON values, never spawn bonuses. IDs or #tags in structures/biomes are optional fixed readings. City minimum is always 2. Commands read spawn JSONs from disk; restart after changing infestation.",
+  "near": 250,
+  "far": 1200,
+  "distanceBase": 50,
+  "distanceMax": 100,
+  "capBase": 75,
+  "capMax": 100,
+  "dayBase": 50,
+  "dayMax": 65,
+  "cycleDays": 7,
+  "progress": [[0, 50], [5, 70], [15, 80]],
+  "radius": 48,
+  "structures": {},
+  "biomes": {},
+  "rules": [
+    {"kind": "city", "file": "infestation", "key": "citySeed", "two": 4, "three": 8},
+    {"kind": "city", "file": "city_streets", "key": "streetCap", "two": 8, "three": 20},
+    {"kind": "cave", "file": "infestation", "key": "caveSeed", "two": 4, "three": 8},
+    {"kind": "ecosystem", "file": "cave_ecosystems", "key": "encounterChance", "two": 0.2, "three": 0.5},
+    {"kind": "road", "file": "road_zombies", "key": "dayCap", "two": 4, "three": 8, "time": "day"},
+    {"kind": "road", "file": "road_zombies", "key": "nightCap", "two": 4, "three": 8, "time": "night"},
+    {"kind": "structure", "file": "zombie_variant_time", "key": "crawlerStructureChance", "two": 0.1, "three": 0.2, "requires": ["mixer"], "selectors": "crawlerStructures"},
+    {"kind": "dark", "file": "dark_zone", "key": "spawns/maxNear", "two": 4, "three": 8}
+  ]
+}

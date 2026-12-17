@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:chest",
+  "_doc": "04/12/2026 (usuario): arma inteira a partir de 2000 blocos: basicas peso 15, melhores peso 1 (~9%).",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/flintlock_pistol",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/longarm",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/musket",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/scrapper",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/pax",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/makeshift_rifle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/defender_pistol",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/blunderbuss",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/doublet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "7dtc:chests/bonus_firearm/handcannon",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

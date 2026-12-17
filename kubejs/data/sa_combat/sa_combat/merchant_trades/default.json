@@ -1,11 +1,11 @@
 {
-  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged. 30/11/2026: water bottle removed; cans, bottles, screws, mechanical component and gun parts added; special offer per visit in skill-bridge (config/7dtc_merchant_specials.json). 03/12/2026 (user): Level 1-4 keys for sale (6/14/24/40 GP; 3 and 4 gated by Central level).",
+  "_7dtc": "25/11/2026: GP currency; no firearm ammunition for sale; bolts remain. Server stage gates in 7dtc_merchant_stages.json + workbenches mixin. SELL unchanged. 30/11/2026: water bottle removed; cans, bottles, screws, mechanical component and gun parts added; special offer per visit in skill-bridge (config/7dtc_merchant_specials.json). 03/12/2026 (user): Level 1-4 keys for sale (6/14/24/40 GP; 3 and 4 gated by Central level). 11/12/2026 (lote 03): comida na base 1 GP = 2 Cooked Chicken (Bread 2, Cooked Beef 1), Raw Chicken 4 -> 1 GP; ofertas iguais as dos aldeoes equalizadas (Repair Kit I 3, Bandages 2 por 1, Antibiotics 3, Morphine 6, Duct Tape 2 por 1, Mechanical Component 3). 17/12/2026: demais precos ~40% menores e compras do mercador ~25% melhores, medidos pela renda estimada de 5 a 15 GP por dia.",
   "buy": [
     {
       "display_name": "Repair Kit I",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 4
+        "count": 3
       },
       "result": {
         "item": "sa_combat:repair_kit_i",
@@ -16,7 +16,7 @@
       "display_name": "Repair Kit II (Central N2)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 10
+        "count": 7
       },
       "result": {
         "item": "sa_combat:repair_kit_ii",
@@ -27,7 +27,7 @@
       "display_name": "Repair Kit III (Central N3)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 20
+        "count": 12
       },
       "result": {
         "item": "sa_combat:repair_kit_iii",
@@ -38,7 +38,7 @@
       "display_name": "Disinfected Bandages",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 2
+        "count": 1
       },
       "result": {
         "item": "survival_instinct:bandage",
@@ -49,7 +49,7 @@
       "display_name": "Painkiller",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 4
+        "count": 2
       },
       "result": {
         "item": "survival_instinct:analgesic",
@@ -60,7 +60,7 @@
       "display_name": "Antibiotics",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 8
+        "count": 3
       },
       "result": {
         "item": "survival_instinct:antibiotics",
@@ -71,7 +71,7 @@
       "display_name": "Morphine Syringe (Central N2)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 16
+        "count": 6
       },
       "result": {
         "item": "survival_instinct:morphine_syringe",
@@ -79,32 +79,21 @@
       }
     },
     {
-      "display_name": "Canned Beans",
+      "display_name": "Bread",
       "cost": {
         "item": "minecraft:gunpowder",
+        "count": 1
+      },
+      "result": {
+        "item": "minecraft:bread",
         "count": 2
-      },
-      "result": {
-        "item": "sa_combat:canned_beans",
-        "count": 1
-      }
-    },
-    {
-      "display_name": "Can Opener",
-      "cost": {
-        "item": "minecraft:gunpowder",
-        "count": 4
-      },
-      "result": {
-        "item": "sa_core:can_opener",
-        "count": 1
       }
     },
     {
       "display_name": "Improvised Bolt",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 3
+        "count": 2
       },
       "result": {
         "item": "sa_combat:improvised_bolt",
@@ -115,7 +104,7 @@
       "display_name": "Tactical Bolt (Central N2)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 6
+        "count": 4
       },
       "result": {
         "item": "sa_combat:tactical_bolt",
@@ -126,21 +115,21 @@
       "display_name": "Duct Tape",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 3
+        "count": 1
       },
       "result": {
         "item": "sa_core:duct_tape",
-        "count": 1
+        "count": 2
       }
     },
     {
-      "display_name": "Glue",
+      "display_name": "Chemical",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 3
+        "count": 2
       },
       "result": {
-        "item": "sa_core:glue",
+        "item": "seven_days_salvage:7dtc_chemical",
         "count": 1
       }
     },
@@ -148,7 +137,7 @@
       "display_name": "Battery",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 4
+        "count": 2
       },
       "result": {
         "item": "sa_core:battery",
@@ -159,7 +148,7 @@
       "display_name": "Phosphor Flare (Central N2)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 4
+        "count": 2
       },
       "result": {
         "item": "seven_days_darkzone:7dtc_phosphor_flare",
@@ -170,7 +159,7 @@
       "display_name": "Uncommon Blueprint Scrap",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 12
+        "count": 6
       },
       "result": {
         "item": "seven_days_workbenches:7dtc_blueprint_scrap_uncommon",
@@ -181,7 +170,7 @@
       "display_name": "Light Stock",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 6
+        "count": 4
       },
       "result": {
         "item": "scguns:light_stock",
@@ -192,7 +181,7 @@
       "display_name": "Light Grip (Central N2)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 12
+        "count": 7
       },
       "result": {
         "item": "scguns:light_grip",
@@ -203,7 +192,7 @@
       "display_name": "Plasma Core (Central N3)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 24
+        "count": 14
       },
       "result": {
         "item": "scguns:plasma_core",
@@ -211,13 +200,13 @@
       }
     },
     {
-      "display_name": "Tuna Can",
+      "display_name": "Cooked Beef",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 2
+        "count": 1
       },
       "result": {
-        "item": "survival_instinct:tuna_can",
+        "item": "minecraft:cooked_beef",
         "count": 1
       }
     },
@@ -229,7 +218,7 @@
       },
       "result": {
         "item": "sa_core:empty_can",
-        "count": 2
+        "count": 4
       }
     },
     {
@@ -240,25 +229,25 @@
       },
       "result": {
         "item": "sa_core:empty_glass_bottle",
-        "count": 1
+        "count": 2
       }
     },
     {
       "display_name": "Screws",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 2
+        "count": 1
       },
       "result": {
         "item": "sa_core:screws",
-        "count": 4
+        "count": 6
       }
     },
     {
       "display_name": "Mechanical Component",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 5
+        "count": 3
       },
       "result": {
         "item": "seven_days_salvage:7dtc_mechanical_component",
@@ -266,21 +255,10 @@
       }
     },
     {
-      "display_name": "Gun Parts",
-      "cost": {
-        "item": "minecraft:gunpowder",
-        "count": 6
-      },
-      "result": {
-        "item": "scguns:gun_parts",
-        "count": 1
-      }
-    },
-    {
       "display_name": "Iron Level 1 Key",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 6
+        "count": 4
       },
       "result": {
         "item": "wrd:keystrongholdchest_iron",
@@ -291,7 +269,7 @@
       "display_name": "Golden Level 2 Key",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 14
+        "count": 8
       },
       "result": {
         "item": "wrd:keystrongholdchest_gold",
@@ -302,7 +280,7 @@
       "display_name": "Diamond Level 3 Key (Central N2)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 24
+        "count": 14
       },
       "result": {
         "item": "wrd:keystrongholdchest_diamond",
@@ -313,7 +291,7 @@
       "display_name": "Treasure Level 4 Key (Central N3)",
       "cost": {
         "item": "minecraft:gunpowder",
-        "count": 40
+        "count": 24
       },
       "result": {
         "item": "wrd:keystrongholdchest_treasure",
@@ -326,7 +304,7 @@
       "display_name": "Metal Scrap",
       "cost": {
         "item": "sa_core:metal_scrap",
-        "count": 16
+        "count": 12
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -348,7 +326,7 @@
       "display_name": "Copper Wire",
       "cost": {
         "item": "sa_core:copper_wire",
-        "count": 8
+        "count": 6
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -359,7 +337,7 @@
       "display_name": "Plastic",
       "cost": {
         "item": "sa_core:plastic",
-        "count": 16
+        "count": 10
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -370,7 +348,7 @@
       "display_name": "Nails",
       "cost": {
         "item": "sa_core:nails",
-        "count": 32
+        "count": 20
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -381,7 +359,7 @@
       "display_name": "Rags",
       "cost": {
         "item": "sa_core:rags",
-        "count": 16
+        "count": 10
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -411,10 +389,10 @@
       }
     },
     {
-      "display_name": "Money",
+      "display_name": "Raw Chicken",
       "cost": {
-        "item": "sa_core:money",
-        "count": 16
+        "item": "minecraft:chicken",
+        "count": 4
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -425,7 +403,7 @@
       "display_name": "Rotten Flesh",
       "cost": {
         "item": "minecraft:rotten_flesh",
-        "count": 32
+        "count": 24
       },
       "result": {
         "item": "minecraft:gunpowder",
@@ -436,7 +414,7 @@
       "display_name": "Bone",
       "cost": {
         "item": "minecraft:bone",
-        "count": 16
+        "count": 12
       },
       "result": {
         "item": "minecraft:gunpowder",

@@ -5,6 +5,12 @@
   "followRange": {
     "zombie_extreme:runner": 24.0,
     "minecraft:zombie": 24.0,
+    "seven_days_zombies:7dtc_lingerer": 24.0,
+    "seven_days_zombies:7dtc_crawler": 24.0,
+    "seven_days_zombies:7dtc_contagious": 24.0,
+    "seven_days_zombies:7dtc_screamer": 24.0,
+    "seven_days_zombies:7dtc_breaker": 24.0,
+    "seven_days_zombies:7dtc_toddler_crawler": 24.0,
     "zombie_extreme:infected": 35.0
   },
   "attackDamage": {

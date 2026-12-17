@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_lost_bag.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_lost_bag.0.lore}"]
 			icon: "minecraft:bell"
 			id: "7D7C620000000041"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/lost_bag_accepted_s4"

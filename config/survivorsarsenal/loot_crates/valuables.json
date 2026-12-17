@@ -48,7 +48,7 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "sa_core:money",
+          "item": "zombie_extreme:ignotlead",
           "weight": 12,
           "chance": 0.78,
           "count": {
@@ -57,7 +57,7 @@
           }
         },
         {
-          "item": "sa_core:money_bundle",
+          "item": "zombie_extreme:ignotlead",
           "weight": 4,
           "chance": 0.24,
           "count": {
@@ -66,7 +66,7 @@
           }
         },
         {
-          "item": "sa_core:money",
+          "item": "zombie_extreme:ignotlead",
           "weight": 2,
           "chance": 0.16,
           "count": {

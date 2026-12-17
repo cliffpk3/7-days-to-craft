@@ -1,0 +1,41 @@
+{
+  "_doc": "Radio reveal rotation (10/12/2026). rotation: category order; categories: patterns per category (mod:path, mod:* or city:*); unlisted = defaultCategory; a category outside rotation (ignored) is never revealed (P.03.18, 13/12/2026); maxSameType: points of one structure per region.",
+  "rotation": [
+    "loot",
+    "treasure",
+    "quest"
+  ],
+  "defaultCategory": "loot",
+  "maxSameType": 1,
+  "categories": {
+    "treasure": [
+      "modstructureabandoned:bunker",
+      "modstructureabandoned:container",
+      "modstructureabandoned:military",
+      "survival_instinct:military_camp",
+      "survival_instinct:facility",
+      "pmc_structures:camp",
+      "scguns:*",
+      "abandoned_urban:plane_crash",
+      "abandoned_urban:train",
+      "alexscaves:underground_cabin",
+      "born_in_chaos_v1:firewell",
+      "minecraft:buried_treasure"
+    ],
+    "quest": [
+      "survival_instinct:survivor_house",
+      "survival_instinct:suburban_house",
+      "zombie_extreme:modern_house_1",
+      "survival_instinct:the_farm",
+      "born_in_chaos_v1:farm"
+    ],
+    "ignored": [
+      "born_in_chaos_v1:grave_darktitan",
+      "born_in_chaos_v1:grave_petasi",
+      "abandoned_mcp:mcp",
+      "abandoned_urban:fire_tower",
+      "abandoned_urban:observatory",
+      "zombie_extreme:light_house"
+    ]
+  }
+}

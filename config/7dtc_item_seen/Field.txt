@@ -1,0 +1,13 @@
+sa_core:camera
+sa_core:cellphone
+zombie_extreme:pill_against_radiation
+sa_combat:stamina_boost_pills
+zombie_extreme:pill_anti_hunger
+minecraft:copper_ingot
+sa_combat:painkiller_pills
+sa_core:bolt_cutter
+minecraft:ink_sac
+seven_days_workbenches:7dtc_central_forge
+zombie_extreme:pill_psycho
+alexsmobs:flying_fish
+zombie_extreme:pill_night_vision

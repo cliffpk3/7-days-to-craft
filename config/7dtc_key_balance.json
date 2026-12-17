@@ -1,0 +1,8 @@
+{
+  "_doc": "Hidden balance of locked chests vs keys per player and tier (10/12/2026). threshold: chests ahead of keys before help starts; chancePerStep / maxChance: chance that an ordinary container holds one key; cooldownContainers: containers without help after a key given by this balance. 15/12/2026: SA Decor containers count too, so the chance per container is lower.",
+  "enabled": true,
+  "threshold": 2,
+  "chancePerStep": 0.06,
+  "maxChance": 0.3,
+  "cooldownContainers": 6
+}

@@ -37,7 +37,7 @@
   "projectile": {
     "recoilAngle": 6.5,
     "recoilKick": 2.22,
-    "spread": 2.5,
+    "spread": 3.0,
     "criticalChance": 0.05,
     "playerKnockBack": true,
     "playerKnockBackStrength": 0.2,
@@ -52,7 +52,8 @@
     "life": 55,
     "size": 0.05,
     "speed": 3.0,
-    "trailLengthMultiplier": 2.0
+    "trailLengthMultiplier": 2.0,
+    "alwaysSpread": true
   },
   "projectile_1": {
     "recoilAngle": 6.7,

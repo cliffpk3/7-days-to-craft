@@ -394,7 +394,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:beer",
+          "name": "survival_instinct:wine",
           "weight": 1,
           "functions": [
             {

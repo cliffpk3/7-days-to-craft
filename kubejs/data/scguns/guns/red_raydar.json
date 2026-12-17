@@ -36,7 +36,7 @@
   "projectile": {
     "recoilAngle": 0.5,
     "recoilKick": 0.5,
-    "spread": 1.0,
+    "spread": 3.0,
     "criticalChance": 0.01,
     "critDamageMultiplier": 25.0,
     "energyUse": 15.0,
@@ -47,18 +47,19 @@
     "damageFalloffMinMultiplier": 0.7,
     "ejectsCasing": false,
     "gravity": true,
-    "item": "scguns:needle",
+    "item": "sa_core:nails",
     "life": 40,
     "size": 1.0,
     "speed": 4.0,
     "trailLengthMultiplier": 0.2,
-    "trailThickness": 0.5
+    "trailThickness": 0.5,
+    "alwaysSpread": true
   },
   "reloads": {
     "emptyMagTimer": 30,
     "maxAmmo": 10,
     "reloadAmount": 1,
-    "reloadItem": "scguns:needle",
+    "reloadItem": "sa_core:nails",
     "reloadTimer": 15,
     "reloadType": "scguns:manual"
   },

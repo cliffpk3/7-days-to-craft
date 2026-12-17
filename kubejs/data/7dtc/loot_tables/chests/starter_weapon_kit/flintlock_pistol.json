@@ -81,16 +81,31 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "scguns:powder_and_ball",
+          "name": "minecraft:gunpowder",
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": 16
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sa_core:metal_scrap",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
             }
           ]
         }
       ]
     }
   ],
-  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo."
+  "_comment": "03/12/2026 (user): blueprint + exact parts + matching ammo. 04/12/2026 (user): the ammo comes as ingredients for 1 craft(s) of scguns:powder_and_ball at the Ordnance bench (First Weapon quest crafts it)."
 }

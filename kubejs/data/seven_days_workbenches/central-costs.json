@@ -22,7 +22,7 @@
           "count": 4
         },
         {
-          "item": "scguns:gun_parts",
+          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 2
         },
         {
@@ -122,6 +122,21 @@
   "_comment_refine_20261115": "Refine (user, 15/11/2026): family materials of the approved table, uncommon at Central N1, rare at N2, epic at N3. Inputs only from items that already have a source (Screws has none yet). Bench recipes of the same items stay until slice 2 of salvage removes the duplicates and adds sources.",
   "refine": [
     {
+      "output": "survival_instinct:alcohol_wipes",
+      "count": 1,
+      "level": 1,
+      "materials": [
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "count": 1
+        },
+        {
+          "item": "survival_instinct:cloth",
+          "count": 1
+        }
+      ]
+    },
+    {
       "output": "seven_days_salvage:7dtc_mechanical_component",
       "count": 1,
       "level": 1,
@@ -132,25 +147,6 @@
         },
         {
           "item": "sa_core:screws",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "output": "scguns:gun_parts",
-      "count": 2,
-      "level": 1,
-      "materials": [
-        {
-          "item": "sa_core:metal_scrap",
-          "count": 3
-        },
-        {
-          "item": "sa_core:screws",
-          "count": 2
-        },
-        {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         }
       ]
@@ -244,15 +240,11 @@
       "level": 2,
       "materials": [
         {
-          "item": "scguns:gun_parts",
-          "count": 2
+          "item": "seven_days_salvage:7dtc_mechanical_component",
+          "count": 3
         },
         {
           "item": "scguns:treated_iron_ingot",
-          "count": 1
-        },
-        {
-          "item": "seven_days_salvage:7dtc_mechanical_component",
           "count": 1
         }
       ]
@@ -405,6 +397,25 @@
         },
         {
           "item": "seven_days_salvage:7dtc_volatile_compound",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "output": "seven_days_salvage:7dtc_filtered_plasma",
+      "count": 1,
+      "level": 1,
+      "materials": [
+        {
+          "item": "minecraft:rotten_flesh",
+          "count": 8
+        },
+        {
+          "item": "seven_days_salvage:7dtc_chemical",
+          "count": 1
+        },
+        {
+          "item": "survival_instinct:cloth",
           "count": 1
         }
       ]

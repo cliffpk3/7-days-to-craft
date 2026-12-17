@@ -54,5 +54,9 @@
     "laser": 55,
     "shock": 55
   },
-  "gunshotSuppressedFactor": 0.55
+  "gunshotSuppressedFactor": 0.55,
+  "_doc_radio": "Lote 03 (11/12/2026, usuario): Field Radio ligado faz ruido proprio: radioNoise (0-100; 50 = amarelo, 20 blocos) a cada segundo, inclusive entre as falas; pulso visivel a cada radioPulseTicks para quem esta perto, mesmo com os pulsos pessoais desligados. 0 = radio silencioso.",
+  "radioNoise": 50,
+  "radioPulseTicks": 60,
+  "minZombieSpeed": 0.22
 }

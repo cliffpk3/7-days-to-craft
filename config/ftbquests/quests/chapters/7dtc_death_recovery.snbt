@@ -13,8 +13,10 @@
 			description: ["{7dtc:text key:7dtc.quest.death_recovery.1.description.1}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.2}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.3}", "{7dtc:text key:7dtc.quest.death_recovery.1.description.4}"]
 			icon: "minecraft:skeleton_skull"
 			id: "7D7C210000000001"
+			disable_toast: true
 			invisible: true
 			rewards: [{
+				auto: "enabled"
 				id: "7D7C2A0000000001"
 				item: "survival_instinct:blood_syringe"
 				type: "item"
@@ -37,8 +39,10 @@
 			description: ["{7dtc:text key:7dtc.quest.death_recovery.2.description.1}", "{7dtc:text key:7dtc.quest.death_recovery.2.description.2}"]
 			icon: "survival_instinct:adrenaline_syringe"
 			id: "7D7C210000000002"
+			disable_toast: true
 			rewards: [{
 					count: 1
+					auto: "enabled"
 					id: "7D7C2A0000000002"
 					item: {
 						Count: 1b

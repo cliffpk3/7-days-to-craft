@@ -71,6 +71,54 @@
           }
         ]
       }
+    },
+    "mokova": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:mokova"
+            ]
+          }
+        ]
+      }
+    },
+    "turnpike": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:turnpike"
+            ]
+          }
+        ]
+      }
+    },
+    "combat_shotgun": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:combat_shotgun"
+            ]
+          }
+        ]
+      }
+    },
+    "marlin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "scguns:marlin"
+            ]
+          }
+        ]
+      }
     }
   },
   "requirements": [
@@ -80,7 +128,11 @@
       "saketini",
       "scrapper",
       "winnie",
-      "longarm"
+      "longarm",
+      "mokova",
+      "turnpike",
+      "combat_shotgun",
+      "marlin"
     ]
   ]
 }

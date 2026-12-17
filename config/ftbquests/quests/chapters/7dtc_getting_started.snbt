@@ -18,19 +18,20 @@
 			]
 			icon: "seven_days_workbenches:7dtc_central_forge"
 			id: "7D7C110000000003"
+			disable_toast: true
 			rewards: [
 				{
 					count: 2
 					auto: "enabled"
 					id: "7D7C1A0000000034"
-					item: "sa_core:camera"
+					item: { Count: 1b, id: "sa_core:camera", tag: { "7dtc_quest_item": 1b } }
 					type: "item"
 				}
 				{
 					count: 2
 					auto: "enabled"
 					id: "7D7C1A0000000035"
-					item: "sa_core:cellphone"
+					item: { Count: 1b, id: "sa_core:cellphone", tag: { "7dtc_quest_item": 1b } }
 					type: "item"
 				}
 				{
@@ -62,6 +63,7 @@
 			]
 			icon: "sa_core:camera"
 			id: "7D7C110000000031"
+			disable_toast: true
 			tasks: [
 				{
 					count: 4L
@@ -98,6 +100,7 @@
 			]
 			icon: "seven_days_radio:7dtc_field_radio"
 			id: "7D7C900000000001"
+			disable_toast: true
 			tasks: [{
 				advancement: "seven_days_radio:field_radio"
 				criterion: ""
@@ -115,25 +118,30 @@
 			dependencies: ["7D7C900000000001"]
 			description: [
 				"{7dtc:text key:7dtc.quest.getting_started.radio_on.desc}"
+				"{7dtc:text key:7dtc.quest.getting_started.radio_on.unlocks}"
 				""
 				"{7dtc:text key:7dtc.quest.main_radio.1.interference}"
 			]
 			icon: "seven_days_radio:7dtc_field_radio"
 			id: "7D7C900000000011"
+			disable_toast: true
 			rewards: [
 				{
+					auto: "enabled"
 					count: 1
 					id: "7D7C1A0000000004"
 					item: "wrd:keystrongholdchest_iron"
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					count: 1
 					id: "7D7C1A0000000005"
 					item: "seven_days_locks:training_cache"
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					command: "/7dtcmap starter"
 					elevate_perms: true
 					icon: "minecraft:filled_map"

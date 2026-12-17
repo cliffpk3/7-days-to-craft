@@ -1,7 +1,7 @@
 {
   "id": "7dtc_looted",
   "display_name": "Looted",
-  "description": "26/11/2026 (user): container over the structure budget - already looted, at most one piece of junk.",
+  "description": "26/11/2026 (user): container over the structure budget - already looted. 04/12/2026 (user): cobwebs in at least half of the empty ones: 37.5% empty, 37.5% only a Cobweb, 25% one piece of junk.",
   "rolls": {
     "min": 0,
     "max": 0
@@ -16,7 +16,7 @@
   },
   "empty": {
     "enabled": true,
-    "spawn_chance": 0.75
+    "spawn_chance": 0.375
   },
   "open_pass": {
     "enabled": false,
@@ -49,7 +49,7 @@
       "entries": [
         {
           "item": "minecraft:paper",
-          "weight": 1,
+          "weight": 2,
           "chance": 1.0,
           "count": {
             "min": 1,
@@ -58,7 +58,7 @@
         },
         {
           "item": "sa_core:empty_can",
-          "weight": 1,
+          "weight": 2,
           "chance": 1.0,
           "count": {
             "min": 1,
@@ -67,7 +67,7 @@
         },
         {
           "item": "sa_core:dirty_rags",
-          "weight": 1,
+          "weight": 2,
           "chance": 1.0,
           "count": {
             "min": 1,
@@ -75,8 +75,8 @@
           }
         },
         {
-          "item": "sa_core:cardboard",
-          "weight": 1,
+          "item": "zombie_extreme:ignotlead",
+          "weight": 2,
           "chance": 1.0,
           "count": {
             "min": 1,
@@ -85,7 +85,16 @@
         },
         {
           "item": "minecraft:string",
-          "weight": 1,
+          "weight": 2,
+          "chance": 1.0,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "minecraft:cobweb",
+          "weight": 15,
           "chance": 1.0,
           "count": {
             "min": 1,

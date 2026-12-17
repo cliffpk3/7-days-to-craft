@@ -357,7 +357,7 @@
           "nbt": "{Damage:0}"
         },
         {
-          "item": "zombie_extreme:baseball_bat",
+          "item": "zombie_extreme:ignotlead",
           "weight": 3,
           "chance": 0.12,
           "count": {

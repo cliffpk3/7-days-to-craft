@@ -1,0 +1,7 @@
+{
+  "listeningSeconds": 60,
+  "hearingBlocks": 16.0,
+  "absenceResetSeconds": 300,
+  "questLimit": 2,
+  "boosterBonus": 2
+}

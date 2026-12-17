@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "nightEnabled": true,
+  "nightPopulation": 1.25,
+  "nightInterval": 0.75,
+  "pressureMin": 50,
+  "pressureMax": 100,
+  "retentionMin": 0.55,
+  "retentionMax": 1.0,
+  "specialMin": 0.058823529411764705,
+  "heavyMinimum": 70,
+  "heavy": ["zombie_extreme:boomer", "born_in_chaos_v1:zombie_bruiser"],
+  "budgetRadius": 64,
+  "budgetHeight": 16
+}

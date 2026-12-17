@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_soft.0.description.1}"]
 			icon: "sa_core:battery"
 			id: "7D7C7E0000000021"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/soft_accepted_s2"

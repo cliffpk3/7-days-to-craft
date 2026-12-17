@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_mechanic.0.description.1}", "", "{7dtc:text key:7dtc.quest.side_mechanic.0.lore}"]
 			icon: "minecraft:bell"
 			id: "7D7C640000000001"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/mechanic_accepted"

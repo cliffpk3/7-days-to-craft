@@ -23,5 +23,6 @@
   "climberCaveBottomY": -56,
   "climberCityChance": 0.0,
   "climberCityMinDay": 3,
+  "crawlerDodgeCooldownTicks": 40,
   "chaseSeconds": 0
 }

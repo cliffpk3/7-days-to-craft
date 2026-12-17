@@ -6,12 +6,12 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:mre",
+          "name": "sa_combat:energy_bar",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:bean_can",
+          "name": "minecraft:bread",
           "weight": 3,
           "functions": [
             {
@@ -26,12 +26,12 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:meat_can",
+          "name": "minecraft:cooked_beef",
           "weight": 2
         }
       ]

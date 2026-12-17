@@ -14,6 +14,9 @@ ServerEvents.recipes(event => {
   ]
 
   retired.forEach(id => event.remove({ output: id }))
+  // 04/12/2026 (user): Pliers retired; recipes that needed it (screws, SA Decor key/lock/lockpick) go too.
+  event.remove({ output: 'sa_core:pliers' })
+  event.remove({ input: 'sa_core:pliers' })
 
   const replacements = []
 
@@ -103,7 +106,7 @@ ServerEvents.recipes(event => {
         type: 'minecraft:crafting_shaped',
         pattern: ['PEP', 'RIR'],
         key: {
-          P: { item: 'sa_core:plastic_plate' },
+          P: { item: 'fracturepoint:polymer_compound' },
           E: { item: 'sa_core:electric_scrap' },
           R: { item: 'minecraft:redstone' },
           I: { item: 'sa_core:insulated_copper_wire' }

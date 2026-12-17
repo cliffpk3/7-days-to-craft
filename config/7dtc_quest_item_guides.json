@@ -1,0 +1,161 @@
+{
+  "_comment": "7DTC quest item guides (09/12/2026). quests = FTB quest ids (hex) of the step; items = item ids; hint/held = lang keys (held: %s = right-click key); targets = block ids for the arrow; arrow = held | carried | always.",
+  "rules": [
+    {
+      "name": "Install the Blueprint",
+      "quests": [
+        "7D7CA11000000010"
+      ],
+      "items": [
+        "seven_days_workbenches:blueprint"
+      ],
+      "hint": "gui.7dtc.guide.hold_blueprint",
+      "held": "gui.7dtc.guide.install",
+      "quest_tag": true,
+      "targets": [
+        "seven_days_workbenches:7dtc_central_forge",
+        "cgm:workbench"
+      ],
+      "arrow": "held"
+    },
+    {
+      "name": "Salvage cameras and phones",
+      "quests": [
+        "7D7C110000000031"
+      ],
+      "items": [
+        "sa_core:camera",
+        "sa_core:cellphone"
+      ],
+      "hint": "gui.7dtc.guide.item.salvage",
+      "quest_tag": true,
+      "targets": [
+        "seven_days_workbenches:7dtc_central_forge"
+      ],
+      "arrow": "carried"
+    },
+    {
+      "name": "Turn on the Field Radio",
+      "quests": [
+        "7D7C900000000011"
+      ],
+      "items": [
+        "seven_days_radio:7dtc_field_radio"
+      ],
+      "hint": "gui.7dtc.guide.item.radio",
+      "held": "gui.7dtc.guide.item.radio_held",
+      "targets": [
+        "seven_days_radio:7dtc_field_radio"
+      ],
+      "arrow": "always"
+    },
+    {
+      "name": "Central Forge level 2",
+      "quests": [
+        "7D7CA51000000003"
+      ],
+      "items": [
+        "seven_days_workbenches:elite_mechanism",
+        "survival_instinct:steellium"
+      ],
+      "hint": "gui.7dtc.guide.item.upgrade",
+      "tooltip": false,
+      "targets": [
+        "seven_days_workbenches:7dtc_central_forge"
+      ],
+      "arrow": "carried"
+    },
+    {
+      "name": "Central Forge level 3",
+      "quests": [
+        "7D7CA71000000003"
+      ],
+      "items": [
+        "seven_days_workbenches:boss_core",
+        "scguns:diamond_steel_ingot"
+      ],
+      "hint": "gui.7dtc.guide.item.upgrade",
+      "tooltip": false,
+      "targets": [
+        "seven_days_workbenches:7dtc_central_forge"
+      ],
+      "arrow": "carried"
+    },
+    {
+      "name": "Recover lost hearts",
+      "quests": [
+        "7D7C210000000002"
+      ],
+      "items": [
+        "survival_instinct:adrenaline_syringe",
+        "survival_instinct:blood_syringe"
+      ],
+      "hint": "gui.7dtc.guide.item.syringe",
+      "tooltip": false,
+      "held": "gui.7dtc.guide.item.use_held",
+      "outline": false
+    },
+    {
+      "name": "Open the Sealed Cargo",
+      "quests": [
+        "7D7C600000000002"
+      ],
+      "items": [
+        "seven_days_sidequests:7dtc_sealed_cargo"
+      ],
+      "hint": "gui.7dtc.guide.item.hold",
+      "held": "gui.7dtc.guide.item.open_held"
+    },
+    {
+      "name": "Lost Bag: talk to the survivor",
+      "quests": [
+        "7D7C620000000003",
+        "7D7C620000000023",
+        "7D7C620000000033",
+        "7D7C620000000043",
+        "7D7C620000000053"
+      ],
+      "items": [
+        "seven_days_sidequests:7dtc_survivor_bag"
+      ],
+      "hint": "gui.7dtc.guide.item.lost_bag"
+    },
+    {
+      "name": "Fever: deliver the antibiotics",
+      "quests": [
+        "7D7C740000000003",
+        "7D7C740000000023",
+        "7D7C740000000033",
+        "7D7C740000000043",
+        "7D7C740000000053"
+      ],
+      "items": [
+        "survival_instinct:antibiotics"
+      ],
+      "hint": "gui.7dtc.guide.item.fever",
+      "tooltip": false,
+      "targets": [
+        "seven_days_sidequests:7dtc_fever_patient"
+      ],
+      "arrow": "carried",
+      "outline": false
+    },
+    {
+      "name": "Install a Radio Module",
+      "quests": [
+        "7D7C900000000021"
+      ],
+      "items": [
+        "seven_days_radio:7dtc_radio_module_structures",
+        "seven_days_radio:7dtc_radio_module_treasure",
+        "seven_days_radio:7dtc_radio_module_booster"
+      ],
+      "hint": "gui.7dtc.guide.item.module",
+      "held": "gui.7dtc.guide.item.module_held",
+      "targets": [
+        "seven_days_radio:7dtc_field_radio"
+      ],
+      "arrow": "carried"
+    }
+  ]
+}

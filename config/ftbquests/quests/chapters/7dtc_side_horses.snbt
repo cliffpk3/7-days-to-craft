@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_horses.0.description.1}"]
 			icon: "minecraft:hay_block"
 			id: "7D7C6C0000000001"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/horses_accepted"

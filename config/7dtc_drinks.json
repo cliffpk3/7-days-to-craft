@@ -1,0 +1,66 @@
+{
+  "survival_instinct:energy_can": {
+    "rarity": "rare",
+    "maxSips": 3,
+    "effects": [
+      {
+        "effect": "minecraft:speed",
+        "ticks": 1200,
+        "amplifier": 0
+      },
+      {
+        "effect": "minecraft:haste",
+        "ticks": 1200,
+        "amplifier": 0
+      }
+    ]
+  },
+  "survival_instinct:tequila": {
+    "rarity": "uncommon",
+    "maxSips": 3,
+    "effects": [
+      {
+        "effect": "minecraft:strength",
+        "ticks": 1200,
+        "amplifier": 0
+      },
+      {
+        "effect": "minecraft:nausea",
+        "ticks": 160,
+        "amplifier": 0
+      }
+    ]
+  },
+  "survival_instinct:wine": {
+    "rarity": "rare",
+    "maxSips": 3,
+    "effects": [
+      {
+        "effect": "minecraft:regeneration",
+        "ticks": 1200,
+        "amplifier": 0
+      },
+      {
+        "effect": "minecraft:nausea",
+        "ticks": 160,
+        "amplifier": 0
+      }
+    ]
+  },
+  "sa_combat:vodka": {
+    "rarity": "epic",
+    "maxSips": 3,
+    "effects": [
+      {
+        "effect": "minecraft:resistance",
+        "ticks": 1800,
+        "amplifier": 0
+      },
+      {
+        "effect": "minecraft:nausea",
+        "ticks": 160,
+        "amplifier": 0
+      }
+    ]
+  }
+}

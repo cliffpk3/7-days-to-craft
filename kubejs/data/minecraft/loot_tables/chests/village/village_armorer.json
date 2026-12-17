@@ -40,8 +40,7 @@
           "name": "minecraft:iron_helmet"
         },
         {
-          "type": "minecraft:item",
-          "name": "sa_core:money"
+          "type": "minecraft:empty"
         },
         {
           "type": "minecraft:empty",

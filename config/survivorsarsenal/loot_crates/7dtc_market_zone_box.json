@@ -261,7 +261,7 @@
       "_7dtc": "25/11/2026 (user): loot zones - containers lean to the place they are in.",
       "entries": [
         {
-          "item": "sa_combat:canned_beans",
+          "item": "minecraft:bread",
           "weight": 6,
           "chance": 0.35,
           "count": {
@@ -270,7 +270,7 @@
           }
         },
         {
-          "item": "survival_instinct:bean_can",
+          "item": "minecraft:bread",
           "weight": 5,
           "chance": 0.3,
           "count": {
@@ -297,7 +297,7 @@
           }
         },
         {
-          "item": "sa_combat:energy_drink",
+          "item": "survival_instinct:energy_can",
           "weight": 3,
           "chance": 0.25,
           "count": {

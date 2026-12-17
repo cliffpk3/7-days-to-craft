@@ -232,7 +232,7 @@
       "allow_duplicates": true,
       "entries": [
         {
-          "item": "sa_core:money",
+          "item": "zombie_extreme:ignotlead",
           "weight": 5,
           "chance": 0.32,
           "count": {

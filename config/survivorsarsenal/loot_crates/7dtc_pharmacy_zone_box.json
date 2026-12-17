@@ -10,8 +10,8 @@
     "enabled": true
   },
   "lock": {
-    "enabled": false,
-    "spawn_chance": 0.05,
+    "enabled": true,
+    "spawn_chance": 0.15,
     "lockpick": true
   },
   "empty": {

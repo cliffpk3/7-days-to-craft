@@ -4,21 +4,9 @@
 // Rhino: plain var and for loops only.
 var SEVEN_DTC_FOOD = {
   'sa_combat:big_burger': [8, 0.8],
-  'survival_instinct:meat_can': [null, 0.85],
-  'survival_instinct:bean_can': [null, 0.8],
-  'survival_instinct:tuna_can': [null, 0.75],
-  'survival_instinct:sardine_can': [null, 0.75],
-  'survival_instinct:cod_can': [null, 0.75],
-  'survival_instinct:military_can': [null, 0.75],
-  'survival_instinct:fruit_can': [null, 0.7],
-  'zombie_extreme:canned_stew': [null, 0.75],
-  'zombie_extreme:canned_food': [null, 0.85],
-  'zombie_extreme:canned_beans': [null, 0.6],
-  'zombie_extreme:canned_fruit': [null, 0.6],
-  'zombie_extreme:canned_soup': [null, 0.6],
-  'zombie_extreme:cat_food': [null, 0.4],
-  'zombie_extreme:dog_food': [null, 0.4],
-  'zombie_extreme:soda': [null, 0.25]
+  'zombie_extreme:soda': [null, 0.25],
+  'sa_combat:chips': [4, 0.85],
+  'sa_combat:chocolate_bar': [3, 0.4]
 }
 // One closure per item (a var inside the loop would leave every item with the last values).
 function sevenDtcFoodPatch(values) {

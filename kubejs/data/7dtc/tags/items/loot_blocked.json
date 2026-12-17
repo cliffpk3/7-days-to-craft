@@ -2,7 +2,403 @@
   "replace": false,
   "values": [
     {
+      "id": "alexscaves:scrap_metal",
+      "required": false
+    },
+    {
+      "id": "artifacts:anglers_hat",
+      "required": false
+    },
+    {
+      "id": "artifacts:cowboy_hat",
+      "required": false
+    },
+    {
+      "id": "artifacts:kitty_slippers",
+      "required": false
+    },
+    {
+      "id": "artifacts:onion_ring",
+      "required": false
+    },
+    {
+      "id": "artifacts:snowshoes",
+      "required": false
+    },
+    {
+      "id": "artifacts:superstitious_hat",
+      "required": false
+    },
+    {
+      "id": "artifacts:universal_attractor",
+      "required": false
+    },
+    {
+      "id": "artifacts:villager_hat",
+      "required": false
+    },
+    {
+      "id": "artifacts:whoopee_cushion",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:abyss_core",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:abyss_will_badge",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:catastrophe_scroll",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:chaotic_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:chaotic_pendant",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:charming_bracelet",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:corrupt_badge",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:cursed_protector",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:cursed_talisman",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:cursed_totem",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:demon_curse",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:demon_heart",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:desire_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:destroyer_badge",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:diamond_ring",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:earth_axe",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:earth_hoe",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:earth_pickaxe",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:earth_shovel",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:emerald_bracelet",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:emerald_necklace",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:emerald_ring",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:end_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:ender_protector",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:flight_ring",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:freeze_ring",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:greedy_heart",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:heirloom_necklace",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:hidden_bracelet",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:life_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:lock_of_abyss",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:nebula_cube",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:nihility_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:origin_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:precious_bracelet",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:precious_necklace",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:purified_powder",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:ring_of_life",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:sacrificial_object",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:scarlet_bracelet",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:sea_god_crown",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:sea_god_scroll",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:shadow_pendant",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:skywalker_scroll",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:soul_box",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:spirit_arrow_bag",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:the_end_dust",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:thunder_ring",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:traveler_scroll",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:truth_etching",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:twisted_brain",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:twisted_heart",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:twisted_scabbard",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:twisted_scroll",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:undead_charm",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:unlucky_potato",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:unowned_pendant",
+      "required": false
+    },
+    {
+      "id": "celestial_artifacts:war_dead_badge",
+      "required": false
+    },
+    {
+      "id": "cgm:advanced_bullet",
+      "required": false
+    },
+    {
+      "id": "cgm:assault_rifle",
+      "required": false
+    },
+    {
+      "id": "cgm:basic_bullet",
+      "required": false
+    },
+    {
+      "id": "cgm:bazooka",
+      "required": false
+    },
+    {
+      "id": "cgm:grenade",
+      "required": false
+    },
+    {
+      "id": "cgm:grenade_launcher",
+      "required": false
+    },
+    {
+      "id": "cgm:heavy_rifle",
+      "required": false
+    },
+    {
+      "id": "cgm:light_grip",
+      "required": false
+    },
+    {
+      "id": "cgm:light_stock",
+      "required": false
+    },
+    {
+      "id": "cgm:long_scope",
+      "required": false
+    },
+    {
+      "id": "cgm:machine_pistol",
+      "required": false
+    },
+    {
+      "id": "cgm:medium_scope",
+      "required": false
+    },
+    {
+      "id": "cgm:mini_gun",
+      "required": false
+    },
+    {
+      "id": "cgm:missile",
+      "required": false
+    },
+    {
+      "id": "cgm:pistol",
+      "required": false
+    },
+    {
+      "id": "cgm:rifle",
+      "required": false
+    },
+    {
+      "id": "cgm:shell",
+      "required": false
+    },
+    {
+      "id": "cgm:short_scope",
+      "required": false
+    },
+    {
+      "id": "cgm:shotgun",
+      "required": false
+    },
+    {
+      "id": "cgm:silencer",
+      "required": false
+    },
+    {
+      "id": "cgm:specialised_grip",
+      "required": false
+    },
+    {
+      "id": "cgm:stun_grenade",
+      "required": false
+    },
+    {
+      "id": "cgm:tactical_stock",
+      "required": false
+    },
+    {
+      "id": "cgm:weighted_stock",
+      "required": false
+    },
+    {
       "id": "cgm:workbench",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:digital_goggles",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:nvg_battery",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:nvg_goggles",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:simple_nvg_goggles",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:thermal_black_goggles",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:thermal_goggles",
+      "required": false
+    },
+    {
+      "id": "fracturepoint:thermal_white_goggles",
       "required": false
     },
     {
@@ -15,6 +411,62 @@
     },
     {
       "id": "iron_repair_kits:iron_repair_kit",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:creeper_sense",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:dubious_dust",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:electric_paddle",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:fate_emerald",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:fertilizer",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:fractured_nullstone",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:gills",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:glowing_dust",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:mysterious_trinket",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:pocket_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:tick",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:ultimate_dust",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:unknown_fragment",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:what_magnet",
       "required": false
     },
     {
@@ -66,6 +518,10 @@
       "required": false
     },
     {
+      "id": "sa_combat:barbecue_chips_bag",
+      "required": false
+    },
+    {
       "id": "sa_combat:barbed_baseball_bat",
       "required": false
     },
@@ -79,6 +535,14 @@
     },
     {
       "id": "sa_combat:baseball_bat_module",
+      "required": false
+    },
+    {
+      "id": "sa_combat:beer",
+      "required": false
+    },
+    {
+      "id": "sa_combat:berry_juice_box",
       "required": false
     },
     {
@@ -142,6 +606,162 @@
       "required": false
     },
     {
+      "id": "sa_combat:candy_package",
+      "required": false
+    },
+    {
+      "id": "sa_combat:candys",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_beans",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_beans_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_carrots",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_carrots_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_chilli",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_chilli_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_corn",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_corn_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_corned_beef",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_corned_beef_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_dog_food",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_dog_food_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_evaporated_milk",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_evaporated_milk_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_fruit_beverage",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_fruit_beverage_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_fruit_cocktail",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_fruit_cocktail_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_mushroom_soup",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_mushroom_soup_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_peaches",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_peaches_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_peas",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_peas_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_pineapple",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_pineapple_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_potato",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_potato_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_sardines",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_spaghetti_bolognese",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_spaghetti_bolognese_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_tuna",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_vegetable_soup",
+      "required": false
+    },
+    {
+      "id": "sa_combat:canned_vegetable_soup_open",
+      "required": false
+    },
+    {
+      "id": "sa_combat:cereal",
+      "required": false
+    },
+    {
+      "id": "sa_combat:cereal_fruit_loops",
+      "required": false
+    },
+    {
+      "id": "sa_combat:cereal_fruit_loops_flakes",
+      "required": false
+    },
+    {
       "id": "sa_combat:chainsaw",
       "required": false
     },
@@ -154,7 +774,15 @@
       "required": false
     },
     {
+      "id": "sa_combat:chips",
+      "required": false
+    },
+    {
       "id": "sa_combat:cleaver",
+      "required": false
+    },
+    {
+      "id": "sa_combat:coffee",
       "required": false
     },
     {
@@ -190,6 +818,10 @@
       "required": false
     },
     {
+      "id": "sa_combat:duff_beer",
+      "required": false
+    },
+    {
       "id": "sa_combat:duffel_bag_black",
       "required": false
     },
@@ -211,6 +843,18 @@
     },
     {
       "id": "sa_combat:electric_guitar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:energy_drink",
+      "required": false
+    },
+    {
+      "id": "sa_combat:fanta_grape_soda",
+      "required": false
+    },
+    {
+      "id": "sa_combat:fanta_orange_soda",
       "required": false
     },
     {
@@ -242,6 +886,10 @@
       "required": false
     },
     {
+      "id": "sa_combat:fruit_jam",
+      "required": false
+    },
+    {
       "id": "sa_combat:garbage_bag",
       "required": false
     },
@@ -258,11 +906,23 @@
       "required": false
     },
     {
+      "id": "sa_combat:granola_bar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:grape_juice_box",
+      "required": false
+    },
+    {
       "id": "sa_combat:green_herb",
       "required": false
     },
     {
       "id": "sa_combat:green_t_shirt",
+      "required": false
+    },
+    {
+      "id": "sa_combat:guarana_soda",
       "required": false
     },
     {
@@ -438,6 +1098,10 @@
       "required": false
     },
     {
+      "id": "sa_combat:monster",
+      "required": false
+    },
+    {
       "id": "sa_combat:morphine",
       "required": false
     },
@@ -446,11 +1110,23 @@
       "required": false
     },
     {
+      "id": "sa_combat:orange_juice_box",
+      "required": false
+    },
+    {
+      "id": "sa_combat:pacoquita",
+      "required": false
+    },
+    {
       "id": "sa_combat:painkiller",
       "required": false
     },
     {
       "id": "sa_combat:painkiller_pills",
+      "required": false
+    },
+    {
+      "id": "sa_combat:pepsi",
       "required": false
     },
     {
@@ -515,6 +1191,10 @@
     },
     {
       "id": "sa_combat:rpd_police_uniform",
+      "required": false
+    },
+    {
+      "id": "sa_combat:salt_vinegar_chips_bag",
       "required": false
     },
     {
@@ -595,6 +1275,18 @@
     },
     {
       "id": "sa_combat:small_backpack_pink",
+      "required": false
+    },
+    {
+      "id": "sa_combat:smirkers_bar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:sniksnak_bar",
+      "required": false
+    },
+    {
+      "id": "sa_combat:sour_cream_onion_chips_bag",
       "required": false
     },
     {
@@ -706,6 +1398,14 @@
       "required": false
     },
     {
+      "id": "sa_combat:whiskey",
+      "required": false
+    },
+    {
+      "id": "sa_combat:wine",
+      "required": false
+    },
+    {
       "id": "sa_combat:wooden_spear",
       "required": false
     },
@@ -718,6 +1418,14 @@
       "required": false
     },
     {
+      "id": "sa_core:can_opener",
+      "required": false
+    },
+    {
+      "id": "sa_core:cardboard",
+      "required": false
+    },
+    {
       "id": "sa_core:claw_hammer",
       "required": false
     },
@@ -726,11 +1434,43 @@
       "required": false
     },
     {
+      "id": "sa_core:dented_can",
+      "required": false
+    },
+    {
+      "id": "sa_core:electric_scrap",
+      "required": false
+    },
+    {
+      "id": "sa_core:glue",
+      "required": false
+    },
+    {
       "id": "sa_core:metal_saw",
       "required": false
     },
     {
+      "id": "sa_core:money",
+      "required": false
+    },
+    {
+      "id": "sa_core:money_bundle",
+      "required": false
+    },
+    {
       "id": "sa_core:mortar_and_pestle",
+      "required": false
+    },
+    {
+      "id": "sa_core:plastic_plate",
+      "required": false
+    },
+    {
+      "id": "sa_core:pliers",
+      "required": false
+    },
+    {
+      "id": "sa_core:rope",
       "required": false
     },
     {
@@ -746,6 +1486,18 @@
       "required": false
     },
     {
+      "id": "sa_core:small_metal_sheet",
+      "required": false
+    },
+    {
+      "id": "sa_core:sulfur",
+      "required": false
+    },
+    {
+      "id": "sa_core:tin_can",
+      "required": false
+    },
+    {
       "id": "sa_core:wrench",
       "required": false
     },
@@ -755,6 +1507,18 @@
     },
     {
       "id": "scguns:bomb_lance",
+      "required": false
+    },
+    {
+      "id": "scguns:gun_parts",
+      "required": false
+    },
+    {
+      "id": "scguns:needle",
+      "required": false
+    },
+    {
+      "id": "scguns:repair_kit",
       "required": false
     },
     {
@@ -774,7 +1538,59 @@
       "required": false
     },
     {
+      "id": "survival_instinct:batteries",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:bean_can",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:beer",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:black_hunter_helmet",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:can",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:cheese_chips",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:chocolate_bar",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:cod_can",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:desert_hunter_helmet",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:electric_guitar_greataxe",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:empty_bottle",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:empty_can",
+      "required": false
+    },
+    {
       "id": "survival_instinct:fire_axe",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:fruit_can",
       "required": false
     },
     {
@@ -782,7 +1598,15 @@
       "required": false
     },
     {
+      "id": "survival_instinct:green_hunter_helmet",
+      "required": false
+    },
+    {
       "id": "survival_instinct:hand_axe",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:hand_hammer",
       "required": false
     },
     {
@@ -790,7 +1614,15 @@
       "required": false
     },
     {
+      "id": "survival_instinct:katana",
+      "required": false
+    },
+    {
       "id": "survival_instinct:kitchen_knife",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:lance_pitchfork",
       "required": false
     },
     {
@@ -798,11 +1630,59 @@
       "required": false
     },
     {
+      "id": "survival_instinct:meat_can",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:military_can",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:money",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:mre",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:nails_hammer",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:night_vision_goggles_helmet",
+      "required": false
+    },
+    {
       "id": "survival_instinct:pipe_wrench_mace",
       "required": false
     },
     {
+      "id": "survival_instinct:plank_sword",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:plank_with_nails_sword",
+      "required": false
+    },
+    {
       "id": "survival_instinct:police_baton_mace",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:potato_chips",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:rice_cookie",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:rope",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:sardine_can",
       "required": false
     },
     {
@@ -814,6 +1694,22 @@
       "required": false
     },
     {
+      "id": "survival_instinct:sledge_great_hammer",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:steellium_pipe_mace",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:sulfur",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:sulfur_dust",
+      "required": false
+    },
+    {
       "id": "survival_instinct:swat_shield",
       "required": false
     },
@@ -822,7 +1718,59 @@
       "required": false
     },
     {
+      "id": "survival_instinct:thread",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:tomato_soup",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:tuna_can",
+      "required": false
+    },
+    {
+      "id": "survival_instinct:wire",
+      "required": false
+    },
+    {
       "id": "survival_instinct:wrench_mace",
+      "required": false
+    },
+    {
+      "id": "tacz:ammo",
+      "required": false
+    },
+    {
+      "id": "tacz:ammo_box",
+      "required": false
+    },
+    {
+      "id": "tacz:attachment",
+      "required": false
+    },
+    {
+      "id": "tacz:gun_smith_table",
+      "required": false
+    },
+    {
+      "id": "tacz:m67",
+      "required": false
+    },
+    {
+      "id": "tacz:modern_kinetic_gun",
+      "required": false
+    },
+    {
+      "id": "tacz:statue",
+      "required": false
+    },
+    {
+      "id": "tacz:target",
+      "required": false
+    },
+    {
+      "id": "tacz:target_minecart",
       "required": false
     },
     {
@@ -838,7 +1786,31 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:acid_bottle",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:bandage",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:barbed_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:baseball_bat",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:batteries",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bear_trap",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:berret_helmet",
       "required": false
     },
     {
@@ -850,7 +1822,51 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:black_ops_glasses_helmet",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:black_ops_magnetic_card",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:blueprint_epic",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:blueprint_legendary",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:blueprint_rare",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:blueprint_uncommon",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bronze_axe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bronze_hoe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bronze_nugget",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bronze_pickaxe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bronze_shovel",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:bronze_wire",
       "required": false
     },
     {
@@ -858,7 +1874,55 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:butcher_knife",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:buzz_killer",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:camera",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:camouflage_suit_forest_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:camouflage_suit_forest_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:camouflage_suit_forest_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:camouflage_suit_forest_leggings",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:canned_apples",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:canned_beans",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:canned_food",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:canned_fruit",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:canned_soup",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:canned_stew",
       "required": false
     },
     {
@@ -866,7 +1930,51 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:cat_food",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:chips",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:circuit_diagram",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:civilian_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:civilian_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:cleaver",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:cloth",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:cloth_bandage",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:combat_armor_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:combat_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:combat_armor_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:combat_armor_leggings",
       "required": false
     },
     {
@@ -875,6 +1983,10 @@
     },
     {
       "id": "zombie_extreme:concrete_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:crowbar",
       "required": false
     },
     {
@@ -898,6 +2010,10 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:deepslate_ruby",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:deepslate_steel",
       "required": false
     },
@@ -910,7 +2026,27 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:deepslate_titan",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:dizziness_pill",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:dog_food",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:drinks_vending_machine",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:electric_katana",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:electro_machete",
       "required": false
     },
     {
@@ -918,7 +2054,39 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:energy_battery",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:exo_suit_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:exo_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:exo_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:exo_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:experimental_pill",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:experimental_serum",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:filter",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:fireaxe",
       "required": false
     },
     {
@@ -930,7 +2098,51 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:frying_pan",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:fulguria_fuel_rod",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:gas_mask_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:golf_club",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:good_rag",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:green_apple",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:hazmat_suit_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:hazmat_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:hazmat_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:hazmat_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignot_aluminum",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignot_bronze",
       "required": false
     },
     {
@@ -946,6 +2158,22 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:ignot_tin",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignot_titan",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignotlead",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ignotsteel",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:infected_flesh",
       "required": false
     },
@@ -954,11 +2182,51 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:juggernaut_suit_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:juggernaut_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:juggernaut_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:juggernaut_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:katana",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:kitchen_knife",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:kitchen_stove",
       "required": false
     },
     {
       "id": "zombie_extreme:lamp",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:last_hope",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:lead_plate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:m_9_knife",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:machete",
       "required": false
     },
     {
@@ -982,7 +2250,39 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:military_machete",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:military_suit_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:military_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:military_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:military_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:modern_axe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:modern_love",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:night_stand",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:night_vision_glasses_helmet",
       "required": false
     },
     {
@@ -1002,6 +2302,10 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:ore_ruby",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:ore_steel",
       "required": false
     },
@@ -1014,11 +2318,51 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:personnel_mine",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:pieceof_wire_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:pill_against_radiation",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:pill_anti_hunger",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:pill_night_vision",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:pill_psycho",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:pipe",
       "required": false
     },
     {
+      "id": "zombie_extreme:plastic",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:plastic_fence",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:police_baton",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:police_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:police_suit_helmet",
       "required": false
     },
     {
@@ -1030,7 +2374,19 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:raw_aluminum",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:raw_lead",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:raw_plastic",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:raw_steel",
       "required": false
     },
     {
@@ -1042,11 +2398,31 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:raw_titan",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:rotten_apple",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:rubber",
       "required": false
     },
     {
+      "id": "zombie_extreme:rubber_sheet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:ruby",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:sand_bag",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:sapper_shovel",
       "required": false
     },
     {
@@ -1058,6 +2434,14 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:soda",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:soda_used",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:spit_inflated",
       "required": false
     },
@@ -1066,7 +2450,55 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:steel_axe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_bar",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:steel_blade",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_hoe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_plate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_shovel",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:steel_sledgehammer",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:stun_stick",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:swat_suit_boots",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:swat_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:swat_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:swat_suit_leggings",
       "required": false
     },
     {
@@ -1098,6 +2530,34 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:tin_plate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:titan_axe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:titan_hoe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:titan_nugget",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:titan_pickaxe",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:titan_plate",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:titan_shovel",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:tool_box",
       "required": false
     },
@@ -1114,11 +2574,27 @@
       "required": false
     },
     {
+      "id": "zombie_extreme:uranium",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:uranium_rod",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:vending_machine",
       "required": false
     },
     {
+      "id": "zombie_extreme:vodka",
+      "required": false
+    },
+    {
       "id": "zombie_extreme:washing_machine",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:whiskey",
       "required": false
     },
     {
@@ -1131,6 +2607,10 @@
     },
     {
       "id": "zombie_extreme:wooden_chair",
+      "required": false
+    },
+    {
+      "id": "zombie_extreme:wrench",
       "required": false
     }
   ]

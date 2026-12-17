@@ -25,7 +25,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "scguns:grapeshot",
+          "name": "scguns:powder_and_ball",
           "functions": [
             {
               "function": "minecraft:set_count",

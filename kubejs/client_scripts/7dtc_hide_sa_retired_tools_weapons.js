@@ -1,5 +1,6 @@
 // 7DTC 02/12/2026: retired sources; existing player items remain registered.
 const SEVEN_DTC_SA_RETIRED_HIDDEN = [
+  'sa_core:pliers',
   'sa_core:screwdrive',
   'sa_core:crowbar',
   'sa_core:claw_hammer',

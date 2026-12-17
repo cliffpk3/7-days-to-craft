@@ -40,7 +40,7 @@
     "rate": 21,
     "recoilAngle": 1.5,
     "recoilKick": 0.53,
-    "spread": 2.0,
+    "spread": 2.25,
     "criticalChance": 0.15,
     "advantage": "scguns:none",
     "damageFalloffStart": 40.0,
@@ -59,7 +59,8 @@
     "impactEffect": "minecraft:darkness",
     "impactEffectDuration": 100,
     "impactEffectChance": 0.25,
-    "impactEffectAmplifier": 1
+    "impactEffectAmplifier": 1,
+    "alwaysSpread": true
   },
   "reloads": {
     "emptyMagTimer": 30,

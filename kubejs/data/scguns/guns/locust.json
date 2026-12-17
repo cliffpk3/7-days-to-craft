@@ -52,7 +52,7 @@
   "projectile": {
     "recoilAngle": 2.25,
     "recoilKick": 0.75,
-    "spread": 2.0,
+    "spread": 2.25,
     "criticalChance": 0.05,
     "knockbackStrength": 0.5,
     "advantage": "scguns:none",
@@ -69,7 +69,8 @@
     "life": 70,
     "size": 0.05,
     "speed": 10.0,
-    "trailLengthMultiplier": 2.0
+    "trailLengthMultiplier": 2.0,
+    "alwaysSpread": true
   },
   "reloads": {
     "maxAmmo": 24,

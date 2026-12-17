@@ -13,9 +13,11 @@
 			description: ["{7dtc:text key:7dtc.quest.dark_zone.1.description.1}", "", "{7dtc:text key:7dtc.quest.dark_zone.1.lore}"]
 			icon: "seven_days_darkzone:7dtc_cracked_bedrock"
 			id: "7D7C710000000001"
+			disable_toast: true
 			invisible: true
 			invisible_until_tasks: 1
 			rewards: [{
+				auto: "enabled"
 				count: 2
 				id: "7D7C7A0000000001"
 				item: "seven_days_darkzone:7dtc_phosphor_flare"
@@ -49,7 +51,9 @@
 			icon: "seven_days_darkzone:hollow_zombie_spawn_egg"
 			hide: true
 			id: "7D7C710000000002"
+			disable_toast: true
 			rewards: [{
+				auto: "enabled"
 				count: 8
 				id: "7D7C7A0000000002"
 				item: "minecraft:torch"
@@ -73,7 +77,9 @@
 			description: ["{7dtc:text key:7dtc.quest.dark_zone.3.description.1}"]
 			icon: "scguns:raw_phosphor"
 			id: "7D7C710000000090"
+			disable_toast: true
 			rewards: [{
+				auto: "enabled"
 				count: 2
 				id: "7D7C7A0000000090"
 				item: "seven_days_darkzone:7dtc_phosphor_flare"
@@ -107,6 +113,7 @@
 			icon: "artifacts:night_vision_goggles"
 			hide: true
 			id: "7D7C710000000003"
+			disable_toast: true
 			tasks: [{
 				consume_items: false
 				id: "7D7C7B0000000003"

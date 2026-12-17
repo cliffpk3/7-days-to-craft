@@ -49,148 +49,48 @@
       "entries": [
         {
           "item": "scguns:makeshift_rifle",
-          "weight": 6,
+          "weight": 5,
           "chance": 0.28,
           "count": {
             "min": 1,
             "max": 1
-          },
-          "with": [
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "sa_core:screws",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            },
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "scguns:gun_parts",
-              "count": {
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "item": "scguns:makeshift_rifle",
-          "weight": 4,
-          "chance": 0.2,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "with": [
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "sa_core:screws",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            },
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "scguns:gun_parts",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
-        },
-        {
-          "item": "scguns:makeshift_rifle",
-          "weight": 5,
-          "chance": 0.24,
-          "count": {
-            "min": 1,
-            "max": 1
-          },
-          "with": [
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "sa_core:screws",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            },
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "scguns:gun_parts",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
+          }
         },
         {
           "item": "scguns:fencer_carabine",
           "weight": 3,
-          "chance": 0.14,
+          "chance": 0.2,
           "count": {
             "min": 1,
             "max": 1
-          },
-          "with": [
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "sa_core:screws",
-              "count": {
-                "min": 1,
-                "max": 1
-              }
-            },
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "scguns:gun_parts",
-              "count": {
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          }
         },
         {
           "item": "scguns:doublet",
           "weight": 3,
-          "chance": 0.12,
+          "chance": 0.2,
           "count": {
             "min": 1,
             "max": 1
-          },
-          "with": [
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "sa_core:screws",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            },
-            {
-              "weight": 1,
-              "chance": 1,
-              "item": "zombie_extreme:ignotlead",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
+          }
+        },
+        {
+          "item": "scguns:defender_pistol",
+          "weight": 3,
+          "chance": 0.24,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "item": "scguns:pax",
+          "weight": 2,
+          "chance": 0.14,
+          "count": {
+            "min": 1,
+            "max": 1
+          }
         }
       ]
     },
@@ -212,7 +112,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -232,7 +132,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -252,7 +152,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {
@@ -272,7 +172,7 @@
           },
           "with": [
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 1,
               "count": {

@@ -43,7 +43,7 @@
   "projectile": {
     "recoilAngle": 2.0,
     "recoilKick": 1.0,
-    "spread": 2.0,
+    "spread": 2.25,
     "criticalChance": 0.05,
     "advantage": "scguns:undead",
     "damage": 23.0,
@@ -58,7 +58,8 @@
     "life": 40,
     "size": 0.1,
     "speed": 9.0,
-    "trailLengthMultiplier": 2.0
+    "trailLengthMultiplier": 2.0,
+    "alwaysSpread": true
   },
   "reloads": {
     "emptyMagTimer": 10,

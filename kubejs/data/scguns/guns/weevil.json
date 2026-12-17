@@ -27,7 +27,7 @@
   "projectile": {
     "recoilAngle": 2.0,
     "recoilKick": 1.0,
-    "spread": 3.0,
+    "spread": 3.3,
     "criticalChance": 0.05,
     "playerKnockBack": true,
     "playerKnockBackStrength": 0.25,
@@ -48,7 +48,8 @@
     "impactEffect": "minecraft:levitation",
     "impactEffectDuration": 100,
     "impactEffectChance": 0.23,
-    "impactEffectAmplifier": 0
+    "impactEffectAmplifier": 0,
+    "alwaysSpread": true
   },
   "reloads": {
     "emptyMagTimer": 10,

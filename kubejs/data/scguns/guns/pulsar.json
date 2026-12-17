@@ -54,7 +54,8 @@
     "impactEffect": "minecraft:slowness",
     "impactEffectDuration": 200,
     "impactEffectChance": 0.9,
-    "impactEffectAmplifier": 0
+    "impactEffectAmplifier": 0,
+    "alwaysSpread": true
   },
   "reloads": {
     "emptyMagTimer": 10,

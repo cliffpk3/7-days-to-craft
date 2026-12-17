@@ -4,7 +4,7 @@
   "currency": "minecraft:gunpowder",
   "ratio": 1.0,
   "alsoReplace": [],
-  "_doc_distance": "Parte 2 (30/11/2026): nivel maximo de oferta do aldeao pela distancia do spawn: levelByDistance \u003d [ate distanceBands[0], ate distanceBands[1], alem]. Ex.: 2 \u003d Novato e Aprendiz. Ofertas acima do nivel liberado nao aparecem.",
+  "_doc_distance": "Parte 2 (30/11/2026): nivel maximo de oferta do aldeao pela distancia do spawn: levelByDistance = [ate distanceBands[0], ate distanceBands[1], alem]. Ex.: 2 = Novato e Aprendiz. Ofertas acima do nivel liberado nao aparecem.",
   "distanceBands": [
     1000,
     3000
@@ -21,7 +21,7 @@
       "item": "survival_instinct:bandage",
       "level": 1,
       "count": 2,
-      "cost": 3,
+      "cost": 1,
       "maxUses": 8,
       "xp": 2,
       "minDistance": 0
@@ -31,7 +31,7 @@
       "item": "survival_instinct:antibiotics",
       "level": 3,
       "count": 1,
-      "cost": 8,
+      "cost": 3,
       "maxUses": 3,
       "xp": 10,
       "minDistance": 1000
@@ -41,7 +41,7 @@
       "item": "survival_instinct:morphine_syringe",
       "level": 4,
       "count": 1,
-      "cost": 12,
+      "cost": 6,
       "maxUses": 2,
       "xp": 15,
       "minDistance": 1000
@@ -51,7 +51,7 @@
       "item": "sa_combat:repair_kit_i",
       "level": 3,
       "count": 1,
-      "cost": 6,
+      "cost": 3,
       "maxUses": 3,
       "xp": 10,
       "minDistance": 1000
@@ -60,7 +60,7 @@
       "profession": "minecraft:weaponsmith",
       "item": "scguns:compact_copper_round",
       "level": 1,
-      "count": 4,
+      "count": 12,
       "cost": 4,
       "maxUses": 6,
       "xp": 2,
@@ -71,7 +71,7 @@
       "item": "divine_weaponry:iron_katana",
       "level": 3,
       "count": 1,
-      "cost": 14,
+      "cost": 9,
       "maxUses": 2,
       "xp": 10,
       "minDistance": 1000
@@ -81,7 +81,7 @@
       "item": "scguns:grenade",
       "level": 5,
       "count": 1,
-      "cost": 20,
+      "cost": 6,
       "maxUses": 2,
       "xp": 20,
       "minDistance": 3000
@@ -91,7 +91,7 @@
       "item": "map_atlases:atlas",
       "level": 1,
       "count": 1,
-      "cost": 8,
+      "cost": 4,
       "maxUses": 2,
       "xp": 5,
       "minDistance": 0
@@ -101,27 +101,17 @@
       "item": "sa_core:duct_tape",
       "level": 2,
       "count": 2,
-      "cost": 3,
+      "cost": 1,
       "maxUses": 8,
       "xp": 5,
       "minDistance": 0
     },
     {
-      "profession": "minecraft:farmer",
-      "item": "survival_instinct:bean_can",
-      "level": 1,
-      "count": 1,
-      "cost": 2,
-      "maxUses": 6,
-      "xp": 2,
-      "minDistance": 0
-    },
-    {
       "profession": "minecraft:butcher",
-      "item": "survival_instinct:meat_can",
+      "item": "minecraft:cooked_beef",
       "level": 1,
       "count": 1,
-      "cost": 3,
+      "cost": 1,
       "maxUses": 6,
       "xp": 2,
       "minDistance": 0
@@ -131,10 +121,73 @@
       "item": "seven_days_salvage:7dtc_mechanical_component",
       "level": 4,
       "count": 2,
-      "cost": 8,
+      "cost": 6,
       "maxUses": 4,
       "xp": 15,
       "minDistance": 1000
+    }
+  ],
+  "_doc_prices": "Lote 03 (11/12/2026): preco fixo por item, aplicado depois da troca de moeda, em qualquer oferta de aldeao/ambulante (inclusive de outros mods). side sell = o NPC vende o item (count itens por cost moedas); side buy = o NPC compra (count itens rendem cost moedas). So vale para ofertas item <-> moeda sem segundo custo. Base: 1 Gunpowder = 2 Cooked Chicken; o NPC paga metade disso (sem ciclo de revenda). Pao do fazendeiro vem da oferta nativa (6 por esmeralda -> 2 por 1).",
+  "prices": [
+    {
+      "item": "minecraft:cooked_chicken",
+      "side": "sell",
+      "count": 2,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:chicken",
+      "side": "buy",
+      "count": 4,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:cooked_chicken",
+      "side": "buy",
+      "count": 4,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:bread",
+      "side": "sell",
+      "count": 2,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:cooked_beef",
+      "side": "sell",
+      "count": 1,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:cooked_porkchop",
+      "side": "sell",
+      "count": 2,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:porkchop",
+      "side": "buy",
+      "count": 4,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:cooked_mutton",
+      "side": "sell",
+      "count": 2,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:mutton",
+      "side": "buy",
+      "count": 4,
+      "cost": 1
+    },
+    {
+      "item": "minecraft:beef",
+      "side": "buy",
+      "count": 4,
+      "cost": 1
     }
   ]
 }

@@ -13,6 +13,7 @@
 			description: ["{7dtc:text key:7dtc.quest.side_upstairs.0.description.1}"]
 			icon: "minecraft:bell"
 			id: "7D7C680000000041"
+			disable_toast: true
 			invisible: true
 			tasks: [{
 				advancement: "7dtc:side/upstairs_accepted_s4"

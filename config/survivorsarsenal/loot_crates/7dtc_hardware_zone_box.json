@@ -10,13 +10,13 @@
     "enabled": true
   },
   "lock": {
-    "enabled": false,
-    "spawn_chance": 0.05,
+    "enabled": true,
+    "spawn_chance": 0.2,
     "lockpick": true
   },
   "empty": {
     "enabled": true,
-    "spawn_chance": 0.18
+    "spawn_chance": 0.1
   },
   "open_pass": {
     "enabled": false,
@@ -255,7 +255,7 @@
       "id": "hardware_zone",
       "rolls": {
         "min": 1,
-        "max": 1
+        "max": 2
       },
       "allow_duplicates": false,
       "_7dtc": "25/11/2026 (user): loot zones - containers lean to the place they are in.",
@@ -306,7 +306,7 @@
           }
         },
         {
-          "item": "sa_core:glue",
+          "item": "seven_days_salvage:7dtc_chemical",
           "weight": 5,
           "chance": 0.35,
           "count": {
@@ -325,7 +325,7 @@
         },
         {
           "item": "seven_days_salvage:7dtc_mechanical_component",
-          "weight": 3,
+          "weight": 6,
           "chance": 0.3,
           "count": {
             "min": 1,

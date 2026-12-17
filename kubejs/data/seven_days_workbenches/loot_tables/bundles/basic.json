@@ -213,7 +213,7 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "survival_instinct:bean_can",
+              "name": "minecraft:bread",
               "functions": [
                 {
                   "function": "minecraft:set_count",
@@ -233,7 +233,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:tuna_can",
+          "name": "minecraft:cooked_beef",
           "weight": 60,
           "functions": [
             {
@@ -252,7 +252,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:chocolate_bar",
+          "name": "sa_combat:chocolate_bar",
           "weight": 45,
           "functions": [
             {

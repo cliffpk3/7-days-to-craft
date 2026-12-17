@@ -165,7 +165,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:potato_chips",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -179,7 +179,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:cheese_chips",
+          "name": "sa_combat:chips",
           "weight": 1,
           "functions": [
             {
@@ -218,7 +218,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_instinct:chocolate_bar",
+          "name": "sa_combat:chocolate_bar",
           "weight": 1,
           "functions": [
             {

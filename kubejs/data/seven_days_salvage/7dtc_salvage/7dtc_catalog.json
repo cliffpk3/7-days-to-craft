@@ -2024,7 +2024,7 @@
   {
    "item": "scguns:super_shotgun",
    "outputs": {
-    "scguns:gun_parts": 2,
+    "seven_days_salvage:7dtc_mechanical_component": 2,
     "sa_core:metal_scrap": 2
    }
   },

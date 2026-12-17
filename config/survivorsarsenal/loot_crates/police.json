@@ -104,7 +104,7 @@
               }
             },
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 0.3,
               "count": {
@@ -152,7 +152,7 @@
               }
             },
             {
-              "item": "scguns:gun_parts",
+              "item": "seven_days_salvage:7dtc_mechanical_component",
               "weight": 1,
               "chance": 0.2,
               "count": {
@@ -300,7 +300,7 @@
           }
         },
         {
-          "item": "sa_core:money",
+          "item": "zombie_extreme:ignotlead",
           "weight": 4,
           "chance": 0.22,
           "count": {

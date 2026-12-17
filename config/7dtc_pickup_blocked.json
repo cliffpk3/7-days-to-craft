@@ -1,0 +1,11 @@
+{
+  "_doc": "7DTC (08/12/2026): itens recusados (botao do meio no inventario), levados para mundos novos. Atualizado pelo jogo.",
+  "blocked": [
+    "minecraft:birch_sapling",
+    "minecraft:dandelion",
+    "minecraft:item_frame",
+    "minecraft:oak_sapling",
+    "minecraft:wheat_seeds",
+    "minecraft:white_tulip"
+  ]
+}

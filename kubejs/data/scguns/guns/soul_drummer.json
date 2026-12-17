@@ -45,7 +45,7 @@
     "alwaysSpread": true,
     "recoilAngle": 3.0,
     "recoilKick": 1.2,
-    "spread": 4.0,
+    "spread": 4.4,
     "criticalChance": 0.05,
     "advantage": "scguns:none",
     "damage": 6.0,
