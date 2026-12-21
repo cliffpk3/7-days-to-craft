@@ -1,9 +1,18 @@
 {
   "_doc": "23/11/2026: other mods' chat messages go to the bottom centre. keepInChat: translation key prefixes or mod ids that stay in chat (reviewed case by case).",
   "enabled": true,
-  "keepInChat": [],
+  "keepInChat": [
+    "sidequest.seven_days_sidequests.roadside_cargo"
+  ],
   "_doc_literal": "24/11/2026: literalToOverlay = text prefixes of other mods' untranslated chat lines that go to the bottom centre (Born in Chaos warning).",
   "literalToOverlay": [
-    "You feel like something is chasing you"
-  ]
+    "You feel like something is chasing you",
+    "Horde threat level",
+    "A MUTANT BOSS HAS",
+    "The noise has drawn infected",
+    "Press [Right Click] with a pickaxe",
+    "Forcing"
+  ],
+  "_doc_own": "18/12/2026: ownToCentre = messages of the 7DTC mods leave the chat for the bottom centre, one at a time (clickable offers stay).",
+  "ownToCentre": true
 }

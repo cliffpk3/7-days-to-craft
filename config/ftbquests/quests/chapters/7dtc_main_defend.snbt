@@ -16,6 +16,15 @@
 			icon: "minecraft:lightning_rod"
 			id: "7D7CA41000000010"
 			disable_toast: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 4
+					id: "7D7CB03000000000"
+					item: "scguns:sulfur_chunk"
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "7D7CA42000000010"

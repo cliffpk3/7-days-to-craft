@@ -3231,6 +3231,16 @@
       "blueprint": "item/sa_combat:incendiary_grenade",
       "source": "blueprint_group:explosives_l3",
       "note": "24/11/2026: sa_combat slice 3 (tools/7dtc_sa_combat_slice3.py)."
+    },
+    {
+      "bench": "utility_potion",
+      "tab": "utilities",
+      "level": 2,
+      "item": "sa_combat:flashlight",
+      "unlock": "default",
+      "blueprint": "",
+      "source": "7dtc_flashlight_20261219",
+      "note": "19/12/2026 (user)."
     }
   ],
   "7dtc_reserved_blueprints": [

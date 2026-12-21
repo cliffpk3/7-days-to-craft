@@ -1091,6 +1091,60 @@
           "max": 1
         }
       ]
+    },
+    {
+      "mob": "mutantmonsters:mutant_skeleton",
+      "tag": "7dtc_horde_boss",
+      "drops": [
+        {
+          "item": "seven_days_workbenches:boss_core",
+          "chance": 1.0,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "survival_instinct:exo_component",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    {
+      "mob": "mutantmonsters:mutant_creeper",
+      "tag": "7dtc_horde_boss",
+      "drops": [
+        {
+          "item": "seven_days_workbenches:boss_core",
+          "chance": 1.0,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "survival_instinct:exo_component",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    {
+      "mob": "mutantmonsters:mutant_enderman",
+      "tag": "7dtc_horde_boss",
+      "drops": [
+        {
+          "item": "seven_days_workbenches:boss_core",
+          "chance": 1.0,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "survival_instinct:exo_component",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ]
     }
   ]
 }

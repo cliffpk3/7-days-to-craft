@@ -1,0 +1,6 @@
+{
+  "_doc": "21/12/2026: custos em item no lugar dos niveis do Minecraft. lapisPerPiece = Lapis por peca na Matrix Enchanting (multiplica o preco do Quark, que sobe 1 a cada 9 pecas). anvilItem e anvilLevelsPerItem = um item a cada tantos niveis do preco antigo da bigorna, no minimo 1. Reiniciar o jogo aplica.",
+  "lapisPerPiece": 3,
+  "anvilLevelsPerItem": 2,
+  "anvilItem": "minecraft:iron_ingot"
+}

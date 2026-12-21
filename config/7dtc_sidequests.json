@@ -236,6 +236,8 @@
   "offerGapTicks": 24000,
   "rustMinDay": 5,
   "rustMapIronCost": 4,
+  "npcGlowDistance": 56,
+  "npcGlowVertical": 24,
   "npcMarkerDistance": 24,
   "npcMarkerVertical": 12,
   "upstairsMarkerDistance": 72,

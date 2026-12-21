@@ -1,5 +1,6 @@
 {
   "item.zombie_extreme.circuit_diagram": "Circuit Board",
   "item.zombie_extreme.rubber_sheet": "Rubber Sheet",
-  "entity.zombie_extreme.infected": "Recent Infected"
+  "entity.zombie_extreme.infected": "Zombie",
+  "entity.zombie_extreme.inflated": "Spitter"
 }

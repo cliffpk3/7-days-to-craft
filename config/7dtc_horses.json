@@ -1,0 +1,13 @@
+{
+  "cooldownSeconds": 5,
+  "comeDistance": 48,
+  "arriveTicks": 60,
+  "arriveMinDistance": 10,
+  "arriveMaxDistance": 18,
+  "comeSpeed": 2.2,
+  "bandages": {
+    "survival_instinct:bandage": "3:20",
+    "survival_instinct:homemade_bandage": "2:10"
+  },
+  "blockPlayerMelee": true
+}

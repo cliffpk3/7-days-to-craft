@@ -9,6 +9,16 @@
     {
       "minHorde": 2,
       "maxHorde": 0,
+      "key": "7dtc.radio.hint.spitter"
+    },
+    {
+      "minHorde": 2,
+      "maxHorde": 0,
+      "key": "7dtc.radio.hint.contagious"
+    },
+    {
+      "minHorde": 2,
+      "maxHorde": 0,
       "key": "7dtc.radio.hint.bruiser"
     },
     {

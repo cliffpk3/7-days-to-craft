@@ -42,5 +42,16 @@
 		"click": "command:/7dtcmap",
 		"hide_with_nei": true,
 		"requires_op": true
+	},
+	"local_map": {
+		"group": "7dtc:modes",
+		"icon": [
+			"ftblibrary:icons/blue_button",
+			"minecraft:textures/item/map.png"
+		],
+		"x": 105,
+		"click": "command:/7dtcradio localmap",
+		"hide_with_nei": true,
+		"requires_op": true
 	}
 }

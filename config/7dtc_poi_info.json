@@ -13,7 +13,33 @@
     "born_in_chaos_v1:firewell": "treasure",
     "minecraft:buried_treasure": "treasure",
     "scguns:*": "treasure",
-    "7dtc:dark_zone_cache": "dark_zone"
+    "7dtc:old_mine": "mine",
+    "7dtc:dark_zone_cache": "dark_zone",
+    "doomsday_structures:gas_station": "gas",
+    "survival_instinct:gas_station": "gas",
+    "zombie_extreme:gas_station_1": "gas",
+    "modstructureabandoned:gasolinera": "gas",
+    "abandoned_urban:gas_station": "gas",
+    "doomsday_structures:shops": "market",
+    "survival_instinct:mini_market": "market",
+    "zombie_extreme:caffe": "market",
+    "survival_instinct:pharmacy": "pharmacy",
+    "survival_instinct:hardware_store": "hardware",
+    "survival_instinct:suburban_house": "house",
+    "survival_instinct:survivor_house": "house",
+    "survival_instinct:the_farm": "house",
+    "zombie_extreme:build_1": "house",
+    "zombie_extreme:modern_house_1": "house",
+    "modstructureabandoned:casa_1": "house",
+    "modstructureabandoned:casa_2": "house",
+    "modstructureabandoned:casadesierto": "house",
+    "abandoned_urban:motel": "house",
+    "doomsday_structures:fire_station": "outpost",
+    "survival_instinct:fire_staton": "outpost",
+    "survival_instinct:survivor_camp": "outpost",
+    "chaoszpack_structures:watch_tower_1": "outpost",
+    "abandoned_urban:observatory": "outpost",
+    "abandoned_urban:fire_tower": "outpost"
   },
   "types": {
     "market": {
@@ -71,8 +97,16 @@
       ],
       "minSkulls": 3
     },
+    "mine": {
+      "icons": [
+        "minecraft:raw_iron",
+        "minecraft:raw_copper",
+        "scguns:sulfur_ore"
+      ]
+    },
     "quest": {},
     "city": {},
-    "unknown": {}
+    "unknown": {},
+    "outpost": {}
   }
 }

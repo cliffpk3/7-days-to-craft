@@ -1,13 +1,35 @@
 {
   "_doc": "Zumbis variantes fora das cidades (14/11/2026). Na superficie (ceu visivel) e fora das cidades, o spawn natural de um tipo da lista vinga com dayKeep de dia e nightKeep a noite; quando nao vinga, um zumbi comum surge no lugar. Eventos (hordas, estrada, ruas) nao passam por aqui. Recarrega com /reload.",
   "_doc_removed": "29/11/2026 (usuario): tipos retirados do spawn natural em qualquer lugar; viram zumbi comum (o Crawler do Zombie Extreme da lugar ao nosso).",
-  "removed": ["zombie_extreme:crawler"],
+  "removed": [
+    "zombie_extreme:crawler"
+  ],
   "_doc_mixer": "29/11/2026 (usuario): sorteio unico 8:1 em todo spawn natural de zumbi (specialChance 1/9; Lingerer conta como comum). specials = pesos (7dtc:crawler, 7dtc:contagious = nossos). mixer=false volta a regra antiga dayKeep/nightKeep.",
   "mixer": true,
-  "specials": {"7dtc:contagious": 2, "zombie_extreme:infected": 4, "zombie_extreme:runner": 3, "born_in_chaos_v1:decaying_zombie": 1, "born_in_chaos_v1:zombie_bruiser": 1, "born_in_chaos_v1:barrel_zombie": 1, "zombie_extreme:inflated": 1, "zombie_extreme:boomer": 1, "zombie_extreme:clicker": 1},
+  "specials": {
+    "7dtc:contagious": 3,
+    "zombie_extreme:runner": 1,
+    "born_in_chaos_v1:decaying_zombie": 1,
+    "born_in_chaos_v1:zombie_bruiser": 1,
+    "born_in_chaos_v1:barrel_zombie": 1,
+    "zombie_extreme:inflated": 3,
+    "zombie_extreme:boomer": 2,
+    "zombie_extreme:clicker": 1
+  },
   "_doc_crawler": "29/11/2026 (usuario): o Crawler saiu do sorteio comum (specials) e da regra de perseguicao. So nasce em lugares perigosos e de loot melhor: spawn natural de zumbi dentro de uma estrutura de crawlerStructures vira Crawler com crawlerStructureChance. A zona escura tem o seu proprio.",
   "crawlerStructureChance": 0.2,
-  "crawlerStructures": ["scguns:osgood_lab", "scguns:osgood_lab_outpost", "scguns:asgharian_citadel", "scguns:asgharian_tower", "modstructureabandoned:bunker", "modstructureabandoned:military", "survival_instinct:military_camp", "survival_instinct:facility", "minecraft:stronghold", "minecraft:mansion"],
+  "crawlerStructures": [
+    "scguns:osgood_lab",
+    "scguns:osgood_lab_outpost",
+    "scguns:asgharian_citadel",
+    "scguns:asgharian_tower",
+    "modstructureabandoned:bunker",
+    "modstructureabandoned:military",
+    "survival_instinct:military_camp",
+    "survival_instinct:facility",
+    "minecraft:stronghold",
+    "minecraft:mansion"
+  ],
   "specialChance": 0.111,
   "enabled": true,
   "dayKeep": 0.3,
@@ -29,5 +51,110 @@
     "zombie_extreme:faceless",
     "zombie_extreme:infected_hazmat",
     "zombie_extreme:explosive_infected"
-  ]
+  ],
+  "_doc_looks": "20/12/2026 (usuario): commonLooks = aparencias do zumbi comum (o antigo Recent Infected, com a velocidade e o nome do Zombie).",
+  "commonLooks": {
+    "zombie_extreme:infected": 0.15
+  },
+  "_doc_places": "20/12/2026 (usuario: cada area com o seu desafio): sorteio de especiais por lugar, no lugar de specials. chance = parte dos zumbis do lugar que sai especial (0 = specialChance). Nome = tipo da estrutura em 7dtc_poi_info.json, a ate placeRadius blocos; depois cave, city, forest ou open. _night vale a noite. /7dtcplace mostra o lugar e /7dtcplace share <tipo> a quantidade em 1000.",
+  "placeRadius": 28,
+  "places": {
+    "pharmacy": {
+      "chance": 0.35,
+      "specials": {
+        "7dtc:contagious": 8,
+        "zombie_extreme:infected_hazmat": 2
+      }
+    },
+    "gas": {
+      "chance": 0.25,
+      "specials": {
+        "zombie_extreme:explosive_infected": 6,
+        "zombie_extreme:boomer": 3,
+        "born_in_chaos_v1:barrel_zombie": 1
+      }
+    },
+    "military": {
+      "chance": 0.3,
+      "specials": {
+        "zombie_extreme:infected_police": 7,
+        "zombie_extreme:infected_military": 2,
+        "zombie_extreme:explosive_infected": 1
+      }
+    },
+    "hardware": {
+      "chance": 0.2,
+      "specials": {
+        "born_in_chaos_v1:barrel_zombie": 4,
+        "born_in_chaos_v1:zombie_bruiser": 2,
+        "born_in_chaos_v1:decaying_zombie": 4
+      }
+    },
+    "market": {
+      "chance": 0.2,
+      "specials": {
+        "zombie_extreme:boomer": 4,
+        "zombie_extreme:inflated": 3,
+        "born_in_chaos_v1:decaying_zombie": 3
+      }
+    },
+    "cave": {
+      "specials": {
+        "zombie_extreme:clicker": 4,
+        "zombie_extreme:inflated": 3,
+        "7dtc:contagious": 2,
+        "zombie_extreme:boomer": 1,
+        "born_in_chaos_v1:decaying_zombie": 1
+      }
+    },
+    "city": {
+      "specials": {
+        "7dtc:contagious": 4,
+        "zombie_extreme:infected_police": 2,
+        "zombie_extreme:boomer": 2,
+        "zombie_extreme:runner": 1,
+        "born_in_chaos_v1:zombie_bruiser": 1,
+        "born_in_chaos_v1:decaying_zombie": 1
+      }
+    },
+    "forest": {
+      "specials": {
+        "born_in_chaos_v1:zombie_lumberjack": 5,
+        "born_in_chaos_v1:decaying_zombie": 3,
+        "zombie_extreme:inflated": 1,
+        "7dtc:contagious": 1
+      }
+    },
+    "forest_night": {
+      "specials": {
+        "zombie_extreme:runner": 2,
+        "born_in_chaos_v1:zombie_lumberjack": 4,
+        "born_in_chaos_v1:decaying_zombie": 2,
+        "7dtc:contagious": 1
+      }
+    },
+    "open": {
+      "specials": {
+        "zombie_extreme:inflated": 4,
+        "born_in_chaos_v1:barrel_zombie": 2,
+        "zombie_extreme:boomer": 2,
+        "7dtc:contagious": 2,
+        "born_in_chaos_v1:decaying_zombie": 2,
+        "zombie_extreme:runner": 1
+      }
+    },
+    "open_night": {
+      "specials": {
+        "zombie_extreme:runner": 2,
+        "zombie_extreme:inflated": 2,
+        "7dtc:contagious": 2,
+        "born_in_chaos_v1:decaying_zombie": 2,
+        "born_in_chaos_v1:zombie_bruiser": 1
+      }
+    }
+  },
+  "_doc_pack": "20/12/2026 (usuario): bando da noite so de zumbis comuns; o Runner nasce sozinho. packChance = chance de um zumbi comum, a noite, em campo ou floresta, trazer companhia; packMin a packMax = tamanho do bando. Respeita o limite de zumbis do lugar.",
+  "packChance": 0.12,
+  "packMin": 3,
+  "packMax": 5
 }

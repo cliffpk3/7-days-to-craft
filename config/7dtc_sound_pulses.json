@@ -1,9 +1,11 @@
 {
-  "on": true,
+  "pulses": "all",
+  "radioVolume": 100,
   "tone": "invert",
   "dangerColourOnly": false,
   "oneRingWhenWeak": true,
+  "lines": true,
   "inWorld": true,
-  "intensity": 100,
+  "intensity": 50,
   "size": 1
 }

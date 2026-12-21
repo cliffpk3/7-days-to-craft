@@ -1,0 +1,69 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_job_spitters"
+	group: "7D7C000000000002"
+	icon: "minecraft:slime_ball"
+	id: "7D7CD10000000000"
+	order_index: 101
+	quest_links: [ ]
+	quests: [
+		{
+			invisible: true
+			subtitle: "{7dtc:text key:7dtc.quest.job.kill.summary}"
+			description: ["{7dtc:text key:7dtc.quest.job.kill.description}"]
+			icon: "minecraft:slime_ball"
+			id: "7D7CD10100000001"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:job/spitters_accepted"
+				criterion: "completed"
+				id: "7D7CD10200000001"
+				title: "{7dtc.quest.job.kill.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.job.spitters}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7CD10100000001"]
+			hide_until_deps_complete: true
+			subtitle: "{7dtc:text key:7dtc.quest.job.kill.summary}"
+			description: ["{7dtc:text key:7dtc.quest.job.kill.description}"]
+			icon: "minecraft:slime_ball"
+			id: "7D7CD10100000002"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:job/spitters_ready"
+				criterion: "completed"
+				id: "7D7CD10200000002"
+				title: "{7dtc.quest.job.kill.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.job.kill.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7CD10100000002"]
+			hide_until_deps_complete: true
+			subtitle: "{7dtc:text key:7dtc.quest.job.back.summary}"
+			description: ["{7dtc:text key:7dtc.quest.job.back.description}"]
+			icon: "minecraft:emerald"
+			id: "7D7CD10100000003"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:job/spitters_paid"
+				criterion: "completed"
+				id: "7D7CD10200000003"
+				title: "{7dtc.quest.job.back.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.job.back.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.job.spitters}"
+}

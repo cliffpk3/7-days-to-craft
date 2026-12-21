@@ -1,27 +1,10 @@
 {
+  "_doc": "18/12/2026: Zinc no longer generates (user): only the unused Create chain needs it.",
   "feature": "seven_days_to_craft:ore_zinc_deep",
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 4
-    },
-    {
-      "type": "minecraft:in_square"
-    },
-    {
-      "type": "minecraft:height_range",
-      "height": {
-        "type": "minecraft:uniform",
-        "max_inclusive": {
-          "absolute": -17
-        },
-        "min_inclusive": {
-          "absolute": -63
-        }
-      }
-    },
-    {
-      "type": "minecraft:biome"
+      "count": 0
     }
   ]
 }

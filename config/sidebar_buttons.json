@@ -15,6 +15,7 @@
 		"gamemode.survival": true,
 		"gamemode.creative": true,
 		"gamemode.spectator": true,
-		"road_map": true
+		"road_map": true,
+		"local_map": true
 	}
 }

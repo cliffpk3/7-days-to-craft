@@ -882,10 +882,6 @@
       "required": false
     },
     {
-      "id": "sa_combat:flashlight",
-      "required": false
-    },
-    {
       "id": "sa_combat:fruit_jam",
       "required": false
     },

@@ -87,16 +87,6 @@
       "minDistance": 3000
     },
     {
-      "profession": "minecraft:cartographer",
-      "item": "map_atlases:atlas",
-      "level": 1,
-      "count": 1,
-      "cost": 4,
-      "maxUses": 2,
-      "xp": 5,
-      "minDistance": 0
-    },
-    {
       "profession": "minecraft:toolsmith",
       "item": "sa_core:duct_tape",
       "level": 2,

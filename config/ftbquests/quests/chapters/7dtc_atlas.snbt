@@ -12,12 +12,12 @@
 			invisible: true
 			subtitle: "{7dtc:text key:7dtc.quest.atlas.1.summary}"
 			description: ["{7dtc:text key:7dtc.quest.atlas.1.description.1}"]
-			icon: "map_atlases:atlas"
+			icon: "minecraft:filled_map"
 			id: "7D7C110000000060"
 			disable_toast: true
 			tasks: [
 				{
-					icon: "map_atlases:atlas"
+					icon: "minecraft:filled_map"
 					advancement: "seven_days_to_craft:atlas/craft_atlas"
 					criterion: "completed"
 					id: "7D7C1B0000000060"
@@ -65,15 +65,6 @@
 					criterion: "completed"
 					id: "7D7C1B0000000063"
 					title: "{7dtc.quest.atlas.3.task_title.1}"
-					type: "advancement"
-				}
-				{
-					icon: "map_atlases:atlas"
-					advancement: "seven_days_to_craft:atlas/merge_atlases"
-					criterion: "completed"
-					id: "7D7C1B0000000064"
-					optional_task: true
-					title: "{7dtc.quest.atlas.3.task_title.2}"
 					type: "advancement"
 				}
 			]

@@ -36,7 +36,8 @@
   },
   "player": {
     "allowedTags": [
-      "7dtc_lumberjack"
+      "7dtc_lumberjack",
+      "7dtc_lumberjack_luck"
     ]
   },
   "enchantment": {

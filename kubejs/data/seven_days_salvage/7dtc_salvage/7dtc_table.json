@@ -3223,7 +3223,353 @@
       "outputs": {
         "sa_core:metal_scrap": 2
       }
+    },
+    {
+      "item": "doomsday_decoration:radio",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:phone",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:microphone",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:microphone_2",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:speaker",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:p_hmeter",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "sa_decor:radio",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "sa_decor:white_telephone",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "sa_decor:black_telephone",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:screws": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:oldtv",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:oldtv_2",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:oldtv_3",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:monitor",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:monitor_2",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:monitor_3",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:monitor_4",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:printer",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:projector",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:projector_2",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:videorecorder",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:recordingmachine",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:tv",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:smart_tv",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:old_computer",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:pc",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 2,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:tv_broken",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:smart_tv_broken",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:broken_old_computer",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:pc_broken",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "fracturepoint:polymer_compound": 1
+      }
+    },
+    {
+      "item": "sa_decor:fuse_box",
+      "outputs": {
+        "sa_core:copper_wire": 2,
+        "survival_instinct:electronic_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:electrical_box",
+      "outputs": {
+        "sa_core:copper_wire": 2,
+        "survival_instinct:electronic_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:keycard_reader",
+      "outputs": {
+        "sa_core:copper_wire": 2,
+        "survival_instinct:electronic_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:military_radio",
+      "outputs": {
+        "sa_core:battery": 1,
+        "survival_instinct:electronic_scrap": 2,
+        "sa_core:copper_wire": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:floodlight",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:floodlight_2",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:floodlight_5",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:spotlight",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:spotlight_2",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:portable_work_light",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:dual_tripod_work_light",
+      "outputs": {
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:fan",
+      "outputs": {
+        "seven_days_salvage:7dtc_mechanical_component": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:fan_2",
+      "outputs": {
+        "seven_days_salvage:7dtc_mechanical_component": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:ceilingfan",
+      "outputs": {
+        "seven_days_salvage:7dtc_mechanical_component": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:airconditioning",
+      "outputs": {
+        "seven_days_salvage:7dtc_mechanical_component": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:washingmachine",
+      "outputs": {
+        "seven_days_salvage:7dtc_mechanical_component": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:air_conditioner",
+      "outputs": {
+        "seven_days_salvage:7dtc_mechanical_component": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "doomsday_decoration:microwaveoven",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "sa_decor:microwave",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1,
+        "sa_core:copper_wire": 1,
+        "sa_core:metal_scrap": 1
+      }
+    },
+    {
+      "item": "sa_combat:flashlight",
+      "outputs": {
+        "survival_instinct:electronic_scrap": 1
+      }
     }
   ],
-  "_comment_master": "11/12/2026: 'master' = recurso diferente da Master Salvager, 1 item a cada 'per' unidades desmontadas, sem o bonus de 25% (docs/7DTC-REGRA-LOOT.md)."
+  "_comment_master": "11/12/2026: 'master' = recurso diferente da Master Salvager, 1 item a cada 'per' unidades desmontadas, sem o bonus de 25% (docs/7DTC-REGRA-LOOT.md).",
+  "_comment_blocks_20261219": "Blocos das ruinas (pedido de 19/12/2026), escritos a mao: nao regerar a tabela sem eles."
 }

@@ -1,0 +1,12 @@
+{
+  "_doc": "Spitter (Inflated, 20/12/2026): para a ate range blocos com visao do jogador, avisa com som por windupTicks, cospe uma vez e espera cooldownTicks. A poca tem poolRadius blocos e dura poolTicks; quem fica nela perde poolDamage (1 = meio coracao) a cada 10 ticks. poolCap = pocas ao mesmo tempo num raio de 16 blocos. Recarrega com /reload.",
+  "range": 16.0,
+  "minRange": 3.5,
+  "spitDamage": 1.6,
+  "poolRadius": 2.0,
+  "poolDamage": 1.0,
+  "windupTicks": 24,
+  "cooldownTicks": 90,
+  "poolTicks": 120,
+  "poolCap": 4
+}

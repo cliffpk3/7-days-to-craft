@@ -642,6 +642,11 @@
           "type": "minecraft:item",
           "name": "minecraft:string",
           "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:flashlight",
+          "weight": 1
         }
       ],
       "functions": [],

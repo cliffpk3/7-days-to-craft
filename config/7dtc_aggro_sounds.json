@@ -79,7 +79,7 @@
       "pitch": 1
     },
     "zombie_extreme:infected": {
-      "sound": "7dtc:aggro.recent_infected",
+      "sound": "7dtc:aggro.zombie",
       "volume": 1,
       "pitch": 1
     },

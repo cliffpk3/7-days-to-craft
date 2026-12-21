@@ -55,7 +55,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "create:raw_zinc",
+          "name": "scguns:sulfur_chunk",
           "weight": 2,
           "functions": [
             {

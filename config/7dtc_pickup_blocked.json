@@ -3,8 +3,8 @@
   "blocked": [
     "minecraft:birch_sapling",
     "minecraft:dandelion",
-    "minecraft:item_frame",
     "minecraft:oak_sapling",
+    "minecraft:peony",
     "minecraft:wheat_seeds",
     "minecraft:white_tulip"
   ]

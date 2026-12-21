@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:gift",
+  "_comment": "20/12/2026: Short Fuse. One explosives blueprint (level 1 or 2) per player.",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:blueprint_groups/explosives_l1",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:blueprint_groups/explosives_l2",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

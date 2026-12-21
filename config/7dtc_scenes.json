@@ -1,0 +1,14 @@
+{
+  "_doc": "Cenas no caminho (20/12/2026): sobrevivente morto junto da fogueira, com loot e zumbis comuns em volta. everyTicks = intervalo minimo entre duas cenas no servidor (24000 = um dia); chance = sorteio a cada 5 s depois disso, com o jogador ao ar livre e longe da cama. Nunca no primeiro dia, em cidade ou perto de outra cena (apart). guards de dia, nightGuards a noite, mais guardsPerPlayer por jogador extra a ate 48 blocos. Recarrega com /reload.",
+  "enabled": true,
+  "everyTicks": 24000,
+  "minDistance": 44,
+  "maxDistance": 64,
+  "bedDistance": 96,
+  "apart": 400,
+  "chance": 0.04,
+  "guards": 4,
+  "nightGuards": 6,
+  "guardsPerPlayer": 2,
+  "loot": "7dtc:scenes/fallen_survivor"
+}

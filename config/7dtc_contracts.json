@@ -1,0 +1,61 @@
+{
+  "_doc": "Contratos (20/12/2026): um por vez, do servidor inteiro. after = avanco que libera; target = monstro que larga a prova; guards = zumbis junto dele (mais guardsPerPlayer por jogador extra); removes = papel que sai da horda seguinte. place = mine (Old Mine conhecida mais perto), roof (terraco de um predio da cidade) ou um tipo de 7dtc_poi_info.json; sem lugar, um ponto a fallbackDistance blocos. pays = pecas pagas uma vez ao grupo; promise = a side quest do lugar aparece sem sorteio. O contrato seguinte so abre depois da horda.",
+  "enabled": true,
+  "wakeDistance": 40,
+  "fallbackDistance": 120,
+  "lostAfterTicks": 24000,
+  "contracts": [
+    {
+      "id": "sour_stomach",
+      "after": "7dtc:main/horde_survived",
+      "target": "zombie_extreme:inflated",
+      "guard": "minecraft:zombie",
+      "health": 60.0,
+      "healthPerPlayer": 20.0,
+      "guards": 3,
+      "guardsPerPlayer": 1,
+      "removes": "spitter",
+      "place": "mine",
+      "pays": [
+        "seven_days_workbenches:elite_mechanism",
+        "sa_core:generator"
+      ],
+      "promise": false
+    },
+    {
+      "id": "short_fuse",
+      "after": "7dtc:contracts/sour_stomach_done",
+      "target": "zombie_extreme:explosive_infected",
+      "guard": "minecraft:zombie",
+      "health": 50.0,
+      "healthPerPlayer": 20.0,
+      "guards": 4,
+      "guardsPerPlayer": 1,
+      "removes": "breaker",
+      "place": "gas",
+      "pays": [
+        "seven_days_workbenches:elite_mechanism",
+        "sa_core:generator"
+      ],
+      "promise": true
+    },
+    {
+      "id": "quiet_please",
+      "after": "7dtc:contracts/short_fuse_done",
+      "target": "seven_days_zombies:7dtc_screamer",
+      "guard": "minecraft:zombie",
+      "health": 50.0,
+      "healthPerPlayer": 20.0,
+      "guards": 4,
+      "guardsPerPlayer": 1,
+      "removes": "screamer",
+      "place": "roof",
+      "pays": [
+        "seven_days_workbenches:elite_mechanism",
+        "survival_instinct:steellium",
+        "survival_instinct:steellium"
+      ],
+      "promise": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_doc": "Arvores cortadas pela metade: idleSeconds = segundos sem cortar ate o resto comecar a cair; minSeconds e maxSeconds = intervalo entre um tronco e outro; stumpFraction = parte ja cortada a partir da qual cai tambem o que esta preso no chao.",
+  "enabled": true,
+  "idleSeconds": 20,
+  "minSeconds": 1.5,
+  "maxSeconds": 3.5,
+  "stumpFraction": 0.6
+}

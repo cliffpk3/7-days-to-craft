@@ -25,9 +25,9 @@
     "item replace entity @s hotbar.1 with minecraft:diamond_axe",
     "item replace entity @s hotbar.2 with minecraft:diamond_shovel",
     "item replace entity @s hotbar.3 with divine_weaponry:diamond_scythe",
-    "item replace entity @s hotbar.4 with scguns:kalaskah{AmmoCount:18,Attachments:{Barrel:{id:\"scguns:silencer\",Count:1b}}}",
+    "item replace entity @s hotbar.4 with scguns:longarm{AmmoCount:5}",
     "item replace entity @s hotbar.5 with scguns:rat_king_and_queen{AmmoCount:20}",
-    "item replace entity @s hotbar.6 with minecraft:zombie_spawn_egg 64",
+    "item replace entity @s hotbar.6 with scguns:kalaskah{AmmoCount:18,Attachments:{Barrel:{id:\"scguns:silencer\",Count:1b}}}",
     "item replace entity @s inventory.0 with scguns:standard_copper_round 64",
     "item replace entity @s inventory.1 with scguns:standard_copper_round 64",
     "item replace entity @s inventory.2 with scguns:standard_copper_round 64",
@@ -35,7 +35,11 @@
     "item replace entity @s inventory.4 with scguns:compact_advanced_round 64",
     "item replace entity @s inventory.5 with scguns:compact_advanced_round 64",
     "item replace entity @s inventory.6 with scguns:compact_advanced_round 64",
-    "item replace entity @s inventory.7 with scguns:compact_advanced_round 64"
+    "item replace entity @s inventory.7 with scguns:compact_advanced_round 64",
+    "item replace entity @s inventory.8 with scguns:powder_and_ball 64",
+    "item replace entity @s inventory.9 with scguns:powder_and_ball 64",
+    "item replace entity @s inventory.10 with scguns:powder_and_ball 64",
+    "item replace entity @s inventory.11 with scguns:powder_and_ball 64"
   ],
   "_doc_backpack": "22/11/2026 (user): an equipped backpack (Curios slot backpackSlot) holding backpackContents (\"item count\"); empty backpackItem = none. quark:backpack is the big one (3 rows).",
   "backpackItem": "quark:backpack",
@@ -52,7 +56,8 @@
     "survival_instinct:homemade_bandage 16",
     "survival_instinct:bandage 16",
     "artifacts:night_vision_goggles 1",
-    "survival_instinct:antibiotics 16"
+    "survival_instinct:antibiotics 16",
+    "minecraft:zombie_spawn_egg 64"
   ],
-  "_doc_kit": "23/11/2026 (user): kit = the inventory of the 23/11 showcase test; guns loaded to maxAmmo (Kalaskah 18, Rat King and Queen 20)."
+  "_doc_kit": "20/12/2026 (user): kit = the inventory the user photographed; guns loaded to maxAmmo (Longarm 5, Rat King and Queen 20, Kalaskah 18)."
 }

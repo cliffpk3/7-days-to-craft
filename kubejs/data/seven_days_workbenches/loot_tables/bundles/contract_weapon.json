@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:gift",
+  "_comment": "20/12/2026 (user): contracts pay what opens a goal. One level 2 firearm blueprint per player.",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "seven_days_workbenches:blueprint_groups/firearms_l2",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

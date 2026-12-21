@@ -1,0 +1,261 @@
+{
+  "_doc": "Contratos simples (20/12/2026, usuario: a maioria das missoes e buscar algo ou matar um monstro). Desde 20/12 o radio anuncia perDay por dia de jogo e um contratante espera no ponto (NPC imune, seven-days-sidequests JobGiver); o grupo aceita ate active. offerTicks = quanto o contratante espera ser procurado; activeTicks = prazo do contrato aceito; giverMin/giverMax = distancia do contratante ao alvo, do lado da base. after = avanco que libera. kind: kill (grupo no lugar marcado), fetch (trazer a caixa) ou hunt (esses monstros, em qualquer lugar). places = tipos de 7dtc_poi_info.json. Cada participante recebe o premio sorteado na oferta, do mesmo tier; xp por tier. Valor de referencia: tier 1 = 8 a 10 Gunpowder, tier 2 = 14 a 18.",
+  "enabled": true,
+  "after": "seven_days_radio:first_antenna",
+  "perDay": 1,
+  "active": 2,
+  "wakeDistance": 40,
+  "fallbackDistance": 120,
+  "lostAfterTicks": 24000,
+  "guardsPerPlayer": 1,
+  "xp": [
+    40,
+    60
+  ],
+  "xpCategory": "seven_days_to_craft:survivor",
+  "templates": [
+    {
+      "id": "crawlers",
+      "kind": "kill",
+      "places": [
+        "house",
+        "market"
+      ],
+      "mobs": [
+        "seven_days_zombies:7dtc_crawler"
+      ],
+      "count": 3,
+      "guards": 2,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "minecraft:cobweb",
+      "chapter": "7D7CD00000000000"
+    },
+    {
+      "id": "spitters",
+      "kind": "kill",
+      "places": [
+        "gas",
+        "hardware"
+      ],
+      "mobs": [
+        "zombie_extreme:inflated"
+      ],
+      "count": 2,
+      "guards": 3,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "minecraft:slime_ball",
+      "chapter": "7D7CD10000000000"
+    },
+    {
+      "id": "contagious",
+      "kind": "kill",
+      "places": [
+        "pharmacy",
+        "house"
+      ],
+      "mobs": [
+        "seven_days_zombies:7dtc_contagious"
+      ],
+      "count": 3,
+      "guards": 1,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "survival_instinct:antibiotics",
+      "chapter": "7D7CD20000000000"
+    },
+    {
+      "id": "bruiser",
+      "kind": "kill",
+      "places": [
+        "outpost",
+        "market",
+        "hardware"
+      ],
+      "mobs": [
+        "born_in_chaos_v1:zombie_bruiser"
+      ],
+      "count": 1,
+      "guards": 4,
+      "tier": 2,
+      "guard": "minecraft:zombie",
+      "icon": "minecraft:iron_axe",
+      "chapter": "7D7CD30000000000"
+    },
+    {
+      "id": "police",
+      "kind": "kill",
+      "places": [
+        "military",
+        "outpost"
+      ],
+      "mobs": [
+        "zombie_extreme:infected_police"
+      ],
+      "count": 3,
+      "guards": 2,
+      "tier": 2,
+      "guard": "minecraft:zombie",
+      "icon": "sa_combat:police_baton",
+      "chapter": "7D7CD40000000000"
+    },
+    {
+      "id": "medicine",
+      "kind": "fetch",
+      "places": [
+        "pharmacy"
+      ],
+      "mobs": [],
+      "count": 1,
+      "guards": 4,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "survival_instinct:medkit_bag",
+      "chapter": "7D7CD50000000000"
+    },
+    {
+      "id": "fuel",
+      "kind": "fetch",
+      "places": [
+        "gas"
+      ],
+      "mobs": [],
+      "count": 1,
+      "guards": 4,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "sa_core:jerry_can",
+      "chapter": "7D7CD60000000000"
+    },
+    {
+      "id": "parts",
+      "kind": "fetch",
+      "places": [
+        "hardware",
+        "outpost"
+      ],
+      "mobs": [],
+      "count": 1,
+      "guards": 4,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "sa_core:screws",
+      "chapter": "7D7CD70000000000"
+    },
+    {
+      "id": "rations",
+      "kind": "fetch",
+      "places": [
+        "market",
+        "house"
+      ],
+      "mobs": [],
+      "count": 1,
+      "guards": 5,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "survival_instinct:mre",
+      "chapter": "7D7CD80000000000"
+    },
+    {
+      "id": "rare_ones",
+      "kind": "hunt",
+      "places": [],
+      "mobs": [
+        "seven_days_zombies:7dtc_contagious",
+        "seven_days_zombies:7dtc_crawler",
+        "seven_days_zombies:7dtc_screamer",
+        "zombie_extreme:runner",
+        "zombie_extreme:inflated",
+        "zombie_extreme:boomer",
+        "zombie_extreme:clicker",
+        "born_in_chaos_v1:decaying_zombie",
+        "born_in_chaos_v1:zombie_bruiser",
+        "born_in_chaos_v1:barrel_zombie"
+      ],
+      "count": 4,
+      "guards": 0,
+      "tier": 1,
+      "guard": "minecraft:zombie",
+      "icon": "minecraft:zombie_head",
+      "chapter": "7D7CD90000000000"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gunpowder",
+      "count": 10,
+      "tier": 1
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 16,
+      "tier": 1
+    },
+    {
+      "item": "minecraft:diamond",
+      "count": 2,
+      "tier": 1
+    },
+    {
+      "item": "scguns:standard_copper_round",
+      "count": 24,
+      "tier": 1
+    },
+    {
+      "item": "sa_combat:repair_kit_i",
+      "count": 2,
+      "tier": 1
+    },
+    {
+      "item": "seven_days_salvage:7dtc_mechanical_component",
+      "count": 3,
+      "tier": 1
+    },
+    {
+      "item": "survival_instinct:antibiotics",
+      "count": 2,
+      "tier": 1
+    },
+    {
+      "item": "survival_instinct:steellium",
+      "count": 2,
+      "tier": 1
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 18,
+      "tier": 2
+    },
+    {
+      "item": "minecraft:diamond",
+      "count": 4,
+      "tier": 2
+    },
+    {
+      "item": "scguns:standard_copper_round",
+      "count": 40,
+      "tier": 2
+    },
+    {
+      "item": "sa_combat:repair_kit_ii",
+      "count": 1,
+      "tier": 2
+    },
+    {
+      "item": "survival_instinct:steellium",
+      "count": 4,
+      "tier": 2
+    },
+    {
+      "item": "seven_days_salvage:7dtc_mechanical_component",
+      "count": 5,
+      "tier": 2
+    }
+  ],
+  "offerTicks": 48000,
+  "activeTicks": 72000,
+  "giverMin": 40,
+  "giverMax": 160
+}

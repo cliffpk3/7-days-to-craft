@@ -158,6 +158,7 @@
     },
     {
       "item": "scguns:sulfur_chunk",
+      "mined": "scguns:sulfur_ore",
       "uses": {
         "pt_br": [],
         "en_us": []
@@ -333,6 +334,7 @@
     },
     {
       "item": "minecraft:copper_ingot",
+      "mined": "minecraft:copper_ore",
       "uses": {
         "pt_br": [
           "Munição de cobre: 2 a 3 lingotes rendem 16 balas (aba Munição, N1)",
@@ -355,13 +357,19 @@
     },
     {
       "item": "minecraft:diamond",
+      "mined": "minecraft:diamond_ore",
       "uses": {
         "pt_br": [],
         "en_us": []
       }
     },
     {
+      "item": "minecraft:raw_iron",
+      "mined": "minecraft:iron_ore"
+    },
+    {
       "item": "minecraft:iron_ingot",
+      "mined": "minecraft:iron_ore",
       "uses": {
         "pt_br": [],
         "en_us": []
@@ -591,10 +599,10 @@
       "item": "minecraft:experience_bottle",
       "uses": {
         "pt_br": [
-          "Libera experiência ao ser arremessado"
+          "Dá 10 de XP de sobrevivente a quem arremessa"
         ],
         "en_us": [
-          "Releases experience when thrown"
+          "Gives 10 survivor XP to who throws it"
         ]
       }
     },
@@ -864,10 +872,10 @@
       "item": "survival_instinct:mre",
       "uses": {
         "pt_br": [
-          "Clique direito para abrir uma refeição"
+          " para abrir uma refeição"
         ],
         "en_us": [
-          "Right-click to unpack a ready meal"
+          " to unpack a ready meal"
         ]
       }
     },
@@ -1637,10 +1645,10 @@
       "item": "sa_combat:improvised_crossbow",
       "uses": {
         "pt_br": [
-          "Troque os virotes com Shift + clique esquerdo"
+          "Troque os virotes com Shift + "
         ],
         "en_us": [
-          "Switch bolts with Shift + left-click"
+          "Switch bolts with Shift + "
         ]
       }
     },
@@ -1945,6 +1953,7 @@
     },
     {
       "item": "minecraft:raw_copper",
+      "mined": "minecraft:copper_ore",
       "uses": {
         "pt_br": [
           "Derreta na Furnace: vira Copper Ingot para munição e reparo"

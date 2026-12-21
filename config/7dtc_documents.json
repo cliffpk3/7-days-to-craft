@@ -1,0 +1,48 @@
+{
+  "_doc": "19/12/2026: lista de documentos da historia (seven-days-documents), na ordem em que aparece. Textos em 7dtc.doc.<id>.<pagina>; dica do lugar em 7dtc.doc.<id>.where. O item e um written_book com a tag 7dtc_doc.",
+  "documents": [
+    {
+      "id": "newspaper_1",
+      "title": "The Last Edition",
+      "author": "The Morning Wire",
+      "pages": 2,
+      "model": 7701
+    },
+    {
+      "id": "home_1",
+      "title": "Leave the Radio On",
+      "author": "Unsigned",
+      "pages": 2
+    },
+    {
+      "id": "home_2",
+      "title": "Three Days at the Pump",
+      "author": "Unsigned",
+      "pages": 1
+    },
+    {
+      "id": "radio_2",
+      "title": "Four Marks on the Wall",
+      "author": "Unsigned",
+      "pages": 1
+    },
+    {
+      "id": "clinic_1",
+      "title": "Do Not Close the Ward",
+      "author": "Night Shift",
+      "pages": 1
+    },
+    {
+      "id": "checkpoint_1",
+      "title": "Uniforms Do Not Count",
+      "author": "Checkpoint Command",
+      "pages": 1
+    },
+    {
+      "id": "rollout_1",
+      "title": "A Better Connected Tomorrow",
+      "author": "Vantel Communications",
+      "pages": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "_doc": "Minas antigas: campMin/campMax = distancia da primeira ao acampamento; region = uma tentativa a cada quadrado deste tamanho, com roadChance de existir, entre roadMin e roadMax blocos de uma estrada; maxDepth = profundidade maxima da descida; ironOre = blocos de minerio de ferro a vista na chegada.",
+  "enabled": true,
+  "campMin": 60,
+  "campMax": 120,
+  "campMaxRelaxed": 170,
+  "region": 512,
+  "roadChance": 0.6,
+  "roadMin": 16,
+  "roadMax": 64,
+  "noPopRadius": 80,
+  "minDepth": 16,
+  "maxDepth": 90,
+  "ironOre": 6,
+  "discoverRadius": 72
+}

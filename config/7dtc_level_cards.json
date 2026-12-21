@@ -1,5 +1,5 @@
 {
- "_doc": "7DTC level cards (17/12/2026). Each survivor level = 1 choice of 3. kind: skill (Puffish skill of the survivor category), attribute (amount per rank), key_saver, value (read by code: seven-days-cards Effects, skill-bridge, locks), item (given at once, never refunded). luck: added to the exploration bonus. mark: the card needs this milestone, reached once and kept for ever; \"marks\" = how much each one takes (ranged hits, guns owned, repairs, salvages, animals, keys or locked chests, purchases, loot containers, blocks crouched, fall damage, good effects consumed, life under 30%, fights with an elite or boss, shields owned, corpses searched, car locks forced, barricades built, bottles or cans thrown). A card just unlocked weighs freshBoost times in the next freshOffers offers. when: must be true at the draw: gun (its ammo running low) | infected | damaged (under 25%) | armed (carries a gun) | bow (carries a bow or crossbow) | hurt (half health) | hungry (half food) | cooldown (has a card with one) | group (2+ players online). gap: an item waits this many choices after being offered. steps: total per rank when ranks are not equal. also: more attributes of the same card. tag: player tag other mods read. Items with \"when\" use itemChance, the others idleItemChance. wild: no branch condition, from choice wildChoice. finale: closes the line of \"requires\" (all its ranks), drawn only by finaleChance, in the 2nd card. style: at most styleLimit of these. family: worth only with a weapon of that family in the main hand, offered to who carries one and already hit something with it (mark of the same name), at most one per offer. families: weapons by item id, by default ammo, or otherGuns (every gun left). badge: symbol over the icon (more, fast, time, aim, quiet, heal; drawn by tools/7dtc_card_badges.py). /reload applies.",
+ "_doc": "7DTC level cards (17/12/2026). Each survivor level = 1 choice of 3. kind: skill (Puffish skill of the survivor category), attribute (amount per rank), key_saver, value (read by code: seven-days-cards Effects, skill-bridge, locks), item (given at once, never refunded). luck: added to the exploration bonus. mark: the card needs this milestone, reached once and kept for ever; \"marks\" = how much each one takes (ranged hits, guns owned, repairs, salvages, animals, keys or locked chests, purchases, loot containers, blocks crouched, fall damage, good effects consumed, life under 30%, fights with an elite or boss, shields owned, corpses searched, car locks forced, barricades built, bottles or cans thrown, grabbed by a monster). A card just unlocked weighs freshBoost times in the next freshOffers offers. when: must be true at the draw: gun (its ammo running low) | infected | damaged (under 25%) | armed (carries a gun) | bow (carries a bow or crossbow) | hurt (half health) | hungry (half food) | cooldown (has a card with one) | group (2+ players online). gap: an item waits this many choices after being offered. steps: total per rank when ranks are not equal. also: more attributes of the same card. tag: player tag other mods read. Items with \"when\" use itemChance, the others idleItemChance. epic cards come only in the yellow choices (rules.yellowLevels, as the bar shows them; 1 = no card yet). finale: closes the line of \"requires\" (all its ranks) and has a place of its own in a yellow choice. style: a big gain with a cost (lang .cost; the costs are in Styles.java); above styleLimit the new one takes the place of the oldest. family: worth only with a weapon of that family in the main hand, offered to who carries one and already hit something with it (mark of the same name), at most one per offer. families: weapons by item id, by default ammo, or otherGuns (every gun left). unless: not offered to who has this player tag. badge: symbol over the icon (more, fast, time, aim, quiet, heal; drawn by tools/7dtc_card_badges.py). /reload applies.",
  "rules": {
   "rarityWeight": {
    "common": 46,
@@ -10,20 +10,21 @@
   "minChoice": {
    "common": 1,
    "uncommon": 1,
-   "rare": 3,
-   "epic": 8
+   "rare": 3
   },
   "rareBoost": 1.6,
   "itemChance": 0.5,
-  "epicBranches": 2,
-  "epicBranchCards": 2,
-  "epicPity": 14,
   "styleLimit": 2,
-  "finaleChance": 0.2,
-  "wildChoice": 5,
   "idleItemChance": 0.2,
   "freshBoost": 3,
-  "freshOffers": 2
+  "freshOffers": 2,
+  "yellowLevels": [
+   5,
+   9,
+   13,
+   17,
+   21
+  ]
  },
  "marks": {
   "ranged": 1,
@@ -45,7 +46,8 @@
   "decoy": 1,
   "powder": 1,
   "cartridge": 1,
-  "crossbow": 1
+  "crossbow": 1,
+  "grab": 1
  },
  "families": {
   "powder": {
@@ -64,15 +66,6 @@
   }
  },
  "cards": [
-  {
-   "id": "stronglegs",
-   "branch": "mobility",
-   "rarity": "common",
-   "icon": "minecraft:rabbit_foot",
-   "kind": "skill",
-   "skill": "7dtc_mobility_1_stronglegs",
-   "badge": "more"
-  },
   {
    "id": "silentstep",
    "branch": "mobility",
@@ -116,9 +109,7 @@
    "rarity": "epic",
    "icon": "minecraft:ladder",
    "kind": "skill",
-   "skill": "7dtc_mobility_2_advancedparkour",
-   "style": true,
-   "wild": true
+   "skill": "7dtc_mobility_2_advancedparkour"
   },
   {
    "id": "secondwind",
@@ -144,9 +135,7 @@
    "rarity": "epic",
    "icon": "minecraft:echo_shard",
    "kind": "skill",
-   "skill": "7dtc_combat_2_threatsense",
-   "style": true,
-   "wild": true
+   "skill": "7dtc_combat_2_threatsense"
   },
   {
    "id": "repairefficiency",
@@ -232,9 +221,7 @@
    "rarity": "epic",
    "icon": "minecraft:amethyst_shard",
    "kind": "skill",
-   "skill": "7dtc_scavenging_2_oresense",
-   "style": true,
-   "wild": true
+   "skill": "7dtc_scavenging_2_oresense"
   },
   {
    "id": "quick_hands",
@@ -243,9 +230,9 @@
    "icon": "minecraft:iron_pickaxe",
    "kind": "attribute",
    "attribute": "puffish_attributes:breaking_speed",
-   "amount": 0.1,
+   "amount": 0.125,
    "operation": "multiply_total",
-   "max": 3,
+   "max": 2,
    "badge": "fast"
   },
   {
@@ -255,9 +242,9 @@
    "icon": "minecraft:stone_axe",
    "kind": "attribute",
    "attribute": "puffish_attributes:melee_damage",
-   "amount": 0.05,
+   "amount": 0.1,
    "operation": "multiply_total",
-   "max": 3,
+   "max": 2,
    "badge": "more"
   },
   {
@@ -267,7 +254,7 @@
    "icon": "minecraft:arrow",
    "kind": "attribute",
    "attribute": "puffish_attributes:ranged_damage",
-   "amount": 0.04,
+   "amount": 0.08,
    "operation": "multiply_total",
    "max": 3,
    "mark": "ranged",
@@ -292,9 +279,64 @@
    "icon": "minecraft:feather",
    "kind": "attribute",
    "attribute": "puffish_attributes:sprinting_speed",
-   "amount": 0.08,
+   "amount": 0.15,
    "operation": "multiply_total",
    "badge": "fast"
+  },
+  {
+   "id": "fastdressing",
+   "branch": "mobility",
+   "rarity": "common",
+   "icon": "survival_instinct:bandage",
+   "kind": "value",
+   "amount": 0.25,
+   "badge": "fast"
+  },
+  {
+   "id": "slipfree",
+   "branch": "mobility",
+   "rarity": "common",
+   "icon": "minecraft:slime_ball",
+   "kind": "value",
+   "amount": 0.35,
+   "badge": "fast",
+   "mark": "grab"
+  },
+  {
+   "id": "softlanding",
+   "branch": "mobility",
+   "rarity": "common",
+   "icon": "minecraft:white_wool",
+   "kind": "value",
+   "amount": 0.35,
+   "badge": "more"
+  },
+  {
+   "id": "nightowl",
+   "branch": "mobility",
+   "rarity": "common",
+   "icon": "minecraft:clock",
+   "kind": "value",
+   "amount": 0.12,
+   "badge": "fast"
+  },
+  {
+   "id": "pointblank",
+   "branch": "combat",
+   "rarity": "common",
+   "icon": "scguns:boomstick",
+   "kind": "value",
+   "amount": 0.2,
+   "badge": "more"
+  },
+  {
+   "id": "finisher",
+   "branch": "combat",
+   "rarity": "common",
+   "icon": "minecraft:iron_sword",
+   "kind": "value",
+   "amount": 0.25,
+   "badge": "more"
   },
   {
    "id": "key_saver",
@@ -310,42 +352,15 @@
   {
    "id": "reload",
    "branch": "combat",
-   "rarity": "uncommon",
+   "rarity": "common",
    "icon": "scguns:light_stock",
    "kind": "attribute",
-   "amount": 0.15,
    "attribute": "scguns:reload_speed",
    "operation": "multiply_total",
-   "mark": "cartridge",
+   "mark": "ranged",
    "max": 2,
-   "family": "cartridge",
-   "badge": "fast"
-  },
-  {
-   "id": "powderreload",
-   "branch": "combat",
-   "rarity": "uncommon",
-   "icon": "scguns:powder_and_ball",
-   "kind": "attribute",
-   "amount": 0.15,
-   "attribute": "scguns:reload_speed",
-   "operation": "multiply_total",
-   "mark": "powder",
-   "max": 2,
-   "family": "powder",
-   "badge": "fast"
-  },
-  {
-   "id": "crossbowreload",
-   "branch": "combat",
-   "rarity": "uncommon",
-   "icon": "sa_combat:improvised_crossbow",
-   "kind": "value",
-   "amount": 0.15,
-   "max": 2,
-   "mark": "crossbow",
-   "family": "crossbow",
-   "badge": "fast"
+   "badge": "fast",
+   "amount": 0.125
   },
   {
    "id": "clinicaleye",
@@ -542,6 +557,21 @@
    "mark": "corpse"
   },
   {
+   "id": "lumberluck",
+   "branch": "scavenging",
+   "rarity": "uncommon",
+   "icon": "minecraft:iron_axe",
+   "kind": "value",
+   "steps": [
+    0.02,
+    0.08,
+    0.16
+   ],
+   "max": 3,
+   "unless": "7dtc_lumberjack",
+   "badge": "more"
+  },
+  {
    "id": "breakin",
    "branch": "engineering",
    "rarity": "uncommon",
@@ -578,6 +608,96 @@
    "badge": "heal"
   },
   {
+   "id": "sentinel",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:target",
+   "kind": "value",
+   "style": true,
+   "amount": 0.3,
+   "badge": "aim"
+  },
+  {
+   "id": "butcher",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:iron_axe",
+   "kind": "value",
+   "style": true,
+   "badge": "heal"
+  },
+  {
+   "id": "duelist",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:iron_sword",
+   "kind": "value",
+   "style": true,
+   "amount": 0.25,
+   "badge": "aim"
+  },
+  {
+   "id": "juggernaut",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:iron_chestplate",
+   "kind": "value",
+   "style": true,
+   "amount": 0.2,
+   "also": [
+    {
+     "attribute": "minecraft:generic.movement_speed",
+     "amount": -0.1
+    }
+   ]
+  },
+  {
+   "id": "bodyguard",
+   "branch": "combat",
+   "rarity": "epic",
+   "icon": "minecraft:shield",
+   "kind": "value",
+   "style": true,
+   "amount": 0.15,
+   "when": "group"
+  },
+  {
+   "id": "engineer",
+   "branch": "engineering",
+   "rarity": "epic",
+   "icon": "minecraft:redstone_torch",
+   "kind": "value",
+   "style": true,
+   "amount": 0.5,
+   "badge": "more"
+  },
+  {
+   "id": "scout",
+   "branch": "mobility",
+   "rarity": "epic",
+   "icon": "minecraft:feather",
+   "kind": "value",
+   "style": true,
+   "badge": "quiet",
+   "also": [
+    {
+     "attribute": "minecraft:generic.max_health",
+     "amount": -4,
+     "operation": "addition"
+    }
+   ]
+  },
+  {
+   "id": "treasurehunter",
+   "branch": "scavenging",
+   "rarity": "epic",
+   "icon": "minecraft:gold_nugget",
+   "kind": "value",
+   "style": true,
+   "luck": 0.2,
+   "badge": "more"
+  },
+  {
    "id": "gunpowder",
    "branch": "item",
    "rarity": "common",
@@ -594,7 +714,7 @@
    "icon": "scguns:standard_copper_round",
    "kind": "item",
    "item": "scguns:standard_copper_round",
-   "count": 16,
+   "count": 32,
    "when": "gun"
   },
   {
@@ -604,7 +724,7 @@
    "icon": "survival_instinct:homemade_bandage",
    "kind": "item",
    "item": "survival_instinct:homemade_bandage",
-   "count": 2,
+   "count": 4,
    "when": "hurt"
   },
   {

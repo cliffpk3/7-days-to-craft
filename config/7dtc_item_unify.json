@@ -120,5 +120,6 @@
   "survival_instinct:plank_with_nails_sword": "divine_weaponry:stone_longsword",
   "survival_instinct:sledge_great_hammer": "divine_weaponry:stone_hammer",
   "survival_instinct:steellium_pipe_mace": "divine_weaponry:iron_hammer",
-  "zombie_extreme:soda": "sa_combat:cola"
+  "zombie_extreme:soda": "sa_combat:cola",
+  "survival_instinct:morphine_injector": "survival_instinct:adrenaline_injector"
 }

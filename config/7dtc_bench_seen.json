@@ -158,6 +158,19 @@
     "seven_days_salvage:7dtc_mechanical_component",
     "survival_instinct:alcohol_wipes"
   ],
+  "000|minecraft:overworld|144, 111, 69|central/forge/3": [
+    "minecraft:smithing_table"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
+  ],
   "Domain|minecraft:overworld|313, 67, -31|central/forge/3": [
     "minecraft:smithing_table"
   ],
@@ -326,6 +339,20 @@
   "Depths|minecraft:overworld|-88, 80, 23|central/forge/0": [
     "survival_instinct:steellium"
   ],
+  "001|minecraft:overworld|-21, 71, -12|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "001|minecraft:overworld|-21, 71, -12|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
   "Diverse Roses|minecraft:overworld|-125, 96, -103|central/ordnance/0": [
     "minecraft:arrow",
     "quark:torch_arrow",
@@ -419,6 +446,13 @@
     "minecraft:iron_helmet",
     "minecraft:iron_leggings"
   ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/weapons/2": [
+    "scguns:iron_bayonet"
+  ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/weapons/1": [
+    "scguns:longarm",
+    "scguns:musket"
+  ],
   "7DTC Showcase 09-12 195602|minecraft:overworld|-1, -124, 3|central/ordnance/0": [
     "minecraft:arrow",
     "quark:torch_arrow",
@@ -443,6 +477,40 @@
   "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/forge/0": [
     "survival_instinct:steellium"
   ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
+  ],
+  "001|minecraft:overworld|-21, 71, -12|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
+  ],
   "7DTC Showcase 14-12 221229|minecraft:overworld|-1, -124, 3|central/utility/1": [
     "sa_combat:repair_kit_i",
     "seven_days_radio:7dtc_field_radio",
@@ -462,6 +530,16 @@
     "survival_instinct:alcohol_wipes",
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
+  ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
   ],
   "Creek|minecraft:overworld|-152, 68, 57|central/blueprints/0": [],
   "Quiet Balance|minecraft:overworld|162, 19, -112|central/ordnance/1": [
@@ -522,6 +600,10 @@
   "7DTC Showcase 10-12 110906|minecraft:overworld|-1, -124, 6|central/weapons/2": [
     "scguns:iron_bayonet"
   ],
+  "000|minecraft:overworld|145, 111, 69|central/weapons/1": [
+    "scguns:flintlock_pistol",
+    "scguns:musket"
+  ],
   "Depths|minecraft:overworld|-88, 80, 23|central/weapons/3": [
     "scguns:firing_unit",
     "scguns:gun_barrel",
@@ -550,6 +632,20 @@
     "scguns:musket",
     "scguns:saketini"
   ],
+  "000|minecraft:overworld|145, 111, 69|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
   "Hub|minecraft:overworld|-143, 120, -132|central/forge/0": [
     "minecraft:gunpowder",
     "sa_core:battery",
@@ -577,6 +673,8 @@
   "7DTC Showcase 10-12 110906|minecraft:overworld|-1, -124, 6|central/weapons/1": [
     "scguns:musket"
   ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/blueprints/1": [],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/blueprints/0": [],
   "Corner|minecraft:overworld|23, 88, -11|central/weapons/0": [
     "divine_weaponry:stone_battleaxe",
     "divine_weaponry:stone_cutlass",
@@ -708,6 +806,16 @@
     "survival_instinct:adrenaline_syringe",
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
   ],
   "7DTC Showcase 24-11 165643|minecraft:overworld|-20, -124, 8|UTILITY_POTION/3": [],
   "7DTC Showcase 24-11 165643|minecraft:overworld|-20, -124, 8|UTILITY_POTION/2": [
@@ -857,6 +965,34 @@
     "scguns:stone_gun_barrel",
     "scguns:wooden_stock"
   ],
+  "004|minecraft:overworld|278, 75, -40|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "004|minecraft:overworld|278, 75, -40|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "004|minecraft:overworld|278, 75, -40|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
   "7DTC Showcase 07-12 215600|minecraft:overworld|-1, -124, 3|central/ordnance/0": [
     "minecraft:arrow",
     "quark:torch_arrow",
@@ -884,6 +1020,7 @@
   "7DTC Showcase 27-11 193454|minecraft:overworld|9, -124, -7|central/forge/2": [
     "minecraft:smithing_table"
   ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/blueprints/0": [],
   "7DTC Showcase 27-11 193454|minecraft:overworld|9, -124, -7|central/forge/0": [
     "survival_instinct:steellium"
   ],
@@ -1015,6 +1152,27 @@
     "minecraft:iron_helmet",
     "minecraft:iron_leggings"
   ],
+  "000|minecraft:overworld|144, 111, 69|central/blueprints/0": [],
+  "003|minecraft:overworld|-286, 102, 494|central/weapons/1": [
+    "scguns:musket",
+    "scguns:scrapper"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/blueprints/1": [],
+  "003|minecraft:overworld|-286, 102, 494|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/blueprints/2": [],
   "7DTC Showcase 27-11 173252|minecraft:overworld|9, -124, -1|central/forge/0": [
     "survival_instinct:steellium"
   ],
@@ -1046,6 +1204,12 @@
     "minecraft:iron_chestplate",
     "minecraft:iron_helmet",
     "minecraft:iron_leggings"
+  ],
+  "003|minecraft:overworld|-286, 102, 494|central/weapons/3": [
+    "scguns:firing_unit",
+    "scguns:gun_barrel",
+    "scguns:stone_gun_barrel",
+    "scguns:wooden_stock"
   ],
   "Creek|minecraft:overworld|-152, 68, 57|central/utility/0": [
     "survival_instinct:adrenaline_syringe",
@@ -1083,6 +1247,20 @@
     "divine_weaponry:stone_shuriken",
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
   ],
   "7DTC Showcase 24-11 165643|minecraft:overworld|-19, -124, 8|WEAPONS/2": [
     "scguns:iron_bayonet",
@@ -1277,6 +1455,25 @@
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
   ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "003|minecraft:overworld|-286, 102, 494|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "003|minecraft:overworld|-286, 102, 494|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
   "Terrarium|minecraft:overworld|-184, 72, -15|central/forge/1": [
     "minecraft:gunpowder",
     "sa_core:battery",
@@ -1294,6 +1491,26 @@
   ],
   "Terrarium|minecraft:overworld|-184, 72, -15|central/forge/0": [
     "survival_instinct:steellium"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/utility/2": [
+    "create:andesite_alloy",
+    "create:clutch",
+    "create:cogwheel",
+    "create:depot",
+    "create:gearbox",
+    "create:gearshift",
+    "create:large_cogwheel",
+    "create:shaft",
+    "create:water_wheel"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
   ],
   "7DTC Showcase 10-12 192017|minecraft:overworld|-1, -124, 3|central/armor/0": [
     "minecraft:iron_boots",
@@ -1446,6 +1663,20 @@
     "scguns:stone_gun_barrel",
     "scguns:wooden_stock"
   ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
   "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/weapons/2": [
     "scguns:iron_bayonet"
   ],
@@ -1496,6 +1727,10 @@
     "scguns:needle",
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/weapons/1": [
+    "sa_combat:improvised_crossbow",
+    "scguns:musket"
   ],
   "Floor|minecraft:overworld|-467, 69, -519|central/utility/1": [
     "sa_combat:repair_kit_i",
@@ -1589,6 +1824,16 @@
     "survival_instinct:alcohol_wipes"
   ],
   "Depths|minecraft:overworld|-88, 80, 23|central/blueprints/4": [],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "7DTC Showcase 24-11 142530|minecraft:overworld|142, -124, -23|UTILITY_POTION/0": [
     "sa_combat:repair_kit_i",
     "seven_days_traps:barbed_wire",
@@ -1667,6 +1912,20 @@
     "seven_days_workbenches:7dtc_small_backpack"
   ],
   "Festive Asylum|minecraft:overworld|-39, 74, -433|central/blueprints/0": [],
+  "000|minecraft:overworld|145, 111, 69|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
+  "000|minecraft:overworld|145, 111, 69|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
   "7DTC Showcase 12-12 121844|minecraft:overworld|-1, -124, 3|central/blueprints/0": [],
   "Corner|minecraft:overworld|23, 88, -11|central/armor/0": [
     "minecraft:iron_boots",
@@ -1715,6 +1974,16 @@
     "survival_instinct:alcohol_wipes",
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
+  ],
+  "000|minecraft:overworld|145, 111, 69|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
   ],
   "Island|minecraft:overworld|-700, 65, 33|central/utility/1": [
     "sa_combat:repair_kit_i",
@@ -1905,6 +2174,16 @@
     "minecraft:smithing_table"
   ],
   "Den|minecraft:overworld|34, 101, 48|central/blueprints/4": [],
+  "000|minecraft:overworld|145, 111, 69|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "7DTC Showcase 15-12 154801|minecraft:overworld|-1, -124, 6|central/weapons/0": [
     "divine_weaponry:stone_battleaxe",
     "divine_weaponry:stone_cutlass",
@@ -1946,6 +2225,11 @@
     "scguns:musket",
     "scguns:saketini"
   ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
   "7DTC Showcase 07-12 215600|minecraft:overworld|-1, -124, 3|central/forge/0": [
     "minecraft:gunpowder",
     "sa_core:battery",
@@ -1967,6 +2251,15 @@
   "7DTC Showcase 10-12 081001|minecraft:overworld|-1, -124, 6|central/weapons/2": [
     "scguns:iron_bayonet"
   ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
   "7DTC Showcase 10-12 081001|minecraft:overworld|-1, -124, 6|central/weapons/3": [
     "scguns:firing_unit",
     "scguns:gun_barrel",
@@ -1987,6 +2280,20 @@
     "scguns:shotgun_shell",
     "scguns:standard_copper_round",
     "seven_days_darkzone:7dtc_phosphor_flare"
+  ],
+  "001|minecraft:overworld|-21, 71, -12|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
   ],
   "Field|minecraft:overworld|287, 64, -96|central/forge/2": [
     "minecraft:smithing_table"
@@ -2013,6 +2320,9 @@
     "seven_days_salvage:7dtc_filtered_plasma",
     "seven_days_salvage:7dtc_mechanical_component",
     "survival_instinct:alcohol_wipes"
+  ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/weapons/2": [
+    "scguns:iron_bayonet"
   ],
   "Field|minecraft:overworld|287, 64, -96|central/forge/0": [
     "survival_instinct:steellium"
@@ -2094,6 +2404,20 @@
     "sa_combat:improvised_crossbow",
     "scguns:musket"
   ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
   "7DTC Showcase 07-12 215600|minecraft:overworld|-1, -124, 3|central/weapons/0": [
     "divine_weaponry:stone_battleaxe",
     "divine_weaponry:stone_cutlass",
@@ -2107,6 +2431,10 @@
     "divine_weaponry:stone_shuriken",
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/weapons/1": [
+    "scguns:longarm",
+    "scguns:musket"
   ],
   "7DTC Showcase 05-12 080947|minecraft:overworld|1, -124, 2|central/ordnance/0": [
     "minecraft:arrow",
@@ -2304,6 +2632,20 @@
   "Land|minecraft:overworld|-777, 71, -430|central/forge/2": [
     "minecraft:smithing_table"
   ],
+  "001|minecraft:overworld|56, 73, -43|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "001|minecraft:overworld|56, 73, -43|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
   "7DTC Showcase 09-12 114555|minecraft:overworld|-1, -124, 3|central/forge/0": [
     "minecraft:gunpowder",
     "sa_core:battery",
@@ -2340,6 +2682,20 @@
     "minecraft:iron_chestplate",
     "minecraft:iron_helmet",
     "minecraft:iron_leggings"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/ordnance/1": [
+    "sa_combat:molotov",
+    "sa_combat:smoke_grenade"
   ],
   "7DTC Showcase 11-12 095848|minecraft:overworld|-1, -124, 6|central/forge/0": [
     "minecraft:gunpowder",
@@ -2433,6 +2789,8 @@
     "scguns:musket"
   ],
   "Island|minecraft:overworld|-700, 65, 33|central/blueprints/0": [],
+  "003|minecraft:overworld|-286, 102, 494|central/blueprints/2": [],
+  "003|minecraft:overworld|-286, 102, 494|central/blueprints/3": [],
   "7DTC Showcase 26-11 174142|minecraft:overworld|1, -124, -11|central/ordnance/0": [
     "minecraft:arrow",
     "quark:torch_arrow",
@@ -2464,6 +2822,7 @@
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
   ],
+  "003|minecraft:overworld|-286, 102, 494|central/blueprints/0": [],
   "Shore of Gluttony|minecraft:overworld|-456, 90, -458|central/forge/2": [
     "minecraft:smithing_table"
   ],
@@ -2533,6 +2892,16 @@
     "scguns:stone_gun_barrel",
     "scguns:wooden_stock"
   ],
+  "003|minecraft:overworld|-286, 102, 494|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
+  ],
   "Exotic Shrublands of Emeralds|minecraft:overworld|161, 66, -4|central/utility/1": [
     "sa_combat:repair_kit_i",
     "seven_days_radio:7dtc_field_radio",
@@ -2541,11 +2910,25 @@
     "seven_days_traps:wire_trap",
     "seven_days_workbenches:7dtc_small_backpack"
   ],
+  "001|minecraft:overworld|56, 73, -43|central/ordnance/1": [
+    "sa_combat:molotov",
+    "sa_combat:smoke_grenade"
+  ],
   "Exotic Shrublands of Emeralds|minecraft:overworld|161, 66, -4|central/utility/0": [
     "survival_instinct:adrenaline_syringe",
     "survival_instinct:alcohol_wipes",
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
+  ],
+  "001|minecraft:overworld|56, 73, -43|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
   ],
   "7DTC Showcase 04-12 221346|minecraft:overworld|-1, -124, 3|central/utility/1": [
     "sa_combat:repair_kit_i",
@@ -2688,6 +3071,12 @@
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
   ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
   "7DTC Showcase 03-12 224513|minecraft:overworld|-1, -123, 3|central/utility/1": [
     "sa_combat:repair_kit_i",
     "seven_days_radio:7dtc_field_radio",
@@ -2813,11 +3202,25 @@
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
   ],
+  "000|minecraft:overworld|144, 111, 69|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "Country|minecraft:overworld|117, 78, 104|central/weapons/3": [
     "scguns:firing_unit",
     "scguns:gun_barrel",
     "scguns:stone_gun_barrel",
     "scguns:wooden_stock"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/ordnance/1": [
+    "sa_combat:molotov",
+    "sa_combat:smoke_grenade"
   ],
   "Country|minecraft:overworld|117, 78, 104|central/weapons/2": [
     "scguns:iron_bayonet"
@@ -2870,6 +3273,12 @@
   ],
   "7DTC Showcase 03-12 220955|minecraft:overworld|5, -120, 6|central/forge/2": [
     "minecraft:smithing_table"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
   ],
   "The Diverse Grass|minecraft:overworld|179, 55, -206|central/ordnance/0": [
     "minecraft:arrow",
@@ -3049,6 +3458,16 @@
   ],
   "The Box of Sloth|minecraft:overworld|315, 48, -241|central/forge/2": [
     "minecraft:smithing_table"
+  ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
   ],
   "The Box of Sloth|minecraft:overworld|315, 48, -241|central/forge/0": [
     "survival_instinct:steellium"
@@ -3240,6 +3659,16 @@
   "The Homeland of Statues|minecraft:overworld|-88, 72, 116|central/forge/0": [
     "survival_instinct:steellium"
   ],
+  "7DTC Showcase 17-12 234216|minecraft:overworld|-1, -124, 3|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "Floor|minecraft:overworld|-467, 69, -519|central/blueprints/0": [],
   "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/utility/0": [
     "survival_instinct:adrenaline_syringe",
@@ -3289,6 +3718,12 @@
     "scguns:musket",
     "scguns:scrapper"
   ],
+  "7DTC Showcase 21-12 150041|minecraft:overworld|-1, -124, 3|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
+  ],
   "7DTC Showcase 26-11 223025|minecraft:overworld|25, -124, 4|central/weapons/0": [
     "divine_weaponry:stone_battleaxe",
     "divine_weaponry:stone_cutlass",
@@ -3326,6 +3761,11 @@
     "scguns:gun_barrel",
     "scguns:stone_gun_barrel",
     "scguns:wooden_stock"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
   ],
   "Oasis|minecraft:overworld|-62, 67, 43|central/weapons/0": [
     "divine_weaponry:stone_battleaxe",
@@ -3713,6 +4153,16 @@
     "survival_instinct:alcohol_wipes"
   ],
   "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/3": [],
+  "004|minecraft:overworld|278, 75, -40|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
+  ],
   "The Diverse Grass|minecraft:overworld|179, 55, -206|central/blueprints/2": [],
   "Moon|minecraft:overworld|272, 89, -251|central/utility/1": [
     "sa_combat:repair_kit_i",
@@ -3740,6 +4190,12 @@
     "scguns:compact_copper_round",
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/armor/0": [
+    "minecraft:iron_boots",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_helmet",
+    "minecraft:iron_leggings"
   ],
   "7DTC Showcase 08-12 224621|minecraft:overworld|-1, -124, 3|central/utility/1": [
     "sa_combat:repair_kit_i",
@@ -3800,6 +4256,24 @@
     "scguns:compact_copper_round",
     "scguns:powder_and_ball",
     "scguns:standard_copper_round"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "7DTC Showcase 21-12 130048|minecraft:overworld|-1, -124, 3|central/weapons/1": [
+    "scguns:musket",
+    "scguns:scrapper"
   ],
   "7DTC Showcase 10-12 192017|minecraft:overworld|-1, -124, 3|central/utility/2": [
     "create:andesite_alloy",
@@ -4286,11 +4760,25 @@
     "scguns:musket",
     "scguns:turnpike"
   ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/utility/0": [
+    "survival_instinct:adrenaline_syringe",
+    "survival_instinct:homemade_bandage",
+    "survival_instinct:morphine_syringe"
+  ],
   "7DTC Showcase 09-12 135434|minecraft:overworld|-1, -124, 3|central/utility/1": [
     "sa_combat:repair_kit_i",
     "seven_days_radio:7dtc_field_radio",
     "seven_days_traps:barbed_wire",
     "seven_days_traps:can_alarm",
+    "seven_days_traps:wire_trap",
+    "seven_days_workbenches:7dtc_small_backpack"
+  ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/utility/1": [
+    "sa_combat:repair_kit_i",
+    "sa_decor:barricade",
+    "sa_decor:big_barricade",
+    "seven_days_radio:7dtc_field_radio",
+    "seven_days_traps:barbed_wire",
     "seven_days_traps:wire_trap",
     "seven_days_workbenches:7dtc_small_backpack"
   ],
@@ -4362,6 +4850,16 @@
     "survival_instinct:adrenaline_syringe",
     "survival_instinct:homemade_bandage",
     "survival_instinct:morphine_syringe"
+  ],
+  "001|minecraft:overworld|56, 73, -43|central/forge/0": [
+    "minecraft:gunpowder",
+    "sa_core:battery",
+    "sa_core:copper_wire",
+    "sa_core:duct_tape",
+    "sa_core:fiber_fabric",
+    "seven_days_salvage:7dtc_filtered_plasma",
+    "seven_days_salvage:7dtc_mechanical_component",
+    "survival_instinct:alcohol_wipes"
   ],
   "7DTC Showcase 24-11 235242|minecraft:overworld|-5, -124, -2|WEAPONS/4": [],
   "7DTC Showcase 26-11 185741|minecraft:overworld|7, -124, -10|central/ordnance/0": [
@@ -4632,6 +5130,16 @@
   "Terrarium of Electrum|minecraft:overworld|149, 72, -121|central/forge/0": [
     "survival_instinct:steellium"
   ],
+  "003|minecraft:overworld|-286, 102, 494|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "Gritty Valley|minecraft:overworld|-366, 104, 602|central/utility/1": [
     "sa_combat:repair_kit_i",
     "seven_days_radio:7dtc_field_radio",
@@ -4690,6 +5198,16 @@
     "scguns:musket",
     "scguns:winnie"
   ],
+  "7DTC Showcase 18-12 184128|minecraft:overworld|-1, -124, 3|central/ordnance/0": [
+    "minecraft:arrow",
+    "quark:torch_arrow",
+    "sa_combat:improvised_bolt",
+    "sa_core:nails",
+    "scguns:air_canister",
+    "scguns:compact_copper_round",
+    "scguns:powder_and_ball",
+    "scguns:standard_copper_round"
+  ],
   "Corner|minecraft:overworld|23, 88, -11|central/forge/0": [
     "minecraft:gunpowder",
     "sa_core:battery",
@@ -4731,11 +5249,31 @@
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
   ],
+  "000|minecraft:overworld|144, 111, 69|central/weapons/2": [
+    "scguns:iron_bayonet"
+  ],
   "University|minecraft:overworld|110, 26, -89|central/weapons/2": [
     "scguns:iron_bayonet"
   ],
+  "000|minecraft:overworld|144, 111, 69|central/weapons/1": [
+    "scguns:musket"
+  ],
   "University|minecraft:overworld|110, 26, -89|central/weapons/1": [
     "scguns:musket"
+  ],
+  "000|minecraft:overworld|144, 111, 69|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
   ],
   "7DTC Showcase 10-12 221105|minecraft:overworld|-1, -124, 3|central/utility/0": [
     "survival_instinct:adrenaline_syringe",
@@ -5051,6 +5589,7 @@
     "divine_weaponry:stone_sickle",
     "divine_weaponry:stone_spear"
   ],
+  "000|minecraft:overworld|145, 111, 69|central/blueprints/0": [],
   "Den|minecraft:overworld|34, 101, 48|central/forge/0": [
     "minecraft:gunpowder",
     "sa_core:battery",
@@ -5102,6 +5641,24 @@
     "seven_days_salvage:7dtc_filtered_plasma",
     "seven_days_salvage:7dtc_mechanical_component",
     "survival_instinct:alcohol_wipes"
+  ],
+  "001|minecraft:overworld|56, 73, -43|central/weapons/0": [
+    "divine_weaponry:stone_battleaxe",
+    "divine_weaponry:stone_cutlass",
+    "divine_weaponry:stone_dagger",
+    "divine_weaponry:stone_glaive",
+    "divine_weaponry:stone_hammer",
+    "divine_weaponry:stone_katana",
+    "divine_weaponry:stone_longsword",
+    "divine_weaponry:stone_rapier",
+    "divine_weaponry:stone_scythe",
+    "divine_weaponry:stone_shuriken",
+    "divine_weaponry:stone_sickle",
+    "divine_weaponry:stone_spear"
+  ],
+  "001|minecraft:overworld|56, 73, -43|central/weapons/1": [
+    "scguns:flintlock_pistol",
+    "scguns:musket"
   ],
   "Creek|minecraft:overworld|-152, 68, 57|central/forge/0": [
     "survival_instinct:steellium"

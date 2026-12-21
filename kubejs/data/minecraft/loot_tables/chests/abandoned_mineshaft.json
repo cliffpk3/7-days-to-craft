@@ -421,7 +421,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "create:raw_zinc",
+          "name": "scguns:sulfur_chunk",
           "weight": 3,
           "functions": [
             {
@@ -521,11 +521,26 @@
         {
           "type": "minecraft:item",
           "name": "seven_days_workbenches:elite_mechanism",
-          "weight": 3
+          "weight": 13
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gunpowder",
+          "weight": 40,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 8
+              }
+            }
+          ]
         },
         {
           "type": "minecraft:empty",
-          "weight": 190
+          "weight": 140
         }
       ]
     },

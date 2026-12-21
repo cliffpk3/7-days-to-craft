@@ -1,0 +1,69 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_job_rare_ones"
+	group: "7D7C000000000002"
+	icon: "minecraft:zombie_head"
+	id: "7D7CD90000000000"
+	order_index: 109
+	quest_links: [ ]
+	quests: [
+		{
+			invisible: true
+			subtitle: "{7dtc:text key:7dtc.quest.job.hunt.summary}"
+			description: ["{7dtc:text key:7dtc.quest.job.hunt.description}"]
+			icon: "minecraft:zombie_head"
+			id: "7D7CD90100000001"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:job/rare_ones_accepted"
+				criterion: "completed"
+				id: "7D7CD90200000001"
+				title: "{7dtc.quest.job.hunt.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.job.rare_ones}"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7CD90100000001"]
+			hide_until_deps_complete: true
+			subtitle: "{7dtc:text key:7dtc.quest.job.hunt.summary}"
+			description: ["{7dtc:text key:7dtc.quest.job.hunt.description}"]
+			icon: "minecraft:zombie_head"
+			id: "7D7CD90100000002"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:job/rare_ones_ready"
+				criterion: "completed"
+				id: "7D7CD90200000002"
+				title: "{7dtc.quest.job.hunt.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.job.hunt.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7CD90100000002"]
+			hide_until_deps_complete: true
+			subtitle: "{7dtc:text key:7dtc.quest.job.back.summary}"
+			description: ["{7dtc:text key:7dtc.quest.job.back.description}"]
+			icon: "minecraft:emerald"
+			id: "7D7CD90100000003"
+			disable_toast: true
+			tasks: [{
+				advancement: "7dtc:job/rare_ones_paid"
+				criterion: "completed"
+				id: "7D7CD90200000003"
+				title: "{7dtc.quest.job.back.task}"
+				type: "advancement"
+			}]
+			title: "{7dtc.quest.job.back.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.job.rare_ones}"
+}

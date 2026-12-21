@@ -59,10 +59,10 @@
 					auto: "disabled"
 					command: "/7dtcradio atlas"
 					elevate_perms: true
-					icon: "map_atlases:atlas"
+					icon: "minecraft:filled_map"
 					id: "7D7C1A0000000303"
 					silent: true
-					title: "Atlas"
+					title: "Local Map"
 					type: "command"
 				}
 			]

@@ -417,13 +417,6 @@
     ],
     "utility/utilities": [
       {
-        "id": "7dtc_loose_field_radio",
-        "label_key": "gui.7dtc.family.field_equipment",
-        "items": [
-          "seven_days_radio:7dtc_field_radio"
-        ]
-      },
-      {
         "id": "7dtc_repair_kits",
         "label_key": "gui.7dtc.family.repair_kits",
         "items": [
@@ -458,7 +451,15 @@
         "items": [
           "sa_core:scrap_multitool",
           "sa_core:ashen_steel_multitool",
-          "grapplemod:grapplinghook"
+          "grapplemod:grapplinghook",
+          "sa_combat:flashlight"
+        ]
+      },
+      {
+        "id": "7dtc_loose_field_radio",
+        "label_key": "gui.7dtc.family.field_equipment",
+        "items": [
+          "seven_days_radio:7dtc_field_radio"
         ]
       }
     ],

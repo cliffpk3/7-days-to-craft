@@ -7,7 +7,7 @@ cureItems = ["survival_instinct:blood_syringe"]
 stopZeBleedingItems = ["scguns:enchanted_bandage", "survival_instinct:bandage", "survival_instinct:medkit_bag", "survival_instinct:survival_medkit"]
 #10/11/2026: player effects always show their icon, except effects from these mods (hidden on purpose).
 hiddenEffectIconNamespaces = ["xaerominimap", "xaeroworldmap"]
-#01/12/2026: injectors restore all health; the player stands still for traumaUseTicks while injecting. They lose every effect the item itself gives.
+#01/12/2026: injectors restore all health; injecting takes traumaUseTicks (20/12/2026: almost at once, moving or not). They lose every effect the item itself gives.
 traumaItems = ["survival_instinct:adrenaline_injector", "survival_instinct:morphine_injector"]
 #Range: 1 ~ 40
 traumaHeal = 12
@@ -17,7 +17,7 @@ adrenalineItems = ["survival_instinct:adrenaline_syringe"]
 #Range: 20 ~ 72000
 adrenalineTicks = 2400
 #Range: 1 ~ 1200
-traumaUseTicks = 200
+traumaUseTicks = 25
 #17/12/2026: share of the health that natural healing (food) can reach; bandages and medicine do the rest. 1 = vanilla.
 #Range: 0.0 ~ 1.0
 foodHealingCap = 0.6

@@ -1,0 +1,294 @@
+{
+ "_doc": "20/12/2026: tutoriais por situacao. when = quando comeca (e continua), done = o que conclui, steps = balao de cada momento (vale o ultimo cujo when bate). Condicoes: health<0.6, item:, hand:, hotbar:, tag:item#nbt, crouching, container (inventario ou bau aberto), effect:, near:bloco:raio, ally<0.7:raio, worn (mochila vestida), damaged>0.7, screen:Classe, used:, clicked:bloco, trashed (o mesmo item jogado na lixeira 2x, grupo @trashed), blocked:item (coleta bloqueada); ! nega; ids separados por |; @grupo. Textos no lang (chave e chave.tip para o tooltip). readingSeconds = so leitura, conclui sozinho. Lido ao entrar no mundo.",
+ "secondsBetween": 45,
+ "secondsOnScreen": 60,
+ "secondsToComeBack": 180,
+ "groups": {
+  "bandages": [
+   "survival_instinct:homemade_bandage",
+   "survival_instinct:bandage",
+   "scguns:enchanted_bandage"
+  ],
+  "injectors": [
+   "survival_instinct:adrenaline_injector",
+   "survival_instinct:morphine_injector"
+  ],
+  "bleeding": [
+   "survival_instinct:bandage",
+   "scguns:enchanted_bandage",
+   "survival_instinct:medkit_bag",
+   "survival_instinct:survival_medkit"
+  ],
+  "antibiotics": [
+   "survival_instinct:antibiotics"
+  ],
+  "kits": [
+   "sa_combat:repair_kit_i",
+   "sa_combat:repair_kit_ii",
+   "sa_combat:repair_kit_iii"
+  ]
+ },
+ "tutorials": [
+  {
+   "id": "bleeding",
+   "when": [
+    "effect:survival_instinct:bleeding",
+    "item:@bleeding"
+   ],
+   "done": [
+    "used:@bleeding"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.bleeding.1",
+     "anchor": {
+      "item": "@bleeding"
+     },
+     "when": []
+    },
+    {
+     "text": "7dtc.tutorial.bleeding.2",
+     "anchor": {
+      "item": "@bleeding"
+     },
+     "when": [
+      "hand:@bleeding"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "injector",
+   "when": [
+    "health<0.35",
+    "item:@injectors"
+   ],
+   "done": [
+    "used:@injectors"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.injector.1",
+     "anchor": {
+      "item": "@injectors"
+     },
+     "when": []
+    },
+    {
+     "text": "7dtc.tutorial.injector.2",
+     "anchor": {
+      "item": "@injectors"
+     },
+     "when": [
+      "hotbar:@injectors"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.injector.3",
+     "anchor": {
+      "item": "@injectors"
+     },
+     "when": [
+      "hand:@injectors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bandage",
+   "when": [
+    "health<0.6",
+    "item:@bandages"
+   ],
+   "done": [
+    "used:@bandages"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.bandage.1",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": []
+    },
+    {
+     "text": "7dtc.tutorial.bandage.2",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "hotbar:@bandages"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.bandage.3",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "hand:@bandages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ally",
+   "when": [
+    "ally<0.7:8",
+    "item:@bandages",
+    "!health<0.6"
+   ],
+   "done": [
+    "used:@bandages"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.ally.1",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": []
+    },
+    {
+     "text": "7dtc.tutorial.ally.2",
+     "anchor": {
+      "entity": "hurt_ally"
+     },
+     "when": [
+      "hand:@bandages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infection",
+   "when": [
+    "effect:hordes:infected",
+    "item:@antibiotics"
+   ],
+   "done": [
+    "used:@antibiotics"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.infection.1",
+     "anchor": {
+      "effect": "hordes:infected"
+     },
+     "when": []
+    },
+    {
+     "text": "7dtc.tutorial.infection.1",
+     "anchor": {
+      "item": "@antibiotics"
+     },
+     "when": [
+      "container"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.infection.2",
+     "anchor": {
+      "item": "@antibiotics"
+     },
+     "when": [
+      "hand:@antibiotics"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infected",
+   "when": [
+    "effect:hordes:infected",
+    "!item:@antibiotics"
+   ],
+   "done": [],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.infected.1",
+     "anchor": {
+      "effect": "hordes:infected"
+     },
+     "when": []
+    }
+   ],
+   "readingSeconds": 18
+  },
+  {
+   "id": "backpack",
+   "when": [
+    "item:quark:backpack",
+    "!worn"
+   ],
+   "done": [
+    "worn"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.backpack.1",
+     "anchor": {
+      "item": "quark:backpack"
+     },
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": "repair",
+   "when": [
+    "damaged>0.75",
+    "item:@kits"
+   ],
+   "done": [
+    "!damaged>0.75"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.repair.1",
+     "anchor": {
+      "item": "@kits"
+     },
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": "local_map",
+   "when": [
+    "tag:minecraft:filled_map#7dtcLocalMap"
+   ],
+   "done": [
+    "screen:SevenDtcLocalMapScreen"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.local_map.1",
+     "anchor": {
+      "item": "minecraft:filled_map"
+     },
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": "pickup_block",
+   "when": [
+    "trashed",
+    "item:@trashed"
+   ],
+   "done": [
+    "blocked:@trashed"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.pickup_block.1",
+     "anchor": {
+      "item": "@trashed"
+     },
+     "when": []
+    }
+   ]
+  }
+ ]
+}

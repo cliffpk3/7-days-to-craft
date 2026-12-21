@@ -1,58 +1,13 @@
 {
   "structures": [
     {
-      "id": "minecraft:ancient_city",
-      "displayName": "Ancient City",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:buried_treasure",
-      "displayName": "Buried Treasure",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:desert_pyramid",
-      "displayName": "Desert Pyramid",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:igloo",
-      "displayName": "Igloo",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:jungle_pyramid",
-      "displayName": "Jungle Pyramid",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:mansion",
-      "displayName": "Mansion",
-      "isVanilla": true
-    },
-    {
       "id": "minecraft:mineshaft",
       "displayName": "Mineshaft",
       "isVanilla": true
     },
     {
-      "id": "minecraft:mineshaft_mesa",
-      "displayName": "Mineshaft Mesa",
-      "isVanilla": true
-    },
-    {
       "id": "minecraft:monument",
       "displayName": "Monument",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:ocean_ruin_cold",
-      "displayName": "Ocean Ruin Cold",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:ocean_ruin_warm",
-      "displayName": "Ocean Ruin Warm",
       "isVanilla": true
     },
     {
@@ -66,28 +21,8 @@
       "isVanilla": true
     },
     {
-      "id": "minecraft:ruined_portal_desert",
-      "displayName": "Ruined Portal Desert",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:ruined_portal_jungle",
-      "displayName": "Ruined Portal Jungle",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:ruined_portal_mountain",
-      "displayName": "Ruined Portal Mountain",
-      "isVanilla": true
-    },
-    {
       "id": "minecraft:ruined_portal_ocean",
       "displayName": "Ruined Portal Ocean",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:ruined_portal_swamp",
-      "displayName": "Ruined Portal Swamp",
       "isVanilla": true
     },
     {
@@ -96,48 +31,13 @@
       "isVanilla": true
     },
     {
-      "id": "minecraft:shipwreck_beached",
-      "displayName": "Shipwreck Beached",
-      "isVanilla": true
-    },
-    {
       "id": "minecraft:stronghold",
       "displayName": "Stronghold",
       "isVanilla": true
     },
     {
-      "id": "minecraft:swamp_hut",
-      "displayName": "Swamp Hut",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:trail_ruins",
-      "displayName": "Trail Ruins",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:village_desert",
-      "displayName": "Village Desert",
-      "isVanilla": true
-    },
-    {
       "id": "minecraft:village_plains",
       "displayName": "Village Plains",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:village_savanna",
-      "displayName": "Village Savanna",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:village_snowy",
-      "displayName": "Village Snowy",
-      "isVanilla": true
-    },
-    {
-      "id": "minecraft:village_taiga",
-      "displayName": "Village Taiga",
       "isVanilla": true
     },
     {
@@ -148,11 +48,6 @@
     {
       "id": "abandoned_urban:city",
       "displayName": "City",
-      "isVanilla": false
-    },
-    {
-      "id": "abandoned_urban:fire_tower",
-      "displayName": "Fire Tower",
       "isVanilla": false
     },
     {
@@ -251,18 +146,8 @@
       "isVanilla": false
     },
     {
-      "id": "born_in_chaos_v1:dark_tower_forest",
-      "displayName": "Dark Tower Forest",
-      "isVanilla": false
-    },
-    {
       "id": "born_in_chaos_v1:dark_tower_plain",
       "displayName": "Dark Tower Plain",
-      "isVanilla": false
-    },
-    {
-      "id": "born_in_chaos_v1:dark_tower_taiga",
-      "displayName": "Dark Tower Taiga",
       "isVanilla": false
     },
     {
@@ -281,23 +166,8 @@
       "isVanilla": false
     },
     {
-      "id": "born_in_chaos_v1:grave_petasi",
-      "displayName": "Grave Petasi",
-      "isVanilla": false
-    },
-    {
       "id": "born_in_chaos_v1:infernal_pumpkin",
       "displayName": "Infernal Pumpkin",
-      "isVanilla": false
-    },
-    {
-      "id": "born_in_chaos_v1:mound_of_hounds",
-      "displayName": "Mound Of Hounds",
-      "isVanilla": false
-    },
-    {
-      "id": "born_in_chaos_v1:observation_tower_forest",
-      "displayName": "Observation Tower Forest",
       "isVanilla": false
     },
     {
@@ -331,11 +201,6 @@
       "isVanilla": false
     },
     {
-      "id": "modstructureabandoned:calledecsierto",
-      "displayName": "Calledecsierto",
-      "isVanilla": false
-    },
-    {
       "id": "modstructureabandoned:casa_1",
       "displayName": "Casa 1",
       "isVanilla": false
@@ -346,23 +211,8 @@
       "isVanilla": false
     },
     {
-      "id": "modstructureabandoned:casadesierto",
-      "displayName": "Casadesierto",
-      "isVanilla": false
-    },
-    {
       "id": "modstructureabandoned:container",
       "displayName": "Container",
-      "isVanilla": false
-    },
-    {
-      "id": "modstructureabandoned:gasolinera",
-      "displayName": "Gasolinera",
-      "isVanilla": false
-    },
-    {
-      "id": "modstructureabandoned:military",
-      "displayName": "Military",
       "isVanilla": false
     },
     {
@@ -456,26 +306,6 @@
       "isVanilla": false
     },
     {
-      "id": "roadweaver:wood_bridge_jinhehuan",
-      "displayName": "Wood Bridge Jinhehuan",
-      "isVanilla": false
-    },
-    {
-      "id": "roadweaver:wood_bridge_shensexiangmu",
-      "displayName": "Wood Bridge Shensexiangmu",
-      "isVanilla": false
-    },
-    {
-      "id": "roadweaver:wood_bridge_yinghuamu",
-      "displayName": "Wood Bridge Yinghuamu",
-      "isVanilla": false
-    },
-    {
-      "id": "roadweaver:wood_bridge_zhuzi",
-      "displayName": "Wood Bridge Zhuzi",
-      "isVanilla": false
-    },
-    {
       "id": "scguns:asgharian_citadel",
       "displayName": "Asgharian Citadel",
       "isVanilla": false
@@ -503,11 +333,6 @@
     {
       "id": "scguns:trench",
       "displayName": "Trench",
-      "isVanilla": false
-    },
-    {
-      "id": "survival_instinct:facility",
-      "displayName": "Facility",
       "isVanilla": false
     },
     {
@@ -581,11 +406,6 @@
       "isVanilla": false
     },
     {
-      "id": "zombie_extreme:light_house",
-      "displayName": "Light House",
-      "isVanilla": false
-    },
-    {
       "id": "zombie_extreme:modern_house_1",
       "displayName": "Modern House 1",
       "isVanilla": false
@@ -618,27 +438,10 @@
   ],
   "tags": [
     {
-      "tagId": "minecraft:cats_spawn_as_black",
-      "displayName": "#Cats Spawn As Black",
-      "structureIds": [
-        "minecraft:swamp_hut"
-      ]
-    },
-    {
-      "tagId": "minecraft:cats_spawn_in",
-      "displayName": "#Cats Spawn In",
-      "structureIds": [
-        "minecraft:swamp_hut"
-      ]
-    },
-    {
       "tagId": "minecraft:dolphin_located",
       "displayName": "#Dolphin Located",
       "structureIds": [
-        "minecraft:ocean_ruin_cold",
-        "minecraft:ocean_ruin_warm",
-        "minecraft:shipwreck",
-        "minecraft:shipwreck_beached"
+        "minecraft:shipwreck"
       ]
     },
     {
@@ -652,16 +455,7 @@
       "tagId": "minecraft:mineshaft",
       "displayName": "#Mineshaft",
       "structureIds": [
-        "minecraft:mineshaft",
-        "minecraft:mineshaft_mesa"
-      ]
-    },
-    {
-      "tagId": "minecraft:ocean_ruin",
-      "displayName": "#Ocean Ruin",
-      "structureIds": [
-        "minecraft:ocean_ruin_cold",
-        "minecraft:ocean_ruin_warm"
+        "minecraft:mineshaft"
       ]
     },
     {
@@ -672,70 +466,25 @@
       ]
     },
     {
-      "tagId": "minecraft:on_treasure_maps",
-      "displayName": "#On Treasure Maps",
-      "structureIds": [
-        "minecraft:buried_treasure"
-      ]
-    },
-    {
-      "tagId": "minecraft:on_woodland_explorer_maps",
-      "displayName": "#On Woodland Explorer Maps",
-      "structureIds": [
-        "minecraft:mansion"
-      ]
-    },
-    {
       "tagId": "minecraft:ruined_portal",
       "displayName": "#Ruined Portal",
       "structureIds": [
         "minecraft:ruined_portal",
-        "minecraft:ruined_portal_desert",
-        "minecraft:ruined_portal_jungle",
-        "minecraft:ruined_portal_mountain",
-        "minecraft:ruined_portal_ocean",
-        "minecraft:ruined_portal_swamp"
+        "minecraft:ruined_portal_ocean"
       ]
     },
     {
       "tagId": "minecraft:shipwreck",
       "displayName": "#Shipwreck",
       "structureIds": [
-        "minecraft:shipwreck",
-        "minecraft:shipwreck_beached"
+        "minecraft:shipwreck"
       ]
     },
     {
       "tagId": "minecraft:village",
       "displayName": "#Village",
       "structureIds": [
-        "minecraft:village_desert",
-        "minecraft:village_plains",
-        "minecraft:village_savanna",
-        "minecraft:village_snowy",
-        "minecraft:village_taiga"
-      ]
-    },
-    {
-      "tagId": "quark:acacia_chest_structures",
-      "displayName": "#Acacia Chest Structures",
-      "structureIds": [
-        "minecraft:village_savanna"
-      ]
-    },
-    {
-      "tagId": "quark:ancient_chest_structures",
-      "displayName": "#Ancient Chest Structures",
-      "structureIds": [
-        "minecraft:ancient_city"
-      ]
-    },
-    {
-      "tagId": "quark:birch_chest_structures",
-      "displayName": "#Birch Chest Structures",
-      "structureIds": [
-        "minecraft:desert_pyramid",
-        "minecraft:village_desert"
+        "minecraft:village_plains"
       ]
     },
     {
@@ -743,18 +492,13 @@
       "displayName": "#Crimson Chest Structures",
       "structureIds": [
         "minecraft:ruined_portal",
-        "minecraft:ruined_portal_desert",
-        "minecraft:ruined_portal_jungle",
-        "minecraft:ruined_portal_mountain",
-        "minecraft:ruined_portal_ocean",
-        "minecraft:ruined_portal_swamp"
+        "minecraft:ruined_portal_ocean"
       ]
     },
     {
       "tagId": "quark:dark_oak_chest_structures",
       "displayName": "#Dark Oak Chest Structures",
       "structureIds": [
-        "minecraft:mansion",
         "minecraft:pillager_outpost"
       ]
     },
@@ -763,13 +507,6 @@
       "displayName": "#Gingerbread Men Wander Through",
       "structureIds": [
         "alexscaves:gingerbread_town"
-      ]
-    },
-    {
-      "tagId": "quark:jungle_chest_structures",
-      "displayName": "#Jungle Chest Structures",
-      "structureIds": [
-        "minecraft:jungle_pyramid"
       ]
     },
     {
@@ -791,9 +528,7 @@
       "tagId": "quark:prismarine_chest_structures",
       "displayName": "#Prismarine Chest Structures",
       "structureIds": [
-        "minecraft:monument",
-        "minecraft:ocean_ruin_cold",
-        "minecraft:ocean_ruin_warm"
+        "minecraft:monument"
       ]
     },
     {
@@ -805,7 +540,6 @@
         "doomsday_structures:gas_station",
         "doomsday_structures:shops",
         "pmc_structures:camp",
-        "survival_instinct:facility",
         "survival_instinct:fire_staton",
         "survival_instinct:gas_station",
         "survival_instinct:hardware_store",
@@ -822,28 +556,14 @@
       "tagId": "seven_days_locks:settlements",
       "displayName": "#Settlements",
       "structureIds": [
-        "minecraft:village_desert",
-        "minecraft:village_plains",
-        "minecraft:village_savanna",
-        "minecraft:village_snowy",
-        "minecraft:village_taiga"
+        "minecraft:village_plains"
       ]
     },
     {
       "tagId": "alexsmobs:spawns_underminers",
       "displayName": "#Spawns Underminers",
       "structureIds": [
-        "minecraft:mineshaft",
-        "minecraft:mineshaft_mesa"
-      ]
-    },
-    {
-      "tagId": "quark:spruce_chest_structures",
-      "displayName": "#Spruce Chest Structures",
-      "structureIds": [
-        "minecraft:igloo",
-        "minecraft:village_snowy",
-        "minecraft:village_taiga"
+        "minecraft:mineshaft"
       ]
     }
   ]

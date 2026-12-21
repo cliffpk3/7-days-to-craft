@@ -1,0 +1,54 @@
+{
+  "_doc": "19/12/2026: baloes de dica. Chave = chave de traducao da mensagem que vira balao. anchor = effect | hud (health, food, noise) | item | block | entity; radius para block e entity; color = moldura; quest = id da etapa citada. seconds = tempo na tela (0 = ate fechar), geral ou de um balao; after = balao que este substitui. Vale ao entrar no mundo. Exemplo: /tellraw @s {\"translate\":\"7dtc.callout.example.block\",\"fallback\":\"Texto com [i:minecraft:chest]\"}",
+  "seconds": 20,
+  "callouts": {
+    "seven_days_core.interference.hint": {
+      "anchor": {
+        "effect": "seven_days_core:interference"
+      },
+      "quest": "7D7C900000000011"
+    },
+    "message.seven_days_medicine.food_cap": {
+      "anchor": {
+        "hud": "health"
+      }
+    },
+    "7dtc.callout.example.block": {
+      "anchor": {
+        "block": "minecraft:chest"
+      },
+      "radius": 10
+    },
+    "7dtc.callout.example.item": {
+      "anchor": {
+        "item": "minecraft:compass"
+      }
+    },
+    "7dtc.callout.night.start": {
+      "anchor": {
+        "hud": "noise"
+      },
+      "seconds": 60
+    },
+    "7dtc.callout.night.end": {
+      "anchor": {
+        "hud": "noise"
+      },
+      "seconds": 15,
+      "after": "7dtc.callout.night.start"
+    },
+    "7dtc.callout.night.shot": {
+      "anchor": {
+        "hud": "noise"
+      },
+      "seconds": 30
+    },
+    "7dtc.callout.lookout": {
+      "anchor": {
+        "block": "seven_days_radio:7dtc_lookout_spyglass"
+      },
+      "radius": 10,
+      "seconds": 30
+    }
+  }
+}

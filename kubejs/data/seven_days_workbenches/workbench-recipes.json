@@ -7824,6 +7824,27 @@
           "count": 1
         }
       ]
+    },
+    {
+      "bench": "utility_potion",
+      "level": 2,
+      "output": "sa_combat:flashlight",
+      "count": 1,
+      "materials": [
+        {
+          "item": "survival_instinct:electronic_scrap",
+          "count": 2
+        },
+        {
+          "item": "sa_core:battery",
+          "count": 1
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1
+        }
+      ],
+      "note": "19/12/2026 (user): pocket flashlight, worn in its own slot."
     }
   ]
 }

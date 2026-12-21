@@ -14,8 +14,8 @@
 			icon: "seven_days_darkzone:7dtc_cracked_bedrock"
 			id: "7D7C710000000001"
 			disable_toast: true
-			invisible: true
-			invisible_until_tasks: 1
+			hide_until_deps_complete: true
+			dependencies: ["7D7CA51000000004"]
 			rewards: [{
 				auto: "enabled"
 				count: 2

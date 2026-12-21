@@ -1,0 +1,253 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7dtc_main_contracts"
+	group: "7D7C000000000001"
+	icon: {
+		Count: 1b
+		id: "seven_days_contracts:7dtc_proof"
+		tag: {
+			"7dtcProof": "sour_stomach"
+		}
+	}
+	id: "7D7CC00000000000"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CA41000000003", "7D7C900000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.sour_stomach.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.sour_stomach.1.description.1}", "", "{7dtc:text key:7dtc.quest.sour_stomach.1.lore}"]
+			icon: "minecraft:slime_ball"
+			id: "7D7CC01000000001"
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CC02000000001"
+					advancement: "7dtc:contracts/sour_stomach_proof"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.sour_stomach.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.sour_stomach.1.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CC01000000001"]
+			subtitle: "{7dtc:text key:7dtc.quest.sour_stomach.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.sour_stomach.2.description.1}"]
+			icon: {
+				Count: 1b
+				id: "seven_days_contracts:7dtc_proof"
+				tag: {
+					"7dtcProof": "sour_stomach"
+				}
+			}
+			id: "7D7CC01000000002"
+			disable_toast: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 1
+					id: "7D7CC03000000002"
+					item: {
+						Count: 1b
+						id: "seven_days_workbenches:rare_supply_bundle"
+						tag: {
+							BundleName: "Weapon Contract Bundle"
+							BundleTable: "seven_days_workbenches:bundles/contract_weapon"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CC02000000002"
+					advancement: "7dtc:contracts/sour_stomach_done"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.sour_stomach.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.sour_stomach.2.title}"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CC01000000002"]
+			subtitle: "{7dtc:text key:7dtc.quest.short_fuse.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.short_fuse.0.description.1}"]
+			icon: "seven_days_radio:7dtc_field_radio"
+			id: "7D7CC01000000010"
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CC02000000010"
+					advancement: "7dtc:contracts/short_fuse_open"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.short_fuse.0.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.short_fuse.0.title}"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CC01000000010"]
+			subtitle: "{7dtc:text key:7dtc.quest.short_fuse.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.short_fuse.1.description.1}", "", "{7dtc:text key:7dtc.quest.short_fuse.1.lore}"]
+			icon: "minecraft:tnt"
+			id: "7D7CC01000000011"
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CC02000000011"
+					advancement: "7dtc:contracts/short_fuse_proof"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.short_fuse.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.short_fuse.1.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CC01000000011"]
+			subtitle: "{7dtc:text key:7dtc.quest.short_fuse.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.short_fuse.2.description.1}"]
+			icon: {
+				Count: 1b
+				id: "seven_days_contracts:7dtc_proof"
+				tag: {
+					"7dtcProof": "short_fuse"
+				}
+			}
+			id: "7D7CC01000000012"
+			disable_toast: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 1
+					id: "7D7CC03000000012"
+					item: {
+						Count: 1b
+						id: "seven_days_workbenches:rare_supply_bundle"
+						tag: {
+							BundleName: "Explosive Contract Bundle"
+							BundleTable: "seven_days_workbenches:bundles/contract_explosive"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CC02000000012"
+					advancement: "7dtc:contracts/short_fuse_done"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.short_fuse.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.short_fuse.2.title}"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CC01000000012"]
+			subtitle: "{7dtc:text key:7dtc.quest.quiet_please.0.summary}"
+			description: ["{7dtc:text key:7dtc.quest.quiet_please.0.description.1}"]
+			icon: "seven_days_radio:7dtc_field_radio"
+			id: "7D7CC01000000020"
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CC02000000020"
+					advancement: "7dtc:contracts/quiet_please_open"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.quiet_please.0.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.quiet_please.0.title}"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_complete: true
+			dependencies: ["7D7CC01000000020"]
+			subtitle: "{7dtc:text key:7dtc.quest.quiet_please.1.summary}"
+			description: ["{7dtc:text key:7dtc.quest.quiet_please.1.description.1}", "", "{7dtc:text key:7dtc.quest.quiet_please.1.lore}"]
+			icon: "minecraft:bell"
+			id: "7D7CC01000000021"
+			disable_toast: true
+			tasks: [
+				{
+					id: "7D7CC02000000021"
+					advancement: "7dtc:contracts/quiet_please_proof"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.quiet_please.1.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.quiet_please.1.title}"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			hide_until_deps_visible: true
+			dependencies: ["7D7CC01000000021"]
+			subtitle: "{7dtc:text key:7dtc.quest.quiet_please.2.summary}"
+			description: ["{7dtc:text key:7dtc.quest.quiet_please.2.description.1}"]
+			icon: {
+				Count: 1b
+				id: "seven_days_contracts:7dtc_proof"
+				tag: {
+					"7dtcProof": "quiet_please"
+				}
+			}
+			id: "7D7CC01000000022"
+			disable_toast: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 1
+					id: "7D7CC03000000022"
+					item: {
+						Count: 1b
+						id: "seven_days_workbenches:rare_supply_bundle"
+						tag: {
+							BundleName: "Gear Contract Bundle"
+							BundleTable: "seven_days_workbenches:bundles/contract_gear"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D7CC02000000022"
+					advancement: "7dtc:contracts/quiet_please_done"
+					criterion: "completed"
+					type: "advancement"
+					title: "{7dtc.quest.quiet_please.2.task_title.1}"
+				}
+			]
+			title: "{7dtc.quest.quiet_please.2.title}"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	title: "{7dtc.chapter.main_contracts}"
+}

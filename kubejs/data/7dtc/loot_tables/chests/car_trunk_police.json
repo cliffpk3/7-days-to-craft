@@ -78,6 +78,11 @@
           "type": "minecraft:item",
           "name": "sa_combat:police_baton",
           "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:flashlight",
+          "weight": 2
         }
       ]
     },
