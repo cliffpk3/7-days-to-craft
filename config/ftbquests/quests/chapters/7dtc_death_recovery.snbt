@@ -42,7 +42,6 @@
 			disable_toast: true
 			rewards: [{
 					count: 1
-					auto: "enabled"
 					id: "7D7C2A0000000002"
 					item: {
 						Count: 1b

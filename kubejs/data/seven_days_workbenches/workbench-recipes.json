@@ -2299,7 +2299,7 @@
       "materials": [
         {
           "item": "minecraft:gunpowder",
-          "count": 2
+          "count": 4
         },
         {
           "item": "sa_core:metal_scrap",
@@ -2319,7 +2319,7 @@
         },
         {
           "item": "minecraft:gunpowder",
-          "count": 2
+          "count": 4
         },
         {
           "item": "sa_core:metal_scrap",
@@ -2339,7 +2339,7 @@
         },
         {
           "item": "minecraft:gunpowder",
-          "count": 2
+          "count": 4
         },
         {
           "item": "sa_core:metal_scrap",

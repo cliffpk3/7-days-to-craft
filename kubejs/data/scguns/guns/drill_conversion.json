@@ -48,7 +48,7 @@
     "projectileAmount": 18,
     "knockbackStrength": 0.65,
     "advantage": "scguns:none",
-    "damage": 23.5,
+    "damage": 31.5,
     "damageFalloffStart": 8.0,
     "damageFalloffEnd": 20.0,
     "damageFalloffMinMultiplier": 0.4,

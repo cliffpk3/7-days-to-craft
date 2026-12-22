@@ -45,7 +45,7 @@
     "criticalChance": 0.15,
     "knockbackStrength": 0.5,
     "advantage": "scguns:fire",
-    "damage": 21.0,
+    "damage": 25.0,
     "damageFalloffStart": 23.0,
     "damageFalloffEnd": 46.0,
     "damageFalloffMinMultiplier": 0.6,

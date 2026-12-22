@@ -46,7 +46,7 @@
     "damageFalloffStart": 40.0,
     "damageFalloffEnd": 100.0,
     "damageFalloffMinMultiplier": 0.9,
-    "damage": 21.0,
+    "damage": 24.5,
     "armorPen": 7.0,
     "ejectsCasing": true,
     "item": "scguns:energy_cell",

@@ -50,7 +50,7 @@
     "damageFalloffStart": 26.0,
     "damageFalloffEnd": 55.0,
     "damageFalloffMinMultiplier": 0.75,
-    "damage": 13.0,
+    "damage": 16.0,
     "ejectsCasing": true,
     "gravity": false,
     "item": "scguns:energy_cell",

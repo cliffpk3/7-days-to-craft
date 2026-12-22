@@ -10,7 +10,7 @@
 	quests: [
 		{
 			hide_until_deps_complete: true
-			dependencies: ["7D7CA41000000010"]
+			dependencies: ["7D7CA11000000002"]
 			subtitle: "{7dtc:text key:7dtc.quest.main_caves.1.summary}"
 			description: ["{7dtc:text key:7dtc.quest.main_caves.1.description.1}", "", "{7dtc:text key:7dtc.quest.main_caves.1.lore}"]
 			icon: "minecraft:gunpowder"
@@ -77,7 +77,6 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
 					count: 1
 					id: "7D7CB03000000003"
 					item: "seven_days_workbenches:basic_supply_bundle"

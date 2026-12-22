@@ -29,5 +29,8 @@
     "7dtc_horde_boss",
     "7dtc_elite",
     "7dtc_boss"
-  ]
+  ],
+  "backGrab": true,
+  "backChance": 1.0,
+  "backAngle": 140.0
 }

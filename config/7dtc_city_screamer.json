@@ -1,0 +1,12 @@
+{
+  "_doc": "Screamer da cidade (21/12/2026): tiros sem silenciador na cidade. Conta segundos com tiro (rajada = 1), somando os jogadores a ate areaRadius blocos, na janela windowSeconds. warnSeconds = aviso (grito distante); depois do aviso, mais callSeconds = o Screamer vem, de minDistance a maxDistance blocos, fora da vista. calmSeconds sem tiro apaga o aviso; cooldownSeconds ate o proximo. Nunca no primeiro dia, na horda ou com outro Screamer perto. Recarrega com /reload.",
+  "enabled": true,
+  "warnSeconds": 6,
+  "callSeconds": 5,
+  "windowSeconds": 30,
+  "calmSeconds": 45,
+  "cooldownSeconds": 600,
+  "areaRadius": 64,
+  "minDistance": 20,
+  "maxDistance": 32
+}

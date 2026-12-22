@@ -1,18 +1,12 @@
 
-#Health drain while a survivor has no placed Core. One health point per interval.
-[survival]
-	#Core in the owner's inventory
-	#Range: 5 ~ 3600
-	carriedDrainSeconds = 90
-	#Core destroyed, dropped or otherwise absent
-	#Range: 5 ~ 3600
-	missingDrainSeconds = 5
-
 #Interference (29/11/2026): before the Field Radio is crafted (end of Getting Started), half a heart per interval, never lethal.
 [interference]
 	#Seconds between pulses; 0 disables
 	#Range: 0 ~ 3600
 	pulseSeconds = 60
+	#22/12/2026: health points per pulse after the radio was placed once and is carried, lost or destroyed (2 = one heart)
+	#Range: 0.0 ~ 20.0
+	lostRadioDamage = 2.0
 
 #Groups (30/11/2026, temporary until several groups per world): in a world hosted from a game client (LAN/
 #e4mc), everyone counts as the host's group for the radio, the Core and the Interference. Quests stay per player.

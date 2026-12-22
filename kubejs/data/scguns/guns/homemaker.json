@@ -49,7 +49,7 @@
     "playerKnockBackStrength": 0.35,
     "knockbackStrength": 0.6,
     "advantage": "scguns:bot",
-    "damage": 17.5,
+    "damage": 22.0,
     "damageFalloffStart": 9.0,
     "damageFalloffEnd": 24.0,
     "damageFalloffMinMultiplier": 0.4,

@@ -17,7 +17,7 @@ adrenalineItems = ["survival_instinct:adrenaline_syringe"]
 #Range: 20 ~ 72000
 adrenalineTicks = 2400
 #Range: 1 ~ 1200
-traumaUseTicks = 25
+traumaUseTicks = 8
 #17/12/2026: share of the health that natural healing (food) can reach; bandages and medicine do the rest. 1 = vanilla.
 #Range: 0.0 ~ 1.0
 foodHealingCap = 0.6

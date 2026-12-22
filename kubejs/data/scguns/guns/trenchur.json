@@ -42,7 +42,7 @@
     "criticalChance": 0.2,
     "spread": 3.6,
     "advantage": "scguns:none",
-    "damage": 9.5,
+    "damage": 10.5,
     "damageFalloffStart": 14.0,
     "damageFalloffEnd": 36.0,
     "damageFalloffMinMultiplier": 0.45,

@@ -47,7 +47,7 @@
     "damageFalloffEnd": 20.0,
     "damageFalloffMinMultiplier": 0.4,
     "advantage": "scguns:fire",
-    "damage": 17.5,
+    "damage": 21.5,
     "item": "scguns:powder_and_ball",
     "life": 38,
     "size": 0.05,

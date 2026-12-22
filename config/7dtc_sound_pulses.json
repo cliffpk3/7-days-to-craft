@@ -1,6 +1,6 @@
 {
   "pulses": "all",
-  "radioVolume": 100,
+  "radioVolume": 10,
   "tone": "invert",
   "dangerColourOnly": false,
   "oneRingWhenWeak": true,

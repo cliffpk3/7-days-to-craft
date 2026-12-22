@@ -1,10 +1,9 @@
 {
-  "_doc": "Roleta ao abrir bundle: tables = tabelas de loot que giram (* = todas, 21/12/2026); seconds = giro; againSeconds = giro de outro bundle aberto em ate 20 s; cells = itens na fita.",
+  "_doc": "Roleta ao abrir bundle: tables = tabelas de loot que giram (* = todas, 21/12/2026); seconds = giro, sempre o mesmo (22/12/2026); cells = itens na fita.",
   "enabled": true,
   "tables": [
     "*"
   ],
   "seconds": 3.4,
-  "againSeconds": 1.7,
   "cells": 32
 }

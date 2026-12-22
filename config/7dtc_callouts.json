@@ -1,5 +1,5 @@
 {
-  "_doc": "19/12/2026: baloes de dica. Chave = chave de traducao da mensagem que vira balao. anchor = effect | hud (health, food, noise) | item | block | entity; radius para block e entity; color = moldura; quest = id da etapa citada. seconds = tempo na tela (0 = ate fechar), geral ou de um balao; after = balao que este substitui. Vale ao entrar no mundo. Exemplo: /tellraw @s {\"translate\":\"7dtc.callout.example.block\",\"fallback\":\"Texto com [i:minecraft:chest]\"}",
+  "_doc": "19/12/2026: baloes de dica. Chave = chave de traducao da mensagem que vira balao. anchor = effect | hud (health, food, noise) | item | block | entity; radius para block e entity; color = moldura; quest = id da etapa citada. seconds = tempo na tela (0 = ate fechar), geral ou de um balao; after = balao que este substitui. Vale ao entrar no mundo. Exemplo: /tellraw @s {\"translate\":\"7dtc.callout.example.block\",\"fallback\":\"Texto com [i:minecraft:chest]\"} 21/12/2026: lesson = aula do 7dtc_tutorials.json que toma o lugar do balao quando as condicoes dela valem.",
   "seconds": 20,
   "callouts": {
     "seven_days_core.interference.hint": {
@@ -11,7 +11,8 @@
     "message.seven_days_medicine.food_cap": {
       "anchor": {
         "hud": "health"
-      }
+      },
+      "lesson": "food_cap"
     },
     "7dtc.callout.example.block": {
       "anchor": {

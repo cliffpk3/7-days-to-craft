@@ -321,6 +321,26 @@
    "badge": "fast"
   },
   {
+   "id": "headhunter",
+   "branch": "combat",
+   "rarity": "uncommon",
+   "icon": "scguns:musket",
+   "kind": "value",
+   "amount": 0.25,
+   "mark": "ranged",
+   "badge": "aim"
+  },
+  {
+   "id": "cleanshot",
+   "branch": "combat",
+   "rarity": "rare",
+   "icon": "scguns:powder_and_ball",
+   "kind": "value",
+   "amount": 0.5,
+   "mark": "ranged",
+   "badge": "more"
+  },
+  {
    "id": "pointblank",
    "branch": "combat",
    "rarity": "common",
@@ -704,7 +724,7 @@
    "icon": "minecraft:gunpowder",
    "kind": "item",
    "item": "minecraft:gunpowder",
-   "count": 16,
+   "count": 8,
    "when": "armed"
   },
   {
@@ -714,7 +734,7 @@
    "icon": "scguns:standard_copper_round",
    "kind": "item",
    "item": "scguns:standard_copper_round",
-   "count": 32,
+   "count": 16,
    "when": "gun"
   },
   {

@@ -52,7 +52,7 @@
     "damageFalloffMinMultiplier": 0.3,
     "knockbackStrength": 0.8,
     "advantage": "scguns:none",
-    "damage": 17.5,
+    "damage": 23.5,
     "ejectsCasing": false,
     "gravity": false,
     "item": "scguns:powder_and_ball",

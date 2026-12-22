@@ -16,7 +16,7 @@
   {
    "item": "alexscaves:dark_tatters",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 5
    }
   },
   {
@@ -166,7 +166,7 @@
   {
    "item": "alexscaves:radiant_essence",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
@@ -192,7 +192,7 @@
   {
    "item": "alexscaves:sugar_staff",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2,
+    "seven_days_salvage:7dtc_chemical": 6,
     "minecraft:stick": 1
    }
   },
@@ -497,13 +497,13 @@
   {
    "item": "alexsmobs:void_worm_eye",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "alexsmobs:void_worm_mandible",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
@@ -528,8 +528,8 @@
   {
    "item": "artifacts:aqua_dashers",
    "outputs": {
-    "survival_instinct:cloth": 1,
-    "fracturepoint:polymer_compound": 1
+    "survival_instinct:cloth": 2,
+    "fracturepoint:polymer_compound": 2
    }
   },
   {
@@ -542,8 +542,8 @@
   {
    "item": "artifacts:charm_of_sinking",
    "outputs": {
-    "sa_core:metal_scrap": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "sa_core:metal_scrap": 2,
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
@@ -588,26 +588,26 @@
   {
    "item": "artifacts:feral_claws",
    "outputs": {
-    "sa_core:metal_scrap": 2
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "artifacts:fire_gauntlet",
    "outputs": {
-    "sa_core:metal_scrap": 1,
-    "survival_instinct:cloth": 1
+    "sa_core:metal_scrap": 3,
+    "survival_instinct:cloth": 2
    }
   },
   {
    "item": "artifacts:flame_pendant",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "artifacts:flippers",
    "outputs": {
-    "fracturepoint:polymer_compound": 2
+    "fracturepoint:polymer_compound": 4
    }
   },
   {
@@ -619,7 +619,7 @@
   {
    "item": "artifacts:helium_flamingo",
    "outputs": {
-    "fracturepoint:polymer_compound": 1
+    "fracturepoint:polymer_compound": 5
    }
   },
   {
@@ -631,27 +631,27 @@
   {
    "item": "artifacts:lucky_scarf",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 5
    }
   },
   {
    "item": "artifacts:night_vision_goggles",
    "outputs": {
-    "sa_core:metal_scrap": 1,
-    "fracturepoint:polymer_compound": 1
+    "sa_core:metal_scrap": 3,
+    "fracturepoint:polymer_compound": 2
    }
   },
   {
    "item": "artifacts:novelty_drinking_hat",
    "outputs": {
-    "fracturepoint:polymer_compound": 1,
-    "sa_core:metal_scrap": 1
+    "fracturepoint:polymer_compound": 2,
+    "sa_core:metal_scrap": 2
    }
   },
   {
    "item": "artifacts:obsidian_skull",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1,
+    "seven_days_salvage:7dtc_chemical": 4,
     "minecraft:cobblestone": 1
    }
   },
@@ -664,22 +664,22 @@
   {
    "item": "artifacts:panic_necklace",
    "outputs": {
-    "sa_core:metal_scrap": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "sa_core:metal_scrap": 2,
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
    "item": "artifacts:pickaxe_heater",
    "outputs": {
-    "sa_core:metal_scrap": 1,
-    "survival_instinct:cloth": 1
+    "sa_core:metal_scrap": 3,
+    "survival_instinct:cloth": 2
    }
   },
   {
    "item": "artifacts:plastic_drinking_hat",
    "outputs": {
-    "fracturepoint:polymer_compound": 1,
-    "sa_core:metal_scrap": 1
+    "fracturepoint:polymer_compound": 2,
+    "sa_core:metal_scrap": 2
    }
   },
   {
@@ -698,14 +698,14 @@
   {
    "item": "artifacts:rooted_boots",
    "outputs": {
-    "survival_instinct:cloth": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "survival_instinct:cloth": 2,
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
    "item": "artifacts:running_shoes",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 5
    }
   },
   {
@@ -718,13 +718,13 @@
   {
    "item": "artifacts:shock_pendant",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "artifacts:snorkel",
    "outputs": {
-    "fracturepoint:polymer_compound": 1,
+    "fracturepoint:polymer_compound": 4,
     "minecraft:glass_pane": 1
    }
   },
@@ -737,7 +737,7 @@
   {
    "item": "artifacts:steadfast_spikes",
    "outputs": {
-    "sa_core:metal_scrap": 2
+    "sa_core:metal_scrap": 5
    }
   },
   {
@@ -749,14 +749,14 @@
   {
    "item": "artifacts:thorn_pendant",
    "outputs": {
-    "sa_core:metal_scrap": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "sa_core:metal_scrap": 2,
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
    "item": "artifacts:umbrella",
    "outputs": {
-    "survival_instinct:cloth": 1,
+    "survival_instinct:cloth": 4,
     "minecraft:stick": 1
    }
   },
@@ -788,37 +788,37 @@
   {
    "item": "born_in_chaos_v1:charmof_endurance",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "born_in_chaos_v1:charmof_fury",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "born_in_chaos_v1:charmof_power",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "born_in_chaos_v1:charmof_resistance",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "born_in_chaos_v1:charmof_stealth",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "born_in_chaos_v1:damned_demomans_hat_helmet",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 4
    }
   },
   {
@@ -830,7 +830,7 @@
   {
    "item": "born_in_chaos_v1:dark_rod",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 4
    }
   },
   {
@@ -848,7 +848,7 @@
   {
    "item": "born_in_chaos_v1:fangofthe_hound_leader",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
@@ -893,13 +893,13 @@
   {
    "item": "born_in_chaos_v1:lifestealer_bone",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "born_in_chaos_v1:lord_pumpkinheads_hat_helmet",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 4
    }
   },
   {
@@ -912,7 +912,7 @@
   {
    "item": "born_in_chaos_v1:missionary_hat_helmet",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 4
    }
   },
   {
@@ -937,39 +937,39 @@
   {
    "item": "born_in_chaos_v1:nightmare_stalker_skull",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "born_in_chaos_v1:pumpkin_pistol",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1,
+    "seven_days_salvage:7dtc_chemical": 4,
     "minecraft:stick": 1
    }
   },
   {
    "item": "born_in_chaos_v1:pumpkin_staff",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1,
+    "seven_days_salvage:7dtc_chemical": 4,
     "minecraft:stick": 1
    }
   },
   {
    "item": "born_in_chaos_v1:sea_terror_eye",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "born_in_chaos_v1:sea_terror_stomach",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "born_in_chaos_v1:seedof_chaos",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
@@ -1001,8 +1001,8 @@
   {
    "item": "born_in_chaos_v1:soulbane",
    "outputs": {
-    "sa_core:metal_scrap": 2,
-    "seven_days_salvage:7dtc_chemical": 1
+    "sa_core:metal_scrap": 3,
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
@@ -1014,7 +1014,7 @@
   {
    "item": "born_in_chaos_v1:spiritual_guide_sombrero_helmet",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 4
    }
   },
   {
@@ -1032,7 +1032,7 @@
   {
    "item": "born_in_chaos_v1:wood_splitter_axe",
    "outputs": {
-    "sa_core:metal_scrap": 1,
+    "sa_core:metal_scrap": 4,
     "minecraft:stick": 1
    }
   },
@@ -1045,14 +1045,14 @@
   {
    "item": "celestial_artifacts:demon_heart",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "celestial_artifacts:fang_necklace",
    "outputs": {
     "minecraft:string": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 4
    }
   },
   {
@@ -1065,8 +1065,8 @@
   {
    "item": "celestial_artifacts:leech_scabbard",
    "outputs": {
-    "survival_instinct:cloth": 1,
-    "sa_core:metal_scrap": 1
+    "survival_instinct:cloth": 3,
+    "sa_core:metal_scrap": 2
    }
   },
   {
@@ -1080,7 +1080,7 @@
    "item": "celestial_artifacts:red_heart_necklace",
    "outputs": {
     "minecraft:string": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 3
    }
   },
   {
@@ -1092,40 +1092,40 @@
   {
    "item": "celestial_artifacts:sands_talisman",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
    "item": "celestial_artifacts:spirit_arrow_bag",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 5
    }
   },
   {
    "item": "celestial_artifacts:spirit_bracelet",
    "outputs": {
     "minecraft:string": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 3
    }
   },
   {
    "item": "celestial_artifacts:spirit_crown",
    "outputs": {
     "minecraft:gold_ingot": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
    "item": "celestial_artifacts:spirit_necklace",
    "outputs": {
     "minecraft:string": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 3
    }
   },
   {
    "item": "celestial_artifacts:thunder_ring",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
@@ -1137,7 +1137,7 @@
   {
    "item": "celestial_artifacts:unowned_pendant",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 5
    }
   },
   {
@@ -1684,7 +1684,7 @@
   {
    "item": "minecraft:nautilus_shell",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
@@ -1781,7 +1781,7 @@
    "item": "minecraft:totem_of_undying",
    "outputs": {
     "minecraft:gold_ingot": 1,
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 3
    }
   },
   {
@@ -1848,45 +1848,45 @@
   {
    "item": "mutantmonsters:mutant_skeleton_limb",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "mutantmonsters:mutant_skeleton_pelvis",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "mutantmonsters:mutant_skeleton_rib",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "mutantmonsters:mutant_skeleton_shoulder_pad",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "mutantmonsters:mutant_skeleton_skull",
    "outputs": {
-    "seven_days_salvage:7dtc_chemical": 2
+    "seven_days_salvage:7dtc_chemical": 5
    }
   },
   {
    "item": "nameless_trinkets:lucky_rock",
    "outputs": {
     "minecraft:quartz": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 3
    }
   },
   {
    "item": "nameless_trinkets:miners_soul",
    "outputs": {
     "minecraft:quartz": 1,
-    "seven_days_salvage:7dtc_chemical": 1
+    "seven_days_salvage:7dtc_chemical": 2
    }
   },
   {
@@ -1904,7 +1904,7 @@
   {
    "item": "quark:forgotten_hat",
    "outputs": {
-    "survival_instinct:cloth": 2
+    "survival_instinct:cloth": 5
    }
   },
   {
@@ -1964,7 +1964,7 @@
   {
    "item": "scguns:iron_mask",
    "outputs": {
-    "sa_core:metal_scrap": 1
+    "sa_core:metal_scrap": 4
    }
   },
   {
@@ -2362,5 +2362,6 @@
     "minecraft:stick": 1
    }
   }
- ]
+ ],
+ "_comment_20261222": "22/12/2026 (user): found items give at least 4 (uncommon), 5 (rare), 6 (epic) or 8 (legendary) common materials. Generated by tmp/salv_1222.py."
 }

@@ -1,0 +1,6 @@
+{
+  "_nota": "Workbench: distancia (blocos) ate onde ela conta e gasta itens de baus e containers. 0 desliga; maximo 16. include: blocos extras que valem como bau. exclude: blocos ou mods inteiros que nunca valem.",
+  "radius": 8,
+  "include": ["quark:crate"],
+  "exclude": ["seven_days_corpses"]
+}

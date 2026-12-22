@@ -51,7 +51,6 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
 					count: 1
 					id: "7D7CC03000000002"
 					item: {
@@ -136,7 +135,6 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
 					count: 1
 					id: "7D7CC03000000012"
 					item: {
@@ -221,7 +219,6 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
 					count: 1
 					id: "7D7CC03000000022"
 					item: {

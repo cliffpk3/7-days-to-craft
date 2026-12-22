@@ -79,7 +79,6 @@
 			id: "7D7C710000000090"
 			disable_toast: true
 			rewards: [{
-				auto: "enabled"
 				count: 2
 				id: "7D7C7A0000000090"
 				item: "seven_days_darkzone:7dtc_phosphor_flare"

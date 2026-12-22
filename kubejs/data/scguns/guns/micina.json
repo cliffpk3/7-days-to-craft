@@ -44,7 +44,7 @@
     "spread": 5.5,
     "criticalChance": 0.05,
     "advantage": "scguns:undead",
-    "damage": 15.5,
+    "damage": 16.0,
     "damageFalloffStart": 18.0,
     "damageFalloffEnd": 40.0,
     "damageFalloffMinMultiplier": 0.6,

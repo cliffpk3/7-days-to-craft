@@ -143,11 +143,11 @@
       "materials": [
         {
           "item": "sa_core:metal_scrap",
-          "count": 2
+          "count": 4
         },
         {
           "item": "sa_core:screws",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -158,7 +158,7 @@
       "materials": [
         {
           "item": "survival_instinct:electronic_scrap",
-          "count": 2
+          "count": 3
         },
         {
           "item": "seven_days_salvage:7dtc_chemical",
@@ -166,7 +166,7 @@
         },
         {
           "item": "sa_core:metal_scrap",
-          "count": 1
+          "count": 2
         }
       ]
     },

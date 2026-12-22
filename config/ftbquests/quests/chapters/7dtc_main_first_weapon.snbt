@@ -62,21 +62,16 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
 					count: 1
 					id: "7D7CA13000000030"
 					item: "seven_days_workbenches:basic_supply_bundle"
 					type: "item"
 				}
 				{
-					auto: "enabled"
-					command: "/7dtcradiodefense tutorial @s"
-					elevate_perms: true
-					icon: "seven_days_radio:7dtc_field_radio"
+					count: 4
 					id: "7D7CA13000000031"
-					silent: true
-					title: "Radio Defense"
-					type: "command"
+					item: "scguns:sulfur_chunk"
+					type: "item"
 				}
 			]
 			tasks: [

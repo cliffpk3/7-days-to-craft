@@ -2,6 +2,9 @@
   "_doc": "Contratos simples (20/12/2026, usuario: a maioria das missoes e buscar algo ou matar um monstro). Desde 20/12 o radio anuncia perDay por dia de jogo e um contratante espera no ponto (NPC imune, seven-days-sidequests JobGiver); o grupo aceita ate active. offerTicks = quanto o contratante espera ser procurado; activeTicks = prazo do contrato aceito; giverMin/giverMax = distancia do contratante ao alvo, do lado da base. after = avanco que libera. kind: kill (grupo no lugar marcado), fetch (trazer a caixa) ou hunt (esses monstros, em qualquer lugar). places = tipos de 7dtc_poi_info.json. Cada participante recebe o premio sorteado na oferta, do mesmo tier; xp por tier. Valor de referencia: tier 1 = 8 a 10 Gunpowder, tier 2 = 14 a 18.",
   "enabled": true,
   "after": "seven_days_radio:first_antenna",
+  "minDistance": 100,
+  "maxDistance": 300,
+  "farDistance": 450,
   "perDay": 1,
   "active": 2,
   "wakeDistance": 40,
@@ -210,7 +213,7 @@
     },
     {
       "item": "seven_days_salvage:7dtc_mechanical_component",
-      "count": 3,
+      "count": 5,
       "tier": 1
     },
     {
@@ -250,7 +253,7 @@
     },
     {
       "item": "seven_days_salvage:7dtc_mechanical_component",
-      "count": 5,
+      "count": 8,
       "tier": 2
     }
   ],

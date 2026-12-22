@@ -47,7 +47,7 @@
     "spread": 3.5,
     "criticalChance": 0.07,
     "advantage": "scguns:illager",
-    "damage": 9,
+    "damage": 11.0,
     "damageFalloffStart": 22.0,
     "damageFalloffEnd": 55.0,
     "damageFalloffMinMultiplier": 0.7,

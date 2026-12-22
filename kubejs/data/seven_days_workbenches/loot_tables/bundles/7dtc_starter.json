@@ -1,0 +1,177 @@
+{
+  "type": "minecraft:chest",
+  "_comment": "22/12/2026 (user): bundle of Build Your Starting Base (SevenDtcStarterBundle). Pool 0 = weapon, given as blueprint, parts and ammunition material (7dtc:chests/starter_weapon_kit/<weapon>). Pool 1 = an attachment that weapon takes, or an artifact.",
+  "7dtc_attachment_chance": 0.5,
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:flintlock_pistol",
+          "weight": 280
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:longarm",
+          "weight": 280
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sa_combat:improvised_crossbow",
+          "weight": 140
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:scrapper",
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:mokova",
+          "weight": 75
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:turnpike",
+          "weight": 75
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:combat_shotgun",
+          "weight": 25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:marlin",
+          "weight": 25
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "scguns:medium_scope",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:reflex_sight",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:extended_barrel",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:wooden_stock",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:iron_bayonet",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:vertical_grip",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:muzzle_brake",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:laser_sight",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:extended_mag",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:silencer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "scguns:weighted_stock",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:lucky_scarf",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:feral_claws",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:steadfast_spikes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "celestial_artifacts:gallop_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "celestial_artifacts:fang_necklace",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "celestial_artifacts:iron_scabbard",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:cloud_in_a_bottle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:running_shoes",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:fire_gauntlet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:shock_pendant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:flame_pendant",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nameless_trinkets:super_magnet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "nameless_trinkets:light_gloves",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

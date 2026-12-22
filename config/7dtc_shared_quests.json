@@ -1,8 +1,17 @@
 {
-  "_doc": "03/12/2026: quests in these chapters (filename prefix) are shared by all players on the server. excludeQuests: quest ids (hex) that stay individual.",
+  "_doc": "03/12/2026: quests in these chapters (filename prefix) are shared by all players on the server. excludeQuests: quest ids (hex) that stay individual. 21/12/2026 (user: learning steps must not be done for the others): what teaches a craft is individual; what the group builds, finds or fights together stays shared. Analysis: docs/7DTC-QUESTS-GRUPO-OU-INDIVIDUAL-20261221.md",
   "chapters": [
     "7dtc_getting_started",
     "7dtc_main_"
   ],
-  "excludeQuests": []
+  "excludeQuests": [
+    "7D7C110000000031",
+    "7D7CA11000000001",
+    "7D7CA11000000002",
+    "7D7CA41000000001",
+    "7D7CB01000000001",
+    "7D7CB01000000003",
+    "7D7CA51000000004",
+    "7D7CA71000000004"
+  ]
 }

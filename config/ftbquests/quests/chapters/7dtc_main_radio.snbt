@@ -44,26 +44,14 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
-					id: "7D7C1A0000000301"
-					item: "seven_days_workbenches:medium_supply_bundle"
+					id: "7D7C1A0000000304"
+					item: "wrd:keystrongholdchest_iron"
 					type: "item"
 				}
 				{
-					auto: "enabled"
-					id: "7D7C1A0000000302"
-					item: "seven_days_locks:mimic_cache_2"
+					id: "7D7C1A0000000305"
+					item: "seven_days_locks:training_cache"
 					type: "item"
-				}
-				{
-					auto: "disabled"
-					command: "/7dtcradio atlas"
-					elevate_perms: true
-					icon: "minecraft:filled_map"
-					id: "7D7C1A0000000303"
-					silent: true
-					title: "Local Map"
-					type: "command"
 				}
 			]
 			hide_until_deps_complete: true

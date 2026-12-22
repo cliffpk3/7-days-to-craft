@@ -1,5 +1,5 @@
 {
- "_doc": "20/12/2026: tutoriais por situacao. when = quando comeca (e continua), done = o que conclui, steps = balao de cada momento (vale o ultimo cujo when bate). Condicoes: health<0.6, item:, hand:, hotbar:, tag:item#nbt, crouching, container (inventario ou bau aberto), effect:, near:bloco:raio, ally<0.7:raio, worn (mochila vestida), damaged>0.7, screen:Classe, used:, clicked:bloco, trashed (o mesmo item jogado na lixeira 2x, grupo @trashed), blocked:item (coleta bloqueada); ! nega; ids separados por |; @grupo. Textos no lang (chave e chave.tip para o tooltip). readingSeconds = so leitura, conclui sozinho. Lido ao entrar no mundo.",
+ "_doc": "20/12/2026: tutoriais por situacao. when = quando comeca (e continua), done = o que conclui, steps = balao de cada momento (vale o ultimo cujo when bate). Condicoes: health<0.6, item:, hand:, hotbar:, tag:item#nbt, crouching, container (inventario ou bau aberto), effect:, near:bloco:raio, ally<0.7:raio, worn (mochila vestida), damaged>0.7, screen:Classe, used:, clicked:bloco, trashed (o mesmo item jogado na lixeira 2x, grupo @trashed), blocked:item (coleta bloqueada); ! nega; ids separados por |; @grupo. Textos no lang (chave e chave.tip para o tooltip). readingSeconds = so leitura, conclui sozinho. Lido ao entrar no mundo. 21/12/2026: always = o que o jogador precisa fazer agora; aparece mesmo com os tutoriais desligados e nao conta como visto; asked:id = aula chamada por um balao (campo lesson do 7dtc_callouts.json); item#Tag=texto = so o item com esse texto no NBT. 21/12/2026: take = item que vai da mochila para a mao (o jogo poe sozinho os passos abrir, arrastar, soltar, fechar e escolher a barra); why = linha do motivo, em cima de todos os passos; keep = o que precisa continuar valendo depois de comecar (sem ele, vale o when); cursor:item = preso no mouse; using:item = em uso; {item} e {slot} no texto = nome do item e tecla da barra rapida. @damaged = o item gasto que damaged>N achou.",
  "secondsBetween": 45,
  "secondsOnScreen": 60,
  "secondsToComeBack": 180,
@@ -30,6 +30,75 @@
  },
  "tutorials": [
   {
+   "id": "food_cap",
+   "always": true,
+   "when": [
+    "asked:food_cap",
+    "health<0.95",
+    "item:@bandages"
+   ],
+   "done": [
+    "used:@bandages"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.step.crouch",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "hand:@bandages"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.step.hold",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "hand:@bandages",
+      "crouching"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.step.using",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "using:@bandages"
+     ]
+    }
+   ],
+   "take": "@bandages",
+   "why": "7dtc.tutorial.food_cap.why",
+   "keep": [
+    "health<0.99",
+    "item:@bandages"
+   ]
+  },
+  {
+   "id": "trap_kit",
+   "always": true,
+   "when": [
+    "item:seven_days_workbenches:basic_supply_bundle#BundleName=Trap Kit"
+   ],
+   "done": [],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.trap_kit.3",
+     "anchor": {
+      "item": "seven_days_workbenches:basic_supply_bundle#BundleName=Trap Kit"
+     },
+     "when": [
+      "hand:seven_days_workbenches:basic_supply_bundle#BundleName=Trap Kit"
+     ]
+    }
+   ],
+   "take": "seven_days_workbenches:basic_supply_bundle#BundleName=Trap Kit",
+   "why": "7dtc.tutorial.trap_kit.why"
+  },
+  {
    "id": "bleeding",
    "when": [
     "effect:survival_instinct:bleeding",
@@ -40,22 +109,36 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.bleeding.1",
-     "anchor": {
-      "item": "@bleeding"
-     },
-     "when": []
-    },
-    {
-     "text": "7dtc.tutorial.bleeding.2",
+     "text": "7dtc.tutorial.step.crouch",
      "anchor": {
       "item": "@bleeding"
      },
      "when": [
       "hand:@bleeding"
      ]
+    },
+    {
+     "text": "7dtc.tutorial.step.hold",
+     "anchor": {
+      "item": "@bleeding"
+     },
+     "when": [
+      "hand:@bleeding",
+      "crouching"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.step.using",
+     "anchor": {
+      "item": "@bleeding"
+     },
+     "when": [
+      "using:@bleeding"
+     ]
     }
-   ]
+   ],
+   "take": "@bleeding",
+   "why": "7dtc.tutorial.bleeding.why"
   },
   {
    "id": "injector",
@@ -68,22 +151,6 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.injector.1",
-     "anchor": {
-      "item": "@injectors"
-     },
-     "when": []
-    },
-    {
-     "text": "7dtc.tutorial.injector.2",
-     "anchor": {
-      "item": "@injectors"
-     },
-     "when": [
-      "hotbar:@injectors"
-     ]
-    },
-    {
      "text": "7dtc.tutorial.injector.3",
      "anchor": {
       "item": "@injectors"
@@ -91,7 +158,22 @@
      "when": [
       "hand:@injectors"
      ]
+    },
+    {
+     "text": "7dtc.tutorial.step.using_free",
+     "anchor": {
+      "item": "@injectors"
+     },
+     "when": [
+      "using:@injectors"
+     ]
     }
+   ],
+   "take": "@injectors",
+   "why": "7dtc.tutorial.injector.why",
+   "keep": [
+    "health<0.99",
+    "item:@injectors"
    ]
   },
   {
@@ -105,30 +187,39 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.bandage.1",
-     "anchor": {
-      "item": "@bandages"
-     },
-     "when": []
-    },
-    {
-     "text": "7dtc.tutorial.bandage.2",
-     "anchor": {
-      "item": "@bandages"
-     },
-     "when": [
-      "hotbar:@bandages"
-     ]
-    },
-    {
-     "text": "7dtc.tutorial.bandage.3",
+     "text": "7dtc.tutorial.step.crouch",
      "anchor": {
       "item": "@bandages"
      },
      "when": [
       "hand:@bandages"
      ]
+    },
+    {
+     "text": "7dtc.tutorial.step.hold",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "hand:@bandages",
+      "crouching"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.step.using",
+     "anchor": {
+      "item": "@bandages"
+     },
+     "when": [
+      "using:@bandages"
+     ]
     }
+   ],
+   "take": "@bandages",
+   "why": "7dtc.tutorial.bandage.why",
+   "keep": [
+    "health<0.99",
+    "item:@bandages"
    ]
   },
   {
@@ -143,21 +234,39 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.ally.1",
-     "anchor": {
-      "item": "@bandages"
-     },
-     "when": []
-    },
-    {
-     "text": "7dtc.tutorial.ally.2",
+     "text": "7dtc.tutorial.ally.crouch",
      "anchor": {
       "entity": "hurt_ally"
      },
      "when": [
       "hand:@bandages"
      ]
+    },
+    {
+     "text": "7dtc.tutorial.ally.aim",
+     "anchor": {
+      "entity": "hurt_ally"
+     },
+     "when": [
+      "hand:@bandages",
+      "crouching"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.step.using",
+     "anchor": {
+      "entity": "hurt_ally"
+     },
+     "when": [
+      "using:@bandages"
+     ]
     }
+   ],
+   "take": "@bandages",
+   "why": "7dtc.tutorial.ally.why",
+   "keep": [
+    "ally<0.99:8",
+    "item:@bandages"
    ]
   },
   {
@@ -171,22 +280,6 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.infection.1",
-     "anchor": {
-      "effect": "hordes:infected"
-     },
-     "when": []
-    },
-    {
-     "text": "7dtc.tutorial.infection.1",
-     "anchor": {
-      "item": "@antibiotics"
-     },
-     "when": [
-      "container"
-     ]
-    },
-    {
      "text": "7dtc.tutorial.infection.2",
      "anchor": {
       "item": "@antibiotics"
@@ -194,8 +287,19 @@
      "when": [
       "hand:@antibiotics"
      ]
+    },
+    {
+     "text": "7dtc.tutorial.step.using_free",
+     "anchor": {
+      "item": "@antibiotics"
+     },
+     "when": [
+      "using:@antibiotics"
+     ]
     }
-   ]
+   ],
+   "take": "@antibiotics",
+   "why": "7dtc.tutorial.infection.why"
   },
   {
    "id": "infected",
@@ -226,13 +330,23 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.backpack.1",
+     "text": "7dtc.tutorial.take.open",
      "anchor": {
       "item": "quark:backpack"
      },
      "when": []
+    },
+    {
+     "text": "7dtc.tutorial.backpack.wear",
+     "anchor": {
+      "item": "quark:backpack"
+     },
+     "when": [
+      "container"
+     ]
     }
-   ]
+   ],
+   "why": "7dtc.tutorial.backpack.why"
   },
   {
    "id": "repair",
@@ -245,13 +359,33 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.repair.1",
+     "text": "7dtc.tutorial.take.open",
      "anchor": {
       "item": "@kits"
      },
      "when": []
+    },
+    {
+     "text": "7dtc.tutorial.repair.pick",
+     "anchor": {
+      "item": "@kits"
+     },
+     "when": [
+      "container"
+     ]
+    },
+    {
+     "text": "7dtc.tutorial.repair.use",
+     "anchor": {
+      "item": "@damaged"
+     },
+     "when": [
+      "container",
+      "cursor:@kits"
+     ]
     }
-   ]
+   ],
+   "why": "7dtc.tutorial.repair.why"
   },
   {
    "id": "local_map",
@@ -282,11 +416,49 @@
    ],
    "steps": [
     {
-     "text": "7dtc.tutorial.pickup_block.1",
+     "text": "7dtc.tutorial.take.open",
      "anchor": {
       "item": "@trashed"
      },
      "when": []
+    },
+    {
+     "text": "7dtc.tutorial.pickup_block.press",
+     "anchor": {
+      "item": "@trashed"
+     },
+     "when": [
+      "container"
+     ]
+    }
+   ],
+   "why": "7dtc.tutorial.pickup_block.why"
+  },
+  {
+   "id": "listen",
+   "when": [
+    "cavenoise"
+   ],
+   "keep": [],
+   "done": [
+    "listened"
+   ],
+   "steps": [
+    {
+     "text": "7dtc.tutorial.listen.1",
+     "anchor": {
+      "hud": "aim"
+     },
+     "when": []
+    },
+    {
+     "text": "7dtc.tutorial.listen.2",
+     "anchor": {
+      "effect": "seven_days_skill_bridge:7dtc_listening"
+     },
+     "when": [
+      "effect:seven_days_skill_bridge:7dtc_listening"
+     ]
     }
    ]
   }

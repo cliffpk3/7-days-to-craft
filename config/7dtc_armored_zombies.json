@@ -1,0 +1,49 @@
+{
+  "enabled": true,
+  "distance": [
+    [
+      250.0,
+      0.0,
+      0.0
+    ],
+    [
+      1200.0,
+      0.2,
+      0.08
+    ],
+    [
+      3000.0,
+      0.35,
+      0.2
+    ]
+  ],
+  "military": [
+    0.6,
+    0.4
+  ],
+  "hordeStep": 0.08,
+  "hordeMax": 0.4,
+  "militaryStructures": [
+    "pmc_structures:camp",
+    "pmc_structures:buggy",
+    "survival_instinct:military_camp",
+    "modstructureabandoned:military",
+    "modstructureabandoned:bunker",
+    "abandoned_mcp:mcp"
+  ],
+  "helmets": [
+    "sa_combat:scrap_helmet",
+    "survival_instinct:motorcycle_helmet",
+    "minecraft:iron_helmet"
+  ],
+  "chestplates": [
+    "sa_combat:scrap_chestplate",
+    "minecraft:iron_chestplate"
+  ],
+  "militaryHelmets": [
+    "survival_instinct:military_helmet"
+  ],
+  "militaryChestplates": [
+    "survival_instinct:military_chestplate"
+  ]
+}

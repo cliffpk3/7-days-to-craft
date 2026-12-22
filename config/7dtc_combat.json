@@ -3,5 +3,13 @@
   "headMaxTier": 2,
   "boltSevering": true,
   "boltMaxTier": 1,
-  "boltTrauma": 0.8
+  "boltTrauma": 0.8,
+  "aimSpread": 0.4,
+  "aimSpreadPellets": 0.7,
+  "headSlow": 2.0,
+  "headFast": 1.25,
+  "headSlowShots": 0.5,
+  "headFastShots": 2.5,
+  "headTierLimit": 2,
+  "helmetPierce": 21.0
 }

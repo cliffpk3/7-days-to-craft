@@ -127,17 +127,9 @@
 			disable_toast: true
 			rewards: [
 				{
-					auto: "enabled"
 					count: 1
-					id: "7D7C1A0000000004"
-					item: "wrd:keystrongholdchest_iron"
-					type: "item"
-				}
-				{
-					auto: "enabled"
-					count: 1
-					id: "7D7C1A0000000005"
-					item: "seven_days_locks:training_cache"
+					id: "7D7C1A0000000006"
+					item: { Count: 1b, id: "seven_days_workbenches:medium_supply_bundle", tag: { BundleName: "First Weapon Bundle", BundleTable: "seven_days_workbenches:bundles/7dtc_starter" } }
 					type: "item"
 				}
 				{
